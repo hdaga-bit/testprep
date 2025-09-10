@@ -1,0 +1,12 @@
+{
+  "embedded_checkout_backend": false,
+  "client_secret_generation": true,
+  "frontend_integration": false,
+  "ui_mode_embedded": true,
+  "mobile_responsive_checkout": true,
+  "error_handling": true,
+  "performance": true,
+  "errors": [
+    "Frontend missing: ['Check 0', 'Check 1', 'Check 2', 'Check 6']"
+  ]
+}

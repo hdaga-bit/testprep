@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sat_q050",
+    "exam_type": "SAT",
+    "subject": "Reading",
+    "difficulty": "medium",
+    "question": "Passage excerpt: “Solar panels can generate clean energy from sunlight. As they become cheaper, more homes and businesses are switching to solar power to reduce carbon footprints.”\n\nWhich conclusion is supported by the passage?",
+    "choices": [
+      "A. Solar panels do not help reduce carbon emissions.",
+      "B. Solar energy is becoming more accessible and eco-friendly.",
+      "C. Sunlight is a limited resource.",
+      "D. Few people are interested in solar technology."
+    ],
+    "correct_answer": "B",
+    "explanation": "The excerpt says solar panels create clean energy and more people use them as prices drop, which shows increasing accessibility and eco-friendliness. That proves choice B is correct. The other choices go against the text."
+  },
+  {
+    "id": "sat_q100",
+    "exam_type": "SAT",
+    "subject": "Reading",
+    "difficulty": "medium",
+    "question": "Passage excerpt: “Art museums not only showcase masterpieces but also educate visitors through exhibits, tours, and interactive programs. This engagement fosters deeper appreciation of cultural heritage.”\n\nWhich conclusion does this excerpt best support?",
+    "choices": [
+      "A. Museums have no educational role.",
+      "B. Art museums are only for private collections.",
+      "C. Museums can help people understand and value art more deeply.",
+      "D. Cultural heritage is irrelevant to museum visits."
+    ],
+    "correct_answer": "C",
+    "explanation": "The excerpt says museums educate visitors, offering interactive learning and boosting appreciation of culture. That is proof that museums help people value art more deeply."
+  }
+]

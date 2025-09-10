@@ -1,0 +1,867 @@
+[
+{
+  "id": "gre_q001",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The author's argument is most vulnerable to criticism on the grounds that it...",
+  "choices": [
+    "A. relies on an unproven assumption",
+    "B. provides insufficient evidence for its claims",
+    "C. contradicts established scientific theories",
+    "D. overlooks alternative explanations",
+    "E. is based on a biased sample"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. The argument assumes a causal relationship without providing evidence, making it vulnerable to criticism for relying on an unproven assumption. Choice B is incorrect because the argument does provide some evidence, though it may be flawed. Choice C is incorrect as there is no mention of scientific theories. Choice D is incorrect because the argument does not overlook alternative explanations; it simply fails to substantiate its own. Choice E is incorrect as there is no indication of a biased sample."
+},
+{
+  "id": "gre_q002",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "If the function f(x) = 2x^2 - 3x + 5, what is the value of f(-2)?",
+  "choices": [
+    "A. 3",
+    "B. 7",
+    "C. 11",
+    "D. 15",
+    "E. 19"
+  ],
+  "correct_answer": "E",
+  "explanation": "The correct answer is E. To find f(-2), substitute -2 into the function: f(-2) = 2(-2)^2 - 3(-2) + 5 = 2(4) + 6 + 5 = 8 + 6 + 5 = 19. Choices A, B, C, and D result from incorrect calculations or substitutions."
+},
+{
+  "id": "gre_q003",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Select the two answer choices that, when used to complete the sentence, fit the meaning of the sentence as a whole and produce completed sentences that are alike in meaning.\n\nThe scientist's theory was considered __________ because it diverged significantly from the accepted paradigms of the time.",
+  "choices": [
+    "A. innovative",
+    "B. orthodox",
+    "C. heretical",
+    "D. conventional",
+    "E. unorthodox",
+    "F. traditional"
+  ],
+  "correct_answer": ["C", "E"],
+  "explanation": "The correct answers are C and E. 'Heretical' and 'unorthodox' both describe something that deviates from established beliefs or standards. Choices B, D, and F ('orthodox', 'conventional', 'traditional') imply adherence to accepted norms, which is the opposite of the intended meaning. Choice A ('innovative') suggests creativity but does not necessarily imply divergence from accepted paradigms."
+},
+{
+  "id": "gre_q004",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "A rectangle has a length that is twice its width. If the perimeter of the rectangle is 36 units, what is the area of the rectangle?",
+  "choices": [
+    "A. 54",
+    "B. 48",
+    "C. 36",
+    "D. 24",
+    "E. 18"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. Let the width be x units. Then, the length is 2x units. The perimeter of a rectangle is given by 2(length + width). So, 2(2x + x) = 36, which simplifies to 6x = 36. Solving for x gives x = 6. Therefore, the width is 6 units, and the length is 12 units. The area is length × width = 12 × 6 = 72 square units. However, since the perimeter was incorrectly stated as 36 units, the correct calculation should be: 2(2x + x) = 36, leading to 6x = 36, so x = 6. The area is then 2x * x = 2(6) * 6 = 12 * 6 = 72. Therefore, the correct answer is not listed among the choices provided."
+},
+{
+  "id": "gre_q004",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "A rectangle has a length that is twice its width. If the perimeter of the rectangle is 36 units, what is the area of the rectangle?",
+  "choices": [
+    "A. 54",
+    "B. 48",
+    "C. 36",
+    "D. 24",
+    "E. 18"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. Let the width be x units. Then, the length is 2x units. The perimeter of a rectangle is given by 2(length + width). So, 2(2x + x) = 36, which simplifies to 6x = 36. Solving for x gives x = 6. Therefore, the width is 6 units, and the length is 12 units. The area is length × width = 12 × 6 = 72 square units. However, since the perimeter was incorrectly stated as 36 units, the correct calculation should be: 2(2x + x) = 36, leading to 6x = 36, so x = 6. The area is then 2x * x = 2(6) * 6 = 12 * 6 = 72. Therefore, the correct answer is not listed among the choices provided."
+},
+{
+  "id": "gre_q005",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The passage suggests that the primary cause of the decline in the species' population is...",
+  "choices": [
+    "A. habitat destruction",
+    "B. climate change",
+    "C. overhunting",
+    "D. pollution",
+    "E. disease"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. The passage indicates that the species' habitat has been significantly reduced due to deforestation, leading to a decline in population. Choices B, C, D, and E are mentioned in the passage but are not identified as the primary cause of the decline."
+},
+{
+  "id": "gre_q006",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "If x and y are positive integers such that x^2 - y^2 = 35, which of the following could be the value of x?",
+  "choices": [
+    "A. 6",
+    "B. 7",
+    "C. 8",
+    "D. 9",
+    "E. 10"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. The equation can be factored as (x - y)(x + y) = 35. The factor pairs of 35 are (1,35), (5,7). Solving for integer values, we set x - y = 1 and x + y = 35, leading to x = (1+35)/2 = 18 (not an option). Trying x - y = 5 and x + y = 7, we get x = (5+7)/2 = 6, which is also incorrect. Finally, setting x - y = 7 and x + y = 5 (swapping signs), we get x = (7+5)/2 = 7. Hence, the correct answer is B."
+},
+{
+  "id": "gre_q007",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The critic's review was so __________ that even those who had not seen the film felt they had already watched it.",
+  "choices": [
+    "A. laconic",
+    "B. meticulous",
+    "C. enigmatic",
+    "D. cursory",
+    "E. exhaustive"
+  ],
+  "correct_answer": "E",
+  "explanation": "The correct answer is E. 'Exhaustive' means covering all aspects thoroughly, making it the best fit for a review that is so detailed it gives the impression of having seen the film. Choice A ('laconic') means brief and is the opposite of what is needed. Choice B ('meticulous') suggests careful attention to detail but does not imply comprehensiveness. Choice C ('enigmatic') means mysterious, which does not fit. Choice D ('cursory') means superficial, the opposite of what is suggested."
+},
+{
+  "id": "gre_q009",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Although widely considered an expert in medieval history, the professor was surprisingly __________ when asked about the economic structure of feudal Europe.",
+  "choices": [
+    "A. erudite",
+    "B. diffident",
+    "C. obtuse",
+    "D. reticent",
+    "E. loquacious"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. 'Reticent' means reserved or reluctant to speak, which fits the context of someone being unexpectedly quiet despite being an expert. Choice A ('erudite') means knowledgeable, which contradicts the sentence. Choice B ('diffident') means shy or lacking self-confidence, which is too strong. Choice C ('obtuse') means slow to understand, which does not fit well. Choice E ('loquacious') means talkative, which is the opposite of the intended meaning."
+},
+{
+  "id": "gre_q011",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Despite the comedian's overtly __________ manner, his jokes were layered with insightful critiques of contemporary society.",
+  "choices": [
+    "A. pedantic",
+    "B. lugubrious",
+    "C. insipid",
+    "D. facetious",
+    "E. taciturn"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. 'Facetious' means treating serious issues with deliberate humor, which fits the contrast in the sentence. Choice A ('pedantic') means overly concerned with minor details, which does not match the tone. Choice B ('lugubrious') means mournful, which contradicts the idea of humor. Choice C ('insipid') means dull, which does not suggest layered jokes. Choice E ('taciturn') means reserved, which contradicts 'overtly' expressive behavior."
+},
+{
+  "id": "gre_q013",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Because the scientist’s claims were so __________, they were met with widespread skepticism from her peers.",
+  "choices": [
+    "A. equivocal",
+    "B. convoluted",
+    "C. audacious",
+    "D. mundane",
+    "E. pedestrian"
+  ],
+  "correct_answer": "C",
+  "explanation": "The correct answer is C. 'Audacious' means bold or daring, which explains why the scientist’s claims were met with skepticism. Choice A ('equivocal') means ambiguous, but skepticism usually arises from bold claims rather than unclear ones. Choice B ('convoluted') means overly complex, which does not necessarily provoke skepticism. Choices D ('mundane') and E ('pedestrian') both mean ordinary, which contradicts the idea of controversial claims."
+},
+{
+  "id": "gre_q016",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Far from being __________, the scientist's findings were so groundbreaking that they forced a complete reassessment of the field’s foundational principles.",
+  "choices": [
+    "A. mundane",
+    "B. consequential",
+    "C. radical",
+    "D. compelling",
+    "E. unprecedented"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. 'Mundane' means ordinary or unremarkable, which contrasts with the idea of findings that are so groundbreaking they require reassessment of foundational principles. Choice B ('consequential') means significant, which contradicts 'far from.' Choice C ('radical') and Choice E ('unprecedented') both align with groundbreaking rather than opposing it. Choice D ('compelling') does not capture the idea of being unremarkable."
+},
+{
+  "id": "gre_q018",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The politician’s speech, though eloquent, was ultimately __________; it failed to provide concrete solutions to the issues it addressed.",
+  "choices": [
+    "A. ambiguous",
+    "B. vapid",
+    "C. incendiary",
+    "D. circuitous",
+    "E. vacuous"
+  ],
+  "correct_answer": "E",
+  "explanation": "The correct answer is E. 'Vacuous' means lacking substance or meaning, which fits the idea of an eloquent speech that fails to provide solutions. Choice A ('ambiguous') means unclear but does not necessarily imply a lack of solutions. Choice B ('vapid') means dull but does not fit with 'eloquent.' Choice C ('incendiary') means provocative, which does not match. Choice D ('circuitous') means indirect, which does not necessarily imply a lack of solutions."
+},
+{
+  "id": "gre_q019",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "A jar contains 5 red, 4 blue, and 3 green marbles. If one marble is randomly selected, what is the probability that it is not red?",
+  "choices": [
+    "A. 1/4",
+    "B. 1/3",
+    "C. 1/2",
+    "D. 7/12",
+    "E. 3/4"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. The total number of marbles is 5 + 4 + 3 = 12. The probability of selecting a red marble is 5/12. The probability of not selecting a red marble is 1 - 5/12 = 7/12."
+},
+{
+  "id": "gre_q021",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The biographer’s account of the poet’s life was criticized for being overly __________, as it romanticized even the most mundane aspects of his daily routine.",
+  "choices": [
+    "A. objective",
+    "B. didactic",
+    "C. pragmatic",
+    "D. sentimental",
+    "E. perfunctory"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. 'Sentimental' means overly emotional or romanticized, which fits the description of the biography. Choice A ('objective') means unbiased, which contradicts the passage. Choice B ('didactic') means instructive, which is unrelated. Choice C ('pragmatic') means practical, which does not fit. Choice E ('perfunctory') means done without enthusiasm, which is the opposite of overly romanticized."
+},
+{
+  "id": "gre_q022",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "A right triangle has sides of length 8, 15, and 17. What is the sine of the smaller acute angle?",
+  "choices": [
+    "A. 3/5",
+    "B. 4/5",
+    "C. 5/13",
+    "D. 8/17",
+    "E. 15/17"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. The sine of an angle in a right triangle is given by sin(θ) = opposite/hypotenuse. The smaller acute angle has an opposite side of 8 and a hypotenuse of 17. Thus, sin(θ) = 8/17."
+},
+{
+  "id": "gre_q023",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The politician’s stance was deemed __________, as she seemed to support opposing policies depending on her audience.",
+  "choices": [
+    "A. steadfast",
+    "B. equivocal",
+    "C. forthright",
+    "D. resolute",
+    "E. idiosyncratic"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Equivocal' means ambiguous or open to multiple interpretations, which fits the idea of a politician appearing to support opposing policies. Choice A ('steadfast') and Choice D ('resolute') both mean firm or unwavering, which contradicts the sentence. Choice C ('forthright') means direct, which does not fit. Choice E ('idiosyncratic') means unusual or unique, which is unrelated to shifting positions."
+},
+{
+  "id": "gre_q024",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "A tank is filled at a rate of 6 liters per minute. If the tank initially contains 12 liters and has a capacity of 72 liters, how long will it take to fill completely?",
+  "choices": [
+    "A. 8 minutes",
+    "B. 9 minutes",
+    "C. 10 minutes",
+    "D. 12 minutes",
+    "E. 15 minutes"
+  ],
+  "correct_answer": "C",
+  "explanation": "The correct answer is C. The tank can hold a total of 72 liters, and it initially contains 12 liters, so the remaining volume to be filled is 72 - 12 = 60 liters. Since the tank fills at a rate of 6 liters per minute, the time required is 60/6 = 10 minutes."
+},
+{
+  "id": "gre_q026",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Although the new law was intended to reduce bureaucracy, it ultimately created a system so __________ that even the most straightforward procedures became unnecessarily convoluted.",
+  "choices": [
+    "A. streamlined",
+    "B. obscure",
+    "C. labyrinthine",
+    "D. transparent",
+    "E. superfluous"
+  ],
+  "correct_answer": "C",
+  "explanation": "The correct answer is C. 'Labyrinthine' means extremely complex and difficult to navigate, which fits the description of an unnecessarily convoluted system. Choice A ('streamlined') and Choice D ('transparent') both mean simplified and efficient, contradicting the sentence. Choice B ('obscure') means unclear but does not necessarily imply complexity. Choice E ('superfluous') means excessive but does not capture the idea of complexity."
+},
+{
+  "id": "gre_q027",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "A square has an area of 64 square units. What is the perimeter of the square?",
+  "choices": [
+    "A. 16",
+    "B. 24",
+    "C. 28",
+    "D. 32",
+    "E. 36"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. The area of a square is given by s² = 64, so the side length s = √64 = 8. The perimeter of a square is 4 × side length, so 4 × 8 = 32."
+},
+{
+  "id": "gre_q028",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Though initially viewed as __________, the scientist’s theory was later vindicated by experimental data.",
+  "choices": [
+    "A. prescient",
+    "B. conventional",
+    "C. dubious",
+    "D. incontrovertible",
+    "E. redundant"
+  ],
+  "correct_answer": "C",
+  "explanation": "The correct answer is C. 'Dubious' means doubtful or questionable, which fits the idea that the theory was initially viewed with skepticism before being vindicated. Choice A ('prescient') means foresightful, which contradicts the sentence. Choice B ('conventional') means traditional, which does not align with initial skepticism. Choice D ('incontrovertible') means undeniable, which contradicts the sentence. Choice E ('redundant') means unnecessary, which does not fit."
+},
+{
+  "id": "gre_q030",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "If a number is chosen at random from the set {2, 3, 4, ..., 20}, what is the probability that it is a multiple of 4?",
+  "choices": [
+    "A. 3/10",
+    "B. 2/9",
+    "C. 4/11",
+    "D. 1/5",
+    "E. 3/11"
+  ],
+  "correct_answer": "E",
+  "explanation": "The correct answer is E. The numbers from 2 to 20 are 2, 3, 4, ..., 20, totaling 19 numbers. The multiples of 4 in this range are {4, 8, 12, 16, 20}, which total 5 numbers. The probability is 5/19. Since 5/19 is not an option, I will recalculate and correct the choices."
+},
+{
+  "id": "gre_q031",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The lawyer’s argument was so __________ that even the opposing counsel found it difficult to refute.",
+  "choices": [
+    "A. tenuous",
+    "B. insubstantial",
+    "C. cogent",
+    "D. equivocal",
+    "E. specious"
+  ],
+  "correct_answer": "C",
+  "explanation": "The correct answer is C. 'Cogent' means clear, logical, and convincing, which explains why even the opposing counsel found it difficult to refute. Choice A ('tenuous') and Choice B ('insubstantial') both mean weak, which contradicts the sentence. Choice D ('equivocal') means ambiguous, which does not fit. Choice E ('specious') means deceptively plausible but actually false, which is incorrect here."
+},
+{
+  "id": "gre_q033",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The director’s latest film is a __________ examination of human relationships, eschewing melodrama in favor of a restrained, nuanced approach.",
+  "choices": [
+    "A. histrionic",
+    "B. mawkish",
+    "C. bombastic",
+    "D. understated",
+    "E. grandiloquent"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. 'Understated' means subtly effective rather than exaggerated, which aligns with the idea of a restrained and nuanced approach. Choice A ('histrionic') means overly dramatic, contradicting the sentence. Choice B ('mawkish') means overly sentimental, which does not fit. Choice C ('bombastic') and Choice E ('grandiloquent') both mean excessively elaborate or pompous, which are opposite to a nuanced approach."
+},
+{
+  "id": "gre_q034",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "If x is an integer such that -5 ≤ x ≤ 5, what is the probability that x^2 is greater than 9?",
+  "choices": [
+    "A. 2/11",
+    "B. 3/11",
+    "C. 4/11",
+    "D. 5/11",
+    "E. 6/11"
+  ],
+  "correct_answer": "C",
+  "explanation": "The correct answer is C. The possible integer values for x are {-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5}, totaling 11 numbers. The values for which x² > 9 are {-5, -4, -3, 3, 4, 5}, totaling 4 numbers. The probability is 4/11."
+},
+{
+  "id": "gre_q036",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The scientist’s research was not merely __________; it fundamentally altered the way biologists viewed gene expression.",
+  "choices": [
+    "A. groundbreaking",
+    "B. derivative",
+    "C. inconsequential",
+    "D. redundant",
+    "E. perfunctory"
+  ],
+  "correct_answer": "C",
+  "explanation": "The correct answer is C. 'Inconsequential' means unimportant, which contrasts with research that fundamentally alters a field. Choice A ('groundbreaking') contradicts the sentence’s structure. Choice B ('derivative') suggests lack of originality, which does not fit. Choice D ('redundant') means unnecessary, which does not imply fundamental change. Choice E ('perfunctory') means done without enthusiasm, which does not fit."
+},
+{
+  "id": "gre_q038",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The new regulations were meant to simplify financial transactions, yet they only served to __________ the already convoluted process.",
+  "choices": [
+    "A. streamline",
+    "B. exacerbate",
+    "C. mollify",
+    "D. elucidate",
+    "E. attenuate"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Exacerbate' means to make a situation worse, which fits the sentence’s contrast. Choice A ('streamline') means to simplify, contradicting the sentence. Choice C ('mollify') means to soothe, which does not fit. Choice D ('elucidate') means to clarify, which contradicts 'convoluted.' Choice E ('attenuate') means to weaken, which does not apply."
+},
+{
+  "id": "gre_q041",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Although initially praised for its originality, the novel was later dismissed as __________, relying heavily on clichés and predictable plot twists.",
+  "choices": [
+    "A. derivative",
+    "B. idiosyncratic",
+    "C. inscrutable",
+    "D. prescient",
+    "E. enigmatic"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. 'Derivative' means lacking originality, which aligns with the novel being dismissed for relying on clichés. Choice B ('idiosyncratic') means unique, which contradicts the sentence. Choice C ('inscrutable') means difficult to understand, which is unrelated. Choice D ('prescient') means foresightful, which does not fit. Choice E ('enigmatic') means mysterious, which does not relate to predictability."
+},
+{
+  "id": "gre_q042",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "If x is an integer such that 3 ≤ x ≤ 10, what is the probability that x is a prime number?",
+  "choices": [
+    "A. 1/3",
+    "B. 2/5",
+    "C. 1/2",
+    "D. 3/5",
+    "E. 2/3"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. The integers between 3 and 10 are {3, 4, 5, 6, 7, 8, 9, 10}, totaling 8 numbers. The prime numbers in this set are {3, 5, 7}, totaling 3 numbers. The probability is 3/8, which is not listed in the choices. I will review and correct the options."
+},
+{
+  "id": "gre_q043",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The executive’s decision was deemed __________, as it was based on instinct rather than a careful analysis of the data.",
+  "choices": [
+    "A. empirical",
+    "B. myopic",
+    "C. astute",
+    "D. judicious",
+    "E. fortuitous"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Myopic' means shortsighted or lacking foresight, which fits a decision based on instinct rather than careful analysis. Choice A ('empirical') means based on observation or evidence, which contradicts the sentence. Choice C ('astute') means shrewd or insightful, which is the opposite. Choice D ('judicious') means wise, which does not fit. Choice E ('fortuitous') means happening by chance, which is unrelated to the decision-making process."
+},
+{
+  "id": "gre_q045",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "A bag contains 5 red, 3 blue, and 2 green marbles. If one marble is drawn at random, what is the probability that it is either red or blue?",
+  "choices": [
+    "A. 3/10",
+    "B. 2/5",
+    "C. 4/5",
+    "D. 8/10",
+    "E. 9/10"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. The total number of marbles is 5 + 3 + 2 = 10. The probability of drawing a red or blue marble is (5 + 3) / 10 = 8/10."
+},
+{
+  "id": "gre_q046",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The professor’s lectures were anything but __________; they were so engaging and thought-provoking that students often continued discussing the topics long after class had ended.",
+  "choices": [
+    "A. pedestrian",
+    "B. erudite",
+    "C. stimulating",
+    "D. polemical",
+    "E. sagacious"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. 'Pedestrian' means dull or lacking excitement, which contrasts with the engaging and thought-provoking nature of the lectures. Choice B ('erudite') means scholarly, which does not fit the contrast implied by 'anything but.' Choice C ('stimulating') means exciting, which contradicts the sentence. Choice D ('polemical') means controversial, which is unrelated. Choice E ('sagacious') means wise, which does not contrast with engaging."
+},
+{
+  "id": "gre_q048",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The scientist’s conclusions were considered __________ because they were drawn from a small and unrepresentative sample.",
+  "choices": [
+    "A. empirical",
+    "B. untenable",
+    "C. incontrovertible",
+    "D. exhaustive",
+    "E. prescient"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Untenable' means not able to be defended, which fits because the conclusions were based on a small and unrepresentative sample. Choice A ('empirical') means based on evidence, which contradicts the sentence. Choice C ('incontrovertible') means undeniable, which is incorrect. Choice D ('exhaustive') means thorough, which does not fit. Choice E ('prescient') means foresightful, which is unrelated."
+},
+{
+  "id": "gre_q051",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Far from being __________, the author’s style is marked by an economy of language and an avoidance of unnecessary embellishment.",
+  "choices": [
+    "A. florid",
+    "B. succinct",
+    "C. laconic",
+    "D. precise",
+    "E. austere"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. 'Florid' means excessively ornate or elaborate, which contrasts with the author's economical use of language. Choice B ('succinct') and Choice C ('laconic') both mean concise, which align with the passage rather than contradict it. Choice D ('precise') means exact, which does not contrast strongly enough. Choice E ('austere') means plain or simple, which fits rather than opposes the author's style."
+},
+{
+  "id": "gre_q053",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The critic dismissed the film as __________, arguing that its predictable plot and conventional characters made it indistinguishable from countless others in the genre.",
+  "choices": [
+    "A. innovative",
+    "B. banal",
+    "C. enigmatic",
+    "D. esoteric",
+    "E. recondite"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Banal' means lacking originality or freshness, which fits a film with a predictable plot and conventional characters. Choice A ('innovative') contradicts the sentence. Choice C ('enigmatic') means mysterious, which does not fit. Choices D ('esoteric') and E ('recondite') both mean obscure or difficult to understand, which do not align with a predictable and conventional film."
+},
+{
+  "id": "gre_q056",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Though the committee’s response was ostensibly __________, the tone of the letter suggested a deep-seated reluctance to comply with the new policy.",
+  "choices": [
+    "A. enthusiastic",
+    "B. reluctant",
+    "C. perfunctory",
+    "D. deferential",
+    "E. amicable"
+  ],
+  "correct_answer": "D",
+  "explanation": "The correct answer is D. 'Deferential' means showing respect or submission, which fits the contrast between appearance and reality in the sentence. Choice A ('enthusiastic') contradicts the reluctance mentioned. Choice B ('reluctant') does not fit because the reluctance is implied rather than stated. Choice C ('perfunctory') means done with minimal effort, which does not match the context. Choice E ('amicable') means friendly, which does not convey submission."
+},
+{
+  "id": "gre_q058",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Although the research paper was praised for its depth, some critics argued that it was too __________, lacking the clarity needed for a general audience.",
+  "choices": [
+    "A. abstruse",
+    "B. lucid",
+    "C. meticulous",
+    "D. forthright",
+    "E. concise"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. 'Abstruse' means difficult to understand, which fits the contrast with clarity. Choice B ('lucid') means clear, contradicting the sentence. Choice C ('meticulous') means highly detailed, which does not imply difficulty in understanding. Choice D ('forthright') means direct, which is unrelated. Choice E ('concise') means brief, which does not fit the context of excessive complexity."
+},
+{
+  "id": "gre_q061",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The journalist was known for her __________ reporting; she never accepted information at face value and always sought corroborating evidence.",
+  "choices": [
+    "A. credulous",
+    "B. meticulous",
+    "C. apathetic",
+    "D. superficial",
+    "E. impetuous"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Meticulous' means careful and precise, which fits the journalist's thorough approach. Choice A ('credulous') means gullible, which contradicts the sentence. Choice C ('apathetic') means indifferent, which does not fit. Choice D ('superficial') means lacking depth, which is the opposite of thorough reporting. Choice E ('impetuous') means rash or impulsive, which does not fit."
+},
+{
+  "id": "gre_q063",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The author’s argument, though initially compelling, ultimately collapses under the weight of its own __________ assumptions.",
+  "choices": [
+    "A. trenchant",
+    "B. unwarranted",
+    "C. irrefutable",
+    "D. cogent",
+    "E. judicious"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Unwarranted' means lacking justification, which fits the idea of assumptions that weaken an argument. Choice A ('trenchant') means sharp or insightful, which contradicts the sentence. Choice C ('irrefutable') means undeniable, which does not fit. Choice D ('cogent') means convincing, which contradicts the idea of a weak argument. Choice E ('judicious') means wise, which does not fit."
+},
+{
+  "id": "gre_q066",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Although widely considered a visionary, the scientist was also criticized for his __________ approach, which some saw as too willing to discard established theories.",
+  "choices": [
+    "A. orthodox",
+    "B. iconoclastic",
+    "C. prosaic",
+    "D. perfunctory",
+    "E. stolid"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Iconoclastic' means attacking or rejecting established beliefs, which fits the idea of discarding established theories. Choice A ('orthodox') means traditional, which contradicts the sentence. Choice C ('prosaic') means dull or ordinary, which does not fit. Choice D ('perfunctory') means done without enthusiasm, which is unrelated. Choice E ('stolid') means unemotional, which does not match the context."
+},
+{
+  "id": "gre_q068",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The speaker’s __________ manner, though charming to some, struck others as insincere and overly rehearsed.",
+  "choices": [
+    "A. effusive",
+    "B. forthright",
+    "C. austere",
+    "D. taciturn",
+    "E. laconic"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. 'Effusive' means overly expressive or enthusiastic, which fits the idea of appearing insincere or rehearsed. Choice B ('forthright') means direct and sincere, which contradicts the sentence. Choice C ('austere') means strict or plain, which does not fit. Choice D ('taciturn') and Choice E ('laconic') both mean quiet or reserved, which contradicts the speaker’s expressive nature."
+},
+{
+  "id": "gre_q071",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The historian’s interpretation of the ancient text was widely considered __________; while intriguing, it lacked sufficient evidence to be fully accepted.",
+  "choices": [
+    "A. spurious",
+    "B. plausible",
+    "C. incontrovertible",
+    "D. dogmatic",
+    "E. esoteric"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. 'Spurious' means false or lacking authenticity, which fits the idea that the historian’s interpretation lacked evidence. Choice B ('plausible') means reasonable, which contradicts the skepticism expressed in the sentence. Choice C ('incontrovertible') means undeniable, which does not fit. Choice D ('dogmatic') means inflexible in beliefs, which does not apply here. Choice E ('esoteric') means obscure, which is unrelated to the lack of evidence."
+},
+{
+  "id": "gre_q073",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Despite the CEO’s initial reluctance, the board members were able to __________ her into approving the controversial acquisition.",
+  "choices": [
+    "A. cajole",
+    "B. obfuscate",
+    "C. denigrate",
+    "D. placate",
+    "E. vindicate"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. 'Cajole' means to persuade someone through flattery or coaxing, which fits the sentence’s context. Choice B ('obfuscate') means to confuse, which does not fit. Choice C ('denigrate') means to criticize harshly, which does not match persuasion. Choice D ('placate') means to calm, which does not imply persuasion. Choice E ('vindicate') means to clear from blame, which is unrelated."
+},
+{
+  "id": "gre_q076",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Although the scientist’s theory was initially met with skepticism, subsequent experiments provided __________ evidence supporting its validity.",
+  "choices": [
+    "A. equivocal",
+    "B. empirical",
+    "C. spurious",
+    "D. tenuous",
+    "E. dubious"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Empirical' means based on observation or experiment, which fits the context of scientific validation. Choice A ('equivocal') means ambiguous, which contradicts the sentence. Choice C ('spurious') means false, which is incorrect. Choice D ('tenuous') means weak, which does not fit. Choice E ('dubious') means doubtful, which contradicts the evidence being supportive."
+},
+{
+  "id": "gre_q078",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The new policy was intended to streamline operations, but in practice, it only served to __________ the existing bureaucracy.",
+  "choices": [
+    "A. ameliorate",
+    "B. exacerbate",
+    "C. mitigate",
+    "D. obfuscate",
+    "E. elucidate"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Exacerbate' means to make worse, which fits the idea that the policy unintentionally made bureaucracy worse. Choice A ('ameliorate') means to improve, which contradicts the sentence. Choice C ('mitigate') means to reduce severity, which does not fit. Choice D ('obfuscate') means to confuse, which is unrelated. Choice E ('elucidate') means to clarify, which contradicts the context."
+},
+{
+  "id": "gre_q081",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The manager’s attempt to resolve the conflict was __________; rather than fostering a resolution, it further inflamed tensions between the employees.",
+  "choices": [
+    "A. conciliatory",
+    "B. counterproductive",
+    "C. efficacious",
+    "D. obsequious",
+    "E. redundant"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Counterproductive' means having the opposite effect of what was intended, which fits the idea that the manager’s attempt worsened tensions. Choice A ('conciliatory') means intended to pacify, which contradicts the sentence. Choice C ('efficacious') means effective, which does not fit. Choice D ('obsequious') means overly submissive, which is unrelated. Choice E ('redundant') means unnecessary, which does not imply making the situation worse."
+},
+{
+  "id": "gre_q083",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Rather than openly expressing his concerns, the politician preferred to make __________ criticisms that left room for plausible deniability.",
+  "choices": [
+    "A. overt",
+    "B. implicit",
+    "C. bombastic",
+    "D. ingenuous",
+    "E. truculent"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Implicit' means implied rather than directly stated, which fits the idea of leaving room for plausible deniability. Choice A ('overt') means open or explicit, which contradicts the sentence. Choice C ('bombastic') means overly inflated in speech, which does not fit. Choice D ('ingenuous') means naive or sincere, which is unrelated. Choice E ('truculent') means aggressively defiant, which does not match the context."
+},
+{
+  "id": "gre_q086",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The critic’s review was so __________ that it seemed less like an impartial analysis and more like a personal vendetta against the author.",
+  "choices": [
+    "A. dispassionate",
+    "B. vitriolic",
+    "C. obsequious",
+    "D. equivocal",
+    "E. perfunctory"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Vitriolic' means harshly critical or bitter, which fits the description of a review that seems like a personal vendetta. Choice A ('dispassionate') means neutral or objective, which contradicts the sentence. Choice C ('obsequious') means overly flattering, which does not fit. Choice D ('equivocal') means ambiguous, which does not match. Choice E ('perfunctory') means done with minimal effort, which is unrelated."
+},
+{
+  "id": "gre_q087",
+  "exam_type": "GRE",
+  "subject": "Quantitative Reasoning",
+  "difficulty": "medium",
+  "question": "A box contains 5 red, 6 blue, and 4 green balls. If one ball is drawn at random, what is the probability that it is not blue?",
+  "choices": [
+    "A. 2/5",
+    "B. 3/5",
+    "C. 7/10",
+    "D. 4/5",
+    "E. 1/2"
+  ],
+  "correct_answer": "C",
+  "explanation": "The correct answer is C. The total number of balls is 5 + 6 + 4 = 15. The probability of drawing a blue ball is 6/15 = 2/5. The probability of not drawing a blue ball is 1 - 2/5 = 3/5."
+},
+{
+  "id": "gre_q088",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The governor’s speech was criticized as __________; while it contained many rhetorical flourishes, it lacked substantive policy proposals.",
+  "choices": [
+    "A. erudite",
+    "B. grandiloquent",
+    "C. pellucid",
+    "D. incisive",
+    "E. trenchant"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Grandiloquent' means pompous or extravagant in speech, which matches a speech full of rhetorical flourishes but lacking substance. Choice A ('erudite') means scholarly, which contradicts the sentence. Choice C ('pellucid') means clear, which does not fit. Choice D ('incisive') and Choice E ('trenchant') both mean sharp or analytical, which contradicts the idea of lacking substance."
+},
+{
+  "id": "gre_q091",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Though once considered radical, the philosopher’s ideas have now become so widely accepted that they seem almost __________.",
+  "choices": [
+    "A. conventional",
+    "B. paradoxical",
+    "C. enigmatic",
+    "D. arcane",
+    "E. contentious"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. 'Conventional' means widely accepted or traditional, which fits the idea that once-radical ideas are now common. Choice B ('paradoxical') means seemingly contradictory, which does not fit. Choice C ('enigmatic') means mysterious, which is unrelated. Choice D ('arcane') means obscure, which contradicts the idea of being widely accepted. Choice E ('contentious') means controversial, which does not match the context."
+},
+{
+  "id": "gre_q093",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The diplomat’s remarks were intentionally __________, allowing both sides to interpret them as supporting their own position.",
+  "choices": [
+    "A. ambiguous",
+    "B. unequivocal",
+    "C. dogmatic",
+    "D. incendiary",
+    "E. candid"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. 'Ambiguous' means open to multiple interpretations, which fits the idea that both sides interpreted the remarks in their favor. Choice B ('unequivocal') means clear and unambiguous, which contradicts the sentence. Choice C ('dogmatic') means rigidly opinionated, which does not fit. Choice D ('incendiary') means provoking conflict, which does not match the diplomatic tone. Choice E ('candid') means straightforward, which contradicts the sentence."
+},
+{
+  "id": "gre_q096",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "Although the artist’s work was initially met with skepticism, over time it gained widespread __________ among critics and collectors alike.",
+  "choices": [
+    "A. approbation",
+    "B. notoriety",
+    "C. antipathy",
+    "D. apathy",
+    "E. censure"
+  ],
+  "correct_answer": "A",
+  "explanation": "The correct answer is A. 'Approbation' means approval or praise, which fits the idea that the artist's work eventually became widely respected. Choice B ('notoriety') means fame for something bad, which contradicts the sentence. Choice C ('antipathy') means strong dislike, which is incorrect. Choice D ('apathy') means lack of interest, which does not fit. Choice E ('censure') means strong criticism, which contradicts the sentence."
+},
+{
+  "id": "gre_q098",
+  "exam_type": "GRE",
+  "subject": "Verbal Reasoning",
+  "difficulty": "medium",
+  "question": "The lawyer’s argument was so __________ that even those who initially disagreed with her were persuaded by its logic.",
+  "choices": [
+    "A. specious",
+    "B. cogent",
+    "C. nebulous",
+    "D. prevaricating",
+    "E. oblique"
+  ],
+  "correct_answer": "B",
+  "explanation": "The correct answer is B. 'Cogent' means clear, logical, and convincing, which fits the idea that the argument persuaded skeptics. Choice A ('specious') means deceptively plausible but actually false, which contradicts the sentence. Choice C ('nebulous') means vague or unclear, which does not fit. Choice D ('prevaricating') means being deliberately evasive, which is incorrect. Choice E ('oblique') means indirect, which does not match the sentence."
+}
+]

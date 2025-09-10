@@ -1,0 +1,42 @@
+﻿Please implement the following features across app.py, practice.py, and related files, ensuring all existing UI and functionality (from previous prompts and ui_update_instructions.txt) remain intact. Implement EVERY detail EXACTLY as specified—do not skip any part of this prompt.
+1. Free Trial and Premium Question Limits:
+   * All users start with a free trial of 20 questions per exam type (e.g., GRE, USMLE_STEP_1).
+   * Premium users (subscribed via Stripe in subscriptions table) get unlimited questions.
+   * In practice.py, enforce the trial limit: query user_progress for the user’s answered questions per exam_type; if a trial user exceeds 20, redirect to pricing.html with a message: 'Trial limit (20 questions) reached! Upgrade to premium for unlimited access.'
+2. Background Question Generation for Premium Users:
+   * For premium users (checked via subscriptions where active=True), generate questions in the background (using a separate Flask route or background task, e.g., via threading or a scheduled job).
+   * Generate 20 questions at a time, tailored to the user’s strength:
+      * Query user_progress for the last 5 answers per exam_type.
+      * Calculate accuracy (correct / 5); if >80%, favor 'hard' difficulty; if <40%, favor 'easy'; otherwise, use 'medium'.
+      * Store these in a local cache (e.g., a dictionary or SQLite file, cached_questions.db) with fields: question_id, exam_type, question_text, options, correct_answer, difficulty, user_id.
+   * Cache questions locally on the app, accessible even offline.
+3. Local Caching and 200,000-Question Cap:
+   * Continue generating and caching questions until the total across all users and difficulties reaches 200,000.
+   * Once the cap is hit, stop API calls (log 'API generation stopped at 200,000 questions') and distribute the cached pool to users based on their strength (as above).
+   * Ensure the cache is persistent (e.g., save to cached_questions.db with SQLite) and loaded on app start in app.py.
+4. Offline Mode and API Failure Handling:
+   * If the API fails (e.g., billing exhausted or service down), pull questions from the local cache (log 'Serving cached questions due to API failure').
+   * Ensure the platform remains active offline, serving cached questions based on user strength.
+   * In practice.py, check API availability before fetching new questions; fallback to cache if unavailable.
+5. No Question Repetition (Except History):
+   * Ensure no question is repeated in active practice sessions by tracking used question_ids in session['used_questions'] and excluding them from new batches.
+   * If a user wants to review past questions, create a 'History' tab in profile.html:
+      * Query user_progress for all question_ids answered by the user.
+      * Display a table with columns: question_text, options, correct_answer, user_answer, result (Correct/Wrong), timestamp.
+      * Add a link from dashboard.html to /profile/history in app.py.
+6. Adaptive Learning and Distribution:
+   * Distribute cached questions adaptively: prioritize difficulty levels based on the user’s latest accuracy from user_progress.
+   * Log adjustments (e.g., ‘Serving medium difficulty questions for user X’).
+7. Technical Implementation:
+   * Update app.py to initialize the cache on startup (load cached_questions.db or start generation).
+   * Modify practice.py to:
+      * Check subscription status and question limit.
+      * Fetch or generate batches (20 for trial, unlimited for premium via cache).
+      * Handle offline mode and API failures.
+   * Add a new SQLite table cached_questions with columns: id (auto-increment), question_id, exam_type, question_text, options (JSON), correct_answer, difficulty, user_id, timestamp.
+   * Use Replit’s Secrets for any API keys if needed.
+8. Output:
+   * Show updated app.py, practice.py, profile.html, dashboard.html, cached_questions.db schema (SQL), and style.css (if adjusted).
+   * Provide logs showing cache initialization, question generation, and offline fallback.
+   * Include previews of dashboard.html and profile.html (history tab) for mobile (320px), tablet (768px), and desktop (1280px).
+MANDATORY: READ THIS PROMPT IN FULL AND CONFIRM IN YOUR RESPONSE THAT YOU HAVE IMPLEMENTED EVERY SECTION EXACTLY AS WRITTEN. IF ANY PART IS MISSED, ROLL BACK AND TRY AGAIN.

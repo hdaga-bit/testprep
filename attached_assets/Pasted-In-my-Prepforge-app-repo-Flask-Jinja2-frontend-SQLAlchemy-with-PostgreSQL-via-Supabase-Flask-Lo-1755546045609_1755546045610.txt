@@ -1,0 +1,41 @@
+In my Prepforge.app repo (Flask + Jinja2 frontend, SQLAlchemy with PostgreSQL via Supabase, Flask-Login for auth with 30-day sessions, Stripe for payments, xAI for question generation, Mixpanel for tracking, subscription gate with rate_limit decorator for 20 questions/day free and 10/min pro using user_activity table), fix the following issues and complete the free trial/paid user flow:
+
+1. UnicodeEncodeError in Flask-Login cookie digest: The traceback is:
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/app.py", line 920, in full_dispatch_request
+    return self.finalize_request(rv)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/app.py", line 941, in finalize_request
+    response = self.process_response(response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/app.py", line 1319, in process_response
+    response = self.ensure_sync(func)(response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask_login/login_manager.py", line 459, in _update_remember_cookie
+    self._set_cookie(response)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask_login/login_manager.py", line 482, in _set_cookie
+    data = encode_cookie(str(session["_user_id"]))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask_login/utils.py", line 40, in encode_cookie
+    return f"{payload}|{_cookie_digest(payload, key=key)}"
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask_login/utils.py", line 378, in _cookie_digest
+    key = _secret_key(key)
+          ^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask_login/utils.py", line 413, in _secret_key
+    key = key.encode("latin1")  # ensure bytes
+          ^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'latin-1' codec can't encode character '\u2019' in position 148: ordinal not in range(256)
+
+Fix this by ensuring SESSION_SECRET is ASCII-only (generate new if needed via os.urandom(24).hex()) and update app.config['SECRET_KEY'] = os.environ['SESSION_SECRET']. Test login/logout without errors.
+
+2. Stripe API integration: Stripe is partially set up but buttons lead to 500 errors. Wire Stripe checkout for free users to upgrade to pro ($15/month). Use STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET from Secrets. Create /api/create-checkout-session route for checkout (redirect to Stripe) and /webhook/stripe for fulfillment (update users table subscription_plan = 'pro' on checkout.session.completed). Use Stripe test mode. Track 'Checkout Initiated' and 'Subscription Upgraded' in Mixpanel with user_id.
+
+3. Buttons/CTAs not working: Most buttons lead to 500 internal server error. Wire all CTAs in templates/quiz.html: 'Generate Question' to /api/generate-questions, 'Submit Answer' to /api/submit-answer, 'Upgrade to Pro' to /api/create-checkout-session. Use JS fetch for API calls, display question/options/explanation, update score. Ensure no console errors in browser dev tools. Track 'Button Clicked' in Mixpanel with user_id, action, exam_type, topic.
+
+4. Complete free trial/paid flow: Free users (subscription_plan='free') limited to 20 questions/day per exam type (enforce in rate_limit). Paid users ('pro') unlimited with 10/min rate limit. On payment success (webhook), update subscription_plan. Test full flow: signup → free trial (20 questions) → upgrade button → checkout → webhook fulfillment → pro access.
+
+Use env vars for all keys (SESSION_SECRET, MIXPANEL_TOKEN, SUPABASE_URL, SUPABASE_KEY, XAI_API_KEY, STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET). Assume users table has id, email, subscription_plan; user_activity for limits; user_performance for scores. Import rate_limit from question_gate.py. Provide updated code for app.py, templates/quiz.html, static/js/quiz.js. Test with GRE algebra: free user generates 20 questions → 429 error; upgrade → pro, unlimited. Verify no 500 errors, Mixpanel events fire

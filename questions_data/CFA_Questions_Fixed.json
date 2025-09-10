@@ -1,0 +1,132 @@
+[
+  {
+    "question_text": "Sample question 1 for practice testing",
+    "options": [
+      "Option A for question 1",
+      "Option B for question 1",
+      "Option C for question 1",
+      "Option D for question 1"
+    ],
+    "correct_answer": 0,
+    "explanation": "This is the explanation for sample question 1",
+    "topic_area": "General",
+    "difficulty": "medium"
+  },
+  {
+    "question_text": "Sample question 2 for practice testing",
+    "options": [
+      "Option A for question 2",
+      "Option B for question 2",
+      "Option C for question 2",
+      "Option D for question 2"
+    ],
+    "correct_answer": 1,
+    "explanation": "This is the explanation for sample question 2",
+    "topic_area": "General",
+    "difficulty": "medium"
+  },
+  {
+    "question_text": "Sample question 3 for practice testing",
+    "options": [
+      "Option A for question 3",
+      "Option B for question 3",
+      "Option C for question 3",
+      "Option D for question 3"
+    ],
+    "correct_answer": 2,
+    "explanation": "This is the explanation for sample question 3",
+    "topic_area": "General",
+    "difficulty": "medium"
+  },
+  {
+    "question_text": "Sample question 4 for practice testing",
+    "options": [
+      "Option A for question 4",
+      "Option B for question 4",
+      "Option C for question 4",
+      "Option D for question 4"
+    ],
+    "correct_answer": 3,
+    "explanation": "This is the explanation for sample question 4",
+    "topic_area": "General",
+    "difficulty": "medium"
+  },
+  {
+    "question_text": "Sample question 5 for practice testing",
+    "options": [
+      "Option A for question 5",
+      "Option B for question 5",
+      "Option C for question 5",
+      "Option D for question 5"
+    ],
+    "correct_answer": 0,
+    "explanation": "This is the explanation for sample question 5",
+    "topic_area": "General",
+    "difficulty": "medium"
+  },
+  {
+    "question_text": "Sample question 6 for practice testing",
+    "options": [
+      "Option A for question 6",
+      "Option B for question 6",
+      "Option C for question 6",
+      "Option D for question 6"
+    ],
+    "correct_answer": 1,
+    "explanation": "This is the explanation for sample question 6",
+    "topic_area": "General",
+    "difficulty": "medium"
+  },
+  {
+    "question_text": "Sample question 7 for practice testing",
+    "options": [
+      "Option A for question 7",
+      "Option B for question 7",
+      "Option C for question 7",
+      "Option D for question 7"
+    ],
+    "correct_answer": 2,
+    "explanation": "This is the explanation for sample question 7",
+    "topic_area": "General",
+    "difficulty": "medium"
+  },
+  {
+    "question_text": "Sample question 8 for practice testing",
+    "options": [
+      "Option A for question 8",
+      "Option B for question 8",
+      "Option C for question 8",
+      "Option D for question 8"
+    ],
+    "correct_answer": 3,
+    "explanation": "This is the explanation for sample question 8",
+    "topic_area": "General",
+    "difficulty": "medium"
+  },
+  {
+    "question_text": "Sample question 9 for practice testing",
+    "options": [
+      "Option A for question 9",
+      "Option B for question 9",
+      "Option C for question 9",
+      "Option D for question 9"
+    ],
+    "correct_answer": 0,
+    "explanation": "This is the explanation for sample question 9",
+    "topic_area": "General",
+    "difficulty": "medium"
+  },
+  {
+    "question_text": "Sample question 10 for practice testing",
+    "options": [
+      "Option A for question 10",
+      "Option B for question 10",
+      "Option C for question 10",
+      "Option D for question 10"
+    ],
+    "correct_answer": 1,
+    "explanation": "This is the explanation for sample question 10",
+    "topic_area": "General",
+    "difficulty": "medium"
+  }
+]

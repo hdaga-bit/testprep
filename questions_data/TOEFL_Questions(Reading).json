@@ -1,0 +1,1502 @@
+[
+{
+  "id": "toefl_q001",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Photosynthesis is the process by which plants convert sunlight, carbon dioxide, and water into glucose and oxygen. This process not only provides food and energy to the plants themselves but also supports most life on Earth by producing oxygen and forming the basis of the food chain.\"\n\nWhat is the main idea of this passage?",
+  "choices": [
+    "A. Photosynthesis occurs only at night.",
+    "B. Photosynthesis is crucial for sustaining life on Earth.",
+    "C. Photosynthesis uses only carbon dioxide.",
+    "D. Photosynthesis destroys harmful organisms."
+  ],
+  "correct_answer": "B",
+  "explanation": "The gist of the passage emphasizes that photosynthesis is vital for life on Earth by producing oxygen and supporting the food chain. Choice A is incorrect because it states an opposite time frame, C is incomplete, and D is not discussed in the passage."
+},
+{
+  "id": "toefl_q002",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"During the Renaissance, artists began to experiment with perspective in their paintings. This innovation allowed them to create the illusion of depth on a flat surface, dramatically changing European art.\"\n\nWhat is the main point of this passage?",
+  "choices": [
+    "A. Renaissance artists used only religious themes.",
+    "B. The use of perspective revolutionized European painting.",
+    "C. Perspective was unknown before the Renaissance.",
+    "D. Renaissance art is defined solely by realism."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage’s gist is about the importance of perspective as an innovation that changed European art. Choices A, C, and D either narrow or overstate claims not directly supported by the passage."
+},
+{
+  "id": "toefl_q003",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The water cycle involves evaporation, condensation, and precipitation. Solar heat drives the process by causing water to evaporate from oceans and lakes, form clouds, and eventually return as rain or snow.\"\n\nWhich of the following best describes the role of the sun in the water cycle?",
+  "choices": [
+    "A. The sun cools water vapor to form clouds.",
+    "B. The sun provides energy for evaporation.",
+    "C. The sun directly creates precipitation.",
+    "D. The sun forms groundwater reserves."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that solar heat is responsible for evaporation. A misrepresents the sun’s role, C and D are not mentioned or implied in the passage."
+},
+{
+  "id": "toefl_q004",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Many historians consider the domestication of animals to be one of the most significant developments in human civilization. Domesticated animals provided reliable food sources, labor, and companionship, transforming nomadic lifestyles into more settled agricultural societies.\"\n\nWhat does the passage imply about domestication of animals?",
+  "choices": [
+    "A. It had little impact on nomadic societies.",
+    "B. It led to the decline of agriculture.",
+    "C. It made it possible for societies to become more settled.",
+    "D. It started only in the modern era."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage’s gist is that domesticating animals enabled more permanent, agricultural lifestyles. A is contradicted by the text, B is the opposite of what happened, and D is historically inaccurate."
+},
+{
+  "id": "toefl_q005",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Volcanoes occur where tectonic plates meet or at hot spots in the Earth’s mantle. When pressure builds up, molten rock, called magma, is forced to the surface, resulting in an eruption that can shape the landscape dramatically.\"\n\nWhat is the main purpose of this passage?",
+  "choices": [
+    "A. To explain how tectonic plate movement contributes to volcanic eruptions",
+    "B. To describe ways to predict volcanic eruptions",
+    "C. To show that volcanic eruptions only happen on islands",
+    "D. To encourage tourism near volcanoes"
+  ],
+  "correct_answer": "A",
+  "explanation": "The passage explains that volcanoes typically occur at plate boundaries or hot spots and how pressure leads to eruptions. B, C, and D are not supported by the passage’s gist."
+},
+{
+  "id": "toefl_q006",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Fossils are crucial to understanding Earth’s past. They provide snapshots of organisms that lived millions of years ago, offering insights into their evolution and the environmental conditions that shaped them.\"\n\nWhat can be inferred about fossils from this passage?",
+  "choices": [
+    "A. They rarely offer any information about past climates.",
+    "B. They are the primary evidence of biological evolution.",
+    "C. They are mostly found in volcanic rock formations.",
+    "D. They are considered unimportant to modern science."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage implies fossils are vital for studying how organisms evolved, making them a primary source of evidence. A contradicts the text’s statement that they provide environmental insights, C is not stated, and D conflicts with the passage emphasizing their importance."
+},
+{
+  "id": "toefl_q007",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"In classical conditioning, a neutral stimulus is repeatedly paired with an unconditioned stimulus until it elicits the same response as the unconditioned stimulus. This learning process was famously demonstrated in Pavlov’s experiments with dogs, where a bell sound eventually caused salivation.\"\n\nWhich of the following is the main point of the passage?",
+  "choices": [
+    "A. Dogs naturally salivate to the sound of any bell.",
+    "B. Classical conditioning involves learning through repeated associations.",
+    "C. Pavlov discovered that bells are inherently meaningful to animals.",
+    "D. A neutral stimulus has no role in learning."
+  ],
+  "correct_answer": "B",
+  "explanation": "The gist of the passage describes how classical conditioning works by pairing a neutral stimulus with an unconditioned stimulus. A and C misstate the process, and D contradicts the role of the neutral stimulus in learning."
+},
+{
+  "id": "toefl_q008",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The Great Barrier Reef, located off the coast of Australia, is the world’s largest coral reef system. It supports an immense diversity of marine life but is increasingly threatened by climate change, pollution, and overfishing.\"\n\nWhat does the passage suggest about the current state of the Great Barrier Reef?",
+  "choices": [
+    "A. It is expanding due to warmer oceans.",
+    "B. It is under stress from multiple environmental factors.",
+    "C. Its marine life remains unaffected by human activities.",
+    "D. It is located in the Atlantic Ocean."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage explicitly mentions that the reef is threatened by climate change, pollution, and overfishing. A contradicts the notion of threat, C is false given the mention of threats, and D is factually incorrect."
+},
+{
+  "id": "toefl_q009",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The printing press, invented by Johannes Gutenberg in the mid-15th century, revolutionized the distribution of information. It made books more affordable, fueling literacy rates and the spread of new ideas across Europe.\"\n\nWhich conclusion can be drawn from this passage?",
+  "choices": [
+    "A. The printing press was rarely used in Europe.",
+    "B. The printing press contributed significantly to increasing literacy.",
+    "C. Books were cheaper before the printing press than after.",
+    "D. Gutenberg’s invention remained unknown until the 20th century."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that the printing press made books more affordable, which helped increase literacy. Choices A, C, and D contradict the presented facts."
+},
+{
+  "id": "toefl_q010",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"In a typical market economy, prices are determined by the forces of supply and demand. When demand for a product exceeds its supply, prices tend to rise, signaling producers to increase output.\"\n\nAccording to the passage, which factor most directly causes prices to rise?",
+  "choices": [
+    "A. Surplus of goods",
+    "B. Decreased consumer interest",
+    "C. Excess demand",
+    "D. Government regulation"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that when demand exceeds supply, prices rise. A is the opposite of excess demand, B and D are not mentioned in the context of price increases in the passage."
+},
+{
+  "id": "toefl_q011",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The human skeletal system not only provides structural support but also serves as a reservoir for minerals such as calcium and phosphorus. Bones constantly remodel themselves, balancing mineral storage and release as needed.\"\n\nWhat is one function of the human skeletal system mentioned in the passage?",
+  "choices": [
+    "A. Filtering blood",
+    "B. Producing insulin",
+    "C. Storing minerals",
+    "D. Regulating temperature"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that bones serve as a reservoir for minerals. A, B, and D are not described as functions of bones in the text."
+},
+{
+  "id": "toefl_q012",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Archaeologists often use carbon dating to determine the age of organic materials. By measuring the decay of carbon-14 isotopes, they can estimate how many years have passed since an organism died.\"\n\nWhich of the following is true about carbon dating according to the passage?",
+  "choices": [
+    "A. It is used to determine the age of non-organic materials like metals.",
+    "B. It measures the remaining carbon-14 to estimate time since death.",
+    "C. It can only date materials less than 100 years old.",
+    "D. It is primarily used to study living organisms."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage explicitly explains that carbon dating measures carbon-14 decay to estimate age. A is incorrect because it is for organic materials, C is not stated, and D is contradicted (it’s used for once-living, now deceased materials)."
+},
+{
+  "id": "toefl_q013",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"In biology, symbiosis refers to a close and long-term biological interaction between two different biological organisms. Mutualism, a type of symbiosis, benefits both parties involved, such as bees pollinating flowers while obtaining nectar.\"\n\nWhat is the main idea of this passage?",
+  "choices": [
+    "A. Symbiosis only includes harmful relationships.",
+    "B. Bees do not benefit flowers in any way.",
+    "C. Symbiosis encompasses various relationships, including mutualism.",
+    "D. All organisms live in symbiotic relationships."
+  ],
+  "correct_answer": "C",
+  "explanation": "The gist is that symbiosis is a broad term for close interactions, with mutualism as one beneficial type. A is incorrect, B is contradicted by the example, and D is too general and not implied by the passage."
+},
+{
+  "id": "toefl_q014",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Henry Ford’s introduction of the assembly line streamlined automobile production, significantly reducing manufacturing time and costs. This efficiency made cars more affordable, contributing to the rise of personal vehicle ownership.\"\n\nWhich of the following can be inferred from the passage?",
+  "choices": [
+    "A. Assembly lines slowed production overall.",
+    "B. Ford’s invention made cars less accessible to the public.",
+    "C. Assembly lines increased affordability of cars.",
+    "D. Automobile production did not benefit from new methods."
+  ],
+  "correct_answer": "C",
+  "explanation": "From the passage, we can infer that the assembly line increased production efficiency, lowering costs and making cars more affordable. A, B, and D contradict the information provided."
+},
+{
+  "id": "toefl_q015",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Earth’s axial tilt is responsible for seasonal changes. As the planet orbits the sun, different hemispheres receive varying amounts of sunlight, causing temperature fluctuations throughout the year.\"\n\nWhich statement is supported by the passage?",
+  "choices": [
+    "A. The sun moves closer to Earth in summer.",
+    "B. Axial tilt leads to changes in sunlight distribution.",
+    "C. Earth does not have an axial tilt.",
+    "D. Seasons are caused solely by the moon’s phases."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that Earth’s axial tilt causes hemispheres to receive different sunlight levels, leading to seasons. Choices A, C, and D are either incorrect or not mentioned."
+},
+{
+  "id": "toefl_q016",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The term ‘Golden Age of Islam’ refers to a period between the 8th and 14th centuries when scholars in the Islamic world made significant contributions to mathematics, astronomy, medicine, and philosophy. Centers of learning such as Baghdad’s House of Wisdom flourished during this time.\"\n\nWhat does the passage highlight about the Golden Age of Islam?",
+  "choices": [
+    "A. It was marked by minimal scholarly activity.",
+    "B. It produced major scientific and intellectual achievements.",
+    "C. It lasted only from the 15th to the 16th century.",
+    "D. It involved the destruction of major libraries."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that the Golden Age of Islam saw important contributions in several academic fields. Choices A, C, and D are not supported by the passage."
+},
+{
+  "id": "toefl_q017",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Social learning theory suggests that individuals can learn behaviors by observing and imitating others, particularly when they see the behavior rewarded. This concept helps explain how cultural norms are passed through generations.\"\n\nWhich of the following best describes social learning theory based on the passage?",
+  "choices": [
+    "A. People learn only through direct personal experience.",
+    "B. Observation and imitation play a role in learning.",
+    "C. Rewards do not influence learning outcomes.",
+    "D. Learning cannot occur by watching others."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that social learning theory involves learning through observation and imitation, particularly when behaviors are reinforced. Choices A, C, and D contradict the gist."
+},
+{
+  "id": "toefl_q018",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Plate tectonics theory explains that Earth’s lithosphere is divided into several plates that move over the asthenosphere. The interactions of these plates cause seismic and volcanic activity and shape continental features.\"\n\nWhat can be inferred about continental features from this passage?",
+  "choices": [
+    "A. They never change over time.",
+    "B. They are formed solely by meteor impacts.",
+    "C. They are influenced by the movement of tectonic plates.",
+    "D. They are unaffected by tectonic movements."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that plate interactions shape continental features, so these features are influenced by tectonic movement. Choices A, B, and D are incorrect based on the text."
+},
+{
+  "id": "toefl_q019",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Orcas, also known as killer whales, are highly social marine mammals. They live in pods led by older females, using complex vocalizations that differ among groups, suggesting distinct orca cultures.\"\n\nWhat does the passage imply about orcas’ social structure?",
+  "choices": [
+    "A. Orcas live solitary lives.",
+    "B. They rarely communicate with each other.",
+    "C. Their groups are typically led by male orcas.",
+    "D. Pod organization and communication indicate cultural differences."
+  ],
+  "correct_answer": "D",
+  "explanation": "The passage notes that orcas have complex vocalizations and pods led by older females, suggesting distinct cultures. A, B, and C contradict the described social structure."
+},
+{
+  "id": "toefl_q020",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The concept of checks and balances is integral to many democratic systems. By distributing power among different branches of government, it prevents any single entity from becoming too powerful.\"\n\nWhich statement best reflects the passage’s main idea?",
+  "choices": [
+    "A. Checks and balances increase governmental corruption.",
+    "B. Checks and balances concentrate power in one branch.",
+    "C. Checks and balances help limit government power abuses.",
+    "D. Checks and balances eliminate all political disagreements."
+  ],
+  "correct_answer": "C",
+  "explanation": "The gist is that checks and balances distribute power to prevent abuses. A, B, and D are not supported by the passage."
+},
+{
+  "id": "toefl_q021",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The discovery of penicillin by Alexander Fleming in 1928 marked the beginning of modern antibiotics. Penicillin’s ability to kill bacteria without harming host cells revolutionized medicine and saved countless lives.\"\n\nWhich of the following does the passage suggest about penicillin?",
+  "choices": [
+    "A. It was discovered in the 18th century.",
+    "B. It harmed patients more than it helped them.",
+    "C. It specifically targets bacterial cells.",
+    "D. It rendered all medical treatments obsolete."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage highlights that penicillin kills bacteria without damaging host cells, implying it specifically targets bacterial cells. Choices A, B, and D are not supported."
+},
+{
+  "id": "toefl_q022",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"In economics, inflation refers to a general increase in prices and a fall in the purchasing power of money over time. Various factors, such as increased money supply or rising demand, can trigger inflation.\"\n\nWhich of the following can be inferred from the passage?",
+  "choices": [
+    "A. Inflation causes prices to decrease significantly.",
+    "B. Inflation always benefits consumers.",
+    "C. Inflation leads to money buying fewer goods and services.",
+    "D. Inflation occurs only when wages rise."
+  ],
+  "correct_answer": "C",
+  "explanation": "The gist is that with inflation, money’s value decreases as prices rise, meaning money buys fewer goods. A contradicts the definition, B is not stated, and D is overly narrow."
+},
+{
+  "id": "toefl_q023",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Asteroids are small, rocky objects that orbit the sun, mostly found in the asteroid belt between Mars and Jupiter. Scientists study them to learn about the early solar system, as they are remnants from its formation.\"\n\nWhat does the passage suggest about asteroids?",
+  "choices": [
+    "A. They are found only near Earth.",
+    "B. They contain clues about how the solar system developed.",
+    "C. They produce their own light.",
+    "D. They are remnants of former moons."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that asteroids are leftover materials from the early solar system, offering insight into its formation. A, C, and D are not supported by the text."
+},
+{
+  "id": "toefl_q024",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The rise of the Internet accelerated global communication, allowing people to share information instantly across vast distances. This development has reshaped industries, from retail to entertainment, and continues to influence social interactions worldwide.\"\n\nWhich of the following best describes the impact of the Internet according to the passage?",
+  "choices": [
+    "A. It slowed the pace of global communication.",
+    "B. It had no effect on the entertainment industry.",
+    "C. It has changed how businesses operate and how people interact.",
+    "D. It only affects people in urban areas."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage highlights the Internet’s influence on various industries and social interactions. Choices A, B, and D are contradicted by the text."
+},
+{
+  "id": "toefl_q025",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Friction is a force that opposes motion between two surfaces in contact. Without friction, it would be impossible to walk or drive safely, as there would be no grip.\"\n\nWhich statement is supported by the passage?",
+  "choices": [
+    "A. Friction always causes objects to accelerate.",
+    "B. Friction is necessary for stable movement.",
+    "C. Friction never exists between smooth surfaces.",
+    "D. Friction only occurs in liquids, not solids."
+  ],
+  "correct_answer": "B",
+  "explanation": "According to the passage, friction is essential for everyday movement like walking or driving. A, C, and D are not supported or are contradicted by the text."
+},
+{
+  "id": "toefl_q026",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"During the Middle Ages in Europe, feudalism was a dominant social and economic system. Lords granted land to vassals in exchange for military service, creating a hierarchy of mutual obligations.\"\n\nWhat is the passage mainly about?",
+  "choices": [
+    "A. The specifics of medieval tax collection",
+    "B. The reasons for the decline of feudalism",
+    "C. The structure of feudal relations in medieval Europe",
+    "D. The role of the merchant class in medieval times"
+  ],
+  "correct_answer": "C",
+  "explanation": "The gist is a description of feudalism’s social structure in medieval Europe. A, B, and D are not addressed in the passage."
+},
+{
+  "id": "toefl_q027",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Language acquisition in children often follows a similar developmental sequence, from babbling to forming complete sentences. Researchers study these stages to understand cognitive growth and the influence of environment on language skills.\"\n\nWhich conclusion about children’s language learning can be drawn from this passage?",
+  "choices": [
+    "A. Each child’s language development is completely unpredictable.",
+    "B. Language acquisition usually follows a common set of stages.",
+    "C. Children do not learn language in stages at all.",
+    "D. Environmental factors have no influence on language learning."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage indicates that children typically progress through stages in acquiring language. A, C, and D contradict this information."
+},
+{
+  "id": "toefl_q028",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The discovery of DNA’s double helix structure by Watson and Crick in 1953 was a milestone in biology. Their findings clarified how genetic information is stored and transferred, paving the way for modern genetics.\"\n\nWhich statement best reflects the significance of Watson and Crick’s discovery?",
+  "choices": [
+    "A. It proved that DNA was not important for heredity.",
+    "B. It showed exactly how traits are passed from one generation to the next.",
+    "C. It hindered further research in genetics.",
+    "D. It merely confirmed what was already widely known."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that understanding the double helix clarified genetic information storage and transfer, explaining how traits could be passed on. A, C, and D contradict the passage’s emphasis on progress."
+},
+{
+  "id": "toefl_q029",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Baroque music, which flourished in Europe from approximately 1600 to 1750, is characterized by grandiose, dramatic, and energetic spirit. Composers like Bach and Handel produced complex, richly textured works that remain influential today.\"\n\nWhat does the passage highlight about Baroque music?",
+  "choices": [
+    "A. It was an era of minimalistic and simple compositions.",
+    "B. It was restricted to vocal solos without instrumentation.",
+    "C. It featured grand, energetic compositions by notable composers.",
+    "D. It avoided complex textures and harmonies."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage describes Baroque music as grand, dramatic, and complex, citing Bach and Handel. Choices A, B, and D contradict these characteristics."
+},
+{
+  "id": "toefl_q030",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Saturn is well known for its prominent ring system, composed mainly of ice particles with smaller amounts of rocky debris. These rings are believed to be remnants of comets, asteroids, or shattered moons that were torn apart by Saturn’s gravity.\"\n\nWhich of the following can be inferred about Saturn’s rings from the passage?",
+  "choices": [
+    "A. They are entirely composed of liquid water.",
+    "B. They formed from various celestial bodies influenced by Saturn’s gravity.",
+    "C. They no longer exist in the present day.",
+    "D. They are too small to be seen from Earth."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage indicates that the rings likely originated from comets, asteroids, or moons torn apart by gravitational forces. Choices A, C, and D contradict or are not supported by the text."
+},
+{
+  "id": "toefl_q031",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Cognitive dissonance is the mental discomfort experienced when holding two conflicting beliefs or values. To reduce this discomfort, people often adjust their attitudes, beliefs, or behaviors.\"\n\nWhat does the passage suggest about cognitive dissonance?",
+  "choices": [
+    "A. It never leads to any change in beliefs.",
+    "B. It occurs only when people encounter new technologies.",
+    "C. It can motivate individuals to alter their beliefs or behaviors.",
+    "D. It is unrelated to mental discomfort."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that people attempt to relieve this discomfort by adjusting their attitudes, beliefs, or actions. A, B, and D contradict the definition given."
+},
+{
+  "id": "toefl_q032",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The Industrial Revolution, which began in Britain in the late 18th century, drastically changed production methods. The use of machines and factories led to mass production and a shift from agrarian societies to urban industrial centers.\"\n\nWhich of the following is a direct outcome of the Industrial Revolution mentioned in the passage?",
+  "choices": [
+    "A. Decreased use of machines in production",
+    "B. The growth of large urban factory cities",
+    "C. A return to purely agrarian living",
+    "D. Slower production processes"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage explicitly states that industrialization led to a shift toward urban centers. Choices A, C, and D contradict the impact of the Industrial Revolution as described."
+},
+{
+  "id": "toefl_q033",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Van Gogh’s post-impressionist style is noted for its bold colors and dramatic, impulsive brushwork. His works, though not widely appreciated during his lifetime, heavily influenced 20th-century art.\"\n\nWhich conclusion does the passage support?",
+  "choices": [
+    "A. Van Gogh’s art was universally acclaimed in his time.",
+    "B. His style involved restrained use of color.",
+    "C. Van Gogh had little influence on later artists.",
+    "D. His innovative techniques paved the way for modern art movements."
+  ],
+  "correct_answer": "D",
+  "explanation": "The passage states that Van Gogh’s bold style influenced 20th-century art, suggesting he paved the way for modern movements. Choices A, B, and C contradict details in the text."
+},
+{
+  "id": "toefl_q034",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Seismographs detect and record the vibrations caused by earthquakes. By analyzing the waves, scientists can determine the quake’s magnitude and locate its epicenter.\"\n\nWhich statement is true based on the passage?",
+  "choices": [
+    "A. Seismographs are unable to measure earthquake magnitude.",
+    "B. Seismographs only work during volcanic eruptions.",
+    "C. Scientists use seismograph data to find an earthquake’s epicenter.",
+    "D. Earthquakes do not produce vibrations."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage clearly states that by analyzing vibrations recorded by seismographs, scientists can locate the epicenter. A, B, and D are contradicted by the text."
+},
+{
+  "id": "toefl_q035",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Many social scientists argue that culture can be seen as a toolkit—individuals draw on cultural ‘tools’ such as values, norms, and symbols to navigate social situations. This perspective emphasizes the flexibility of culture in shaping behavior.\"\n\nWhat is the main idea of the passage?",
+  "choices": [
+    "A. Culture completely determines every action.",
+    "B. Culture is fixed and unchanging.",
+    "C. Culture provides a set of tools that people use in various contexts.",
+    "D. Culture has no impact on how people behave."
+  ],
+  "correct_answer": "C",
+  "explanation": "The gist is that culture functions like a toolkit, offering various elements that guide behavior. A, B, and D contradict the passage’s emphasis on flexibility and influence."
+},
+{
+  "id": "toefl_q036",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The Amazon rainforest plays a critical role in regulating the planet’s climate. Its dense vegetation absorbs large amounts of carbon dioxide, helping to mitigate the effects of global warming.\"\n\nWhich conclusion can be drawn from the passage?",
+  "choices": [
+    "A. The Amazon has no effect on global temperatures.",
+    "B. Preserving the Amazon can help combat climate change.",
+    "C. The Amazon releases more carbon dioxide than it absorbs.",
+    "D. The Amazon does not contain dense vegetation."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage highlights the rainforest’s role in absorbing CO₂. Therefore, preserving it can help reduce greenhouse gases. A, C, and D are contradicted by the text."
+},
+{
+  "id": "toefl_q037",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Classical liberalism emphasizes individual freedoms and limited government intervention. It advocates for free markets, private property, and minimal state involvement in personal affairs.\"\n\nWhat does the passage suggest about classical liberalism?",
+  "choices": [
+    "A. It promotes heavy regulation of private property.",
+    "B. It prioritizes collective ownership over individual rights.",
+    "C. It supports minimal government interference in economic and personal matters.",
+    "D. It discourages free markets."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage clearly states that classical liberalism supports individual liberties, private property, and minimal government interference. Choices A, B, and D contradict these principles."
+},
+{
+  "id": "toefl_q038",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Impressionist painters, such as Monet and Renoir, aimed to capture the effects of light and movement rather than precise details. Their work often featured visible brushstrokes and vibrant colors to convey fleeting impressions of a scene.\"\n\nWhich of the following best describes the focus of Impressionist painters?",
+  "choices": [
+    "A. Achieving exact photographic realism",
+    "B. Depicting the play of light and movement in scenes",
+    "C. Eliminating color from their artwork",
+    "D. Concentrating on historical events"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage mentions Impressionists focusing on capturing light and movement, not precise detail. A, C, and D are not supported by the text."
+},
+{
+  "id": "toefl_q039",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Oceans cover around 70% of Earth’s surface and contain diverse ecosystems. Coral reefs, kelp forests, and deep-sea vents each support unique forms of marine life, showcasing the planet’s biological richness.\"\n\nWhich statement is supported by the passage?",
+  "choices": [
+    "A. Oceans occupy a small fraction of Earth’s surface.",
+    "B. There is very little variety in marine ecosystems.",
+    "C. Different oceanic regions host distinct species communities.",
+    "D. Coral reefs and kelp forests are nonexistent."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage stresses the variety of marine ecosystems, indicating distinct communities in different oceanic regions. Choices A, B, and D contradict these facts."
+},
+{
+  "id": "toefl_q040",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Marie Curie conducted pioneering research on radioactivity, discovering the elements polonium and radium. Her groundbreaking work led to advances in medical treatments and earned her two Nobel Prizes.\"\n\nWhat does the passage imply about Marie Curie’s work?",
+  "choices": [
+    "A. It had little significance in scientific research.",
+    "B. It was ignored by the scientific community.",
+    "C. It contributed to significant developments in medicine.",
+    "D. It involved no discovery of new elements."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage highlights that Curie’s discoveries in radioactivity contributed to progress in medical treatments. Choices A, B, and D contradict the given information."
+},
+{
+  "id": "toefl_q041",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Cloud computing allows on-demand access to shared computing resources, enabling users to store and process data in remote servers. This technology has significantly reduced the need for local hardware and maintenance.\"\n\nWhich of the following is a benefit of cloud computing mentioned in the passage?",
+  "choices": [
+    "A. It increases local hardware requirements.",
+    "B. It eliminates the need for internet connectivity.",
+    "C. It allows users to store data on distant servers and reduce hardware upkeep.",
+    "D. It prevents data from being accessed remotely."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that cloud computing reduces the need for local hardware by allowing data storage and processing on remote servers. Choices A, B, and D contradict that point."
+},
+{
+  "id": "toefl_q042",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Migratory birds travel long distances seasonally to find optimal breeding or feeding grounds. These journeys can span thousands of miles, often guided by instinct and environmental cues such as the Earth’s magnetic field.\"\n\nWhat can be inferred about migratory birds from this passage?",
+  "choices": [
+    "A. They migrate randomly with no predictable pattern.",
+    "B. They rely on various natural cues to navigate vast distances.",
+    "C. They do not need to find new feeding grounds.",
+    "D. Their migrations are typically only a few miles long."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage mentions instinct and environmental cues like the Earth’s magnetic field, indicating multiple navigational tools for long journeys. A, C, and D are contradicted."
+},
+{
+  "id": "toefl_q043",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Atoms consist of protons, neutrons, and electrons. The protons and neutrons reside in the nucleus, while electrons orbit around this central core, influencing chemical bonds and reactions.\"\n\nWhich detail about atoms is supported by the passage?",
+  "choices": [
+    "A. Electrons are located in the nucleus.",
+    "B. Protons carry no charge.",
+    "C. Electrons play a role in forming chemical bonds.",
+    "D. Neutrons orbit the electrons."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage explicitly states electrons orbit the nucleus and influence chemical bonding. A, B, and D contradict standard atomic structure."
+},
+{
+  "id": "toefl_q044",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The study of linguistics involves analyzing language form, meaning, and context. By examining syntax, phonetics, and semantics, linguists gain insights into how languages are structured and how they evolve over time.\"\n\nWhat is the main purpose of this passage?",
+  "choices": [
+    "A. To prove that all languages have identical syntax",
+    "B. To introduce the scope and methods of linguistics",
+    "C. To teach the pronunciation rules of one language",
+    "D. To show that languages never change"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage explains what linguistics studies and how it does so, introducing its scope. Choices A, C, and D are not supported by the passage."
+},
+{
+  "id": "toefl_q045",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Mangroves are salt-tolerant trees that thrive in coastal regions of the tropics. They protect shorelines from erosion and serve as nurseries for many marine species.\"\n\nWhich of the following is true about mangroves based on the passage?",
+  "choices": [
+    "A. They can only survive in freshwater environments.",
+    "B. They are crucial for coastal protection and marine life.",
+    "C. They are found exclusively in cold climates.",
+    "D. They have no ecological value."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that mangroves protect shorelines and provide nursery habitats for marine species, indicating their ecological importance. Choices A, C, and D contradict the provided information."
+},
+{
+  "id": "toefl_q046",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"E-commerce refers to the buying and selling of goods or services using the internet. It has enabled businesses to reach global markets more easily and consumers to shop conveniently from home.\"\n\nWhat is the primary advantage of e-commerce mentioned in the passage?",
+  "choices": [
+    "A. It limits consumer choices.",
+    "B. It makes global markets more accessible.",
+    "C. It eliminates competition between businesses.",
+    "D. It prevents people from shopping online."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage mentions that e-commerce helps businesses reach global markets easily, providing convenience for consumers. Choices A, C, and D contradict the text."
+},
+{
+  "id": "toefl_q047",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Historical linguistics traces how languages change over time. By comparing older texts with modern usage, researchers can detect shifts in grammar, vocabulary, and pronunciation that indicate language evolution.\"\n\nWhich of the following best describes the work of historical linguists?",
+  "choices": [
+    "A. They attempt to prevent languages from changing.",
+    "B. They analyze language changes over extended periods.",
+    "C. They focus exclusively on modern slang terms.",
+    "D. They deny that any evolution occurs in language."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that historical linguists study language changes over time by comparing historical and current forms. Choices A, C, and D are inconsistent with the text."
+},
+{
+  "id": "toefl_q048",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Modern architecture often emphasizes functionality and simplicity. Architects like Le Corbusier and Mies van der Rohe designed structures that were sleek and free of unnecessary ornamentation.\"\n\nWhat does the passage suggest about modern architecture?",
+  "choices": [
+    "A. It focuses on ornate and decorative elements.",
+    "B. It values clean lines and minimalistic design.",
+    "C. It is primarily influenced by ancient Roman styles.",
+    "D. It has no significant figures or proponents."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage mentions simplicity and a lack of ornamentation, suggesting a minimalist aesthetic. Choices A, C, and D contradict the discussion of functional and sleek design."
+},
+{
+  "id": "toefl_q049",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Enzymes act as catalysts in biochemical reactions, speeding up processes that would otherwise occur too slowly to sustain life. Each enzyme is specific to a particular substrate, fitting together like a lock and key.\"\n\nWhich of the following is a key characteristic of enzymes described in the passage?",
+  "choices": [
+    "A. They slow down chemical reactions.",
+    "B. They can bind to any molecule indiscriminately.",
+    "C. They have a specific substrate they act on.",
+    "D. They are used up after one reaction."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage notes that enzymes have specificity for substrates, fitting them like a lock and key. Choices A, B, and D contradict standard enzyme behavior."
+},
+{
+  "id": "toefl_q050",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The Harlem Renaissance was a cultural explosion of African American art, literature, and music in the 1920s. Figures like Langston Hughes and Zora Neale Hurston gained prominence, shaping American culture with their creative works.\"\n\nWhat does the passage suggest about the Harlem Renaissance?",
+  "choices": [
+    "A. It was unrelated to African American cultural expression.",
+    "B. It took place primarily in the 1890s.",
+    "C. It significantly influenced broader American culture.",
+    "D. It discouraged African American artistic development."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage indicates that the Harlem Renaissance shaped American culture through art and literature by prominent African American figures. Choices A, B, and D contradict that statement."
+},
+{
+  "id": "toefl_q051",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The Fourier transform is a mathematical method used to decompose a function into its constituent frequencies. It's widely applied in signal processing to analyze waveforms in fields such as engineering and physics.\" \n\nWhat is the primary purpose of the Fourier transform according to the passage?",
+  "choices": [
+    "A. To eliminate unnecessary frequencies from a signal",
+    "B. To break down a function into simpler frequency components",
+    "C. To convert mathematical functions into electrical signals",
+    "D. To reduce wave amplitude to zero"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that the Fourier transform decomposes a function into constituent frequencies. A, C, and D do not accurately reflect the transform’s described purpose."
+},
+{
+  "id": "toefl_q052",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The bubonic plague, known as the Black Death, ravaged Europe in the mid-14th century. It drastically reduced the population, leading to economic and social upheavals that transformed medieval society.\" \n\nWhich of the following best describes a consequence of the bubonic plague mentioned in the passage?",
+  "choices": [
+    "A. A population increase spurred economic growth",
+    "B. Society remained unchanged despite population loss",
+    "C. Significant social and economic disruption occurred",
+    "D. The plague had no effect on Europe’s medieval structure"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage indicates that the dramatic population decline caused major social and economic shifts. A, B, and D are contradicted by the text."
+},
+{
+  "id": "toefl_q053",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"A biome is a large community of plants and animals occupying a distinct region. Terrestrial biomes, like deserts and rainforests, are defined primarily by their climate and vegetation. Aquatic biomes, such as coral reefs, depend on water conditions.\" \n\nWhat is the main idea of the passage?",
+  "choices": [
+    "A. All biomes are deserts or rainforests",
+    "B. Biomes are large ecological communities characterized by climate and vegetation",
+    "C. Animals determine which biome exists in a region",
+    "D. Aquatic biomes do not rely on environmental factors"
+  ],
+  "correct_answer": "B",
+  "explanation": "The gist is that biomes are broad ecological communities distinguished by their environment, such as climate (for terrestrial) and water conditions (for aquatic). Choices A, C, and D conflict with the passage."
+},
+{
+  "id": "toefl_q054",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"In psychology, the 'Big Five' personality traits are openness, conscientiousness, extraversion, agreeableness, and neuroticism. These traits provide a framework for understanding individual differences in behavior.\" \n\nWhich statement is supported by the passage?",
+  "choices": [
+    "A. Personality traits are identical for all humans",
+    "B. The Big Five model explains variations in how people think and act",
+    "C. Neuroticism and extraversion are unrelated to behavior",
+    "D. All five traits must be identical for two people to get along"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that the Big Five traits help explain individual behavioral differences. Choices A, C, and D contradict that premise."
+},
+{
+  "id": "toefl_q055",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The electromagnetic spectrum encompasses a range of radiation types, from radio waves with the longest wavelengths to gamma rays with the shortest. Visible light lies between infrared and ultraviolet radiation.\" \n\nWhich conclusion can be drawn from the passage?",
+  "choices": [
+    "A. Visible light has the longest wavelength in the electromagnetic spectrum",
+    "B. Radio waves have shorter wavelengths than visible light",
+    "C. Gamma rays have extremely short wavelengths compared to radio waves",
+    "D. The electromagnetic spectrum excludes visible light"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage points out that gamma rays have the shortest wavelengths, while radio waves have the longest. Choices A, B, and D contradict these specifics."
+},
+{
+  "id": "toefl_q056",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The domestication of wheat was a pivotal moment in agricultural history, providing a stable food source that allowed human settlements to expand. Over generations, farmers selected for traits like larger seeds and easier threshing.\" \n\nWhat does the passage suggest about wheat domestication?",
+  "choices": [
+    "A. It did not influence human societies significantly",
+    "B. It involved deliberate selection of beneficial plant characteristics",
+    "C. It led to smaller seeds over time",
+    "D. It discouraged permanent human settlements"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage explicitly states that farmers chose traits like larger seeds and easier threshing. A, C, and D are contradicted by the text."
+},
+{
+  "id": "toefl_q057",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Romantic poetry of the late 18th and early 19th centuries often emphasized emotion, individualism, and a reverence for nature. Poets like Wordsworth and Coleridge wrote about personal experience and the sublime in the natural world.\" \n\nWhich is the main characteristic of Romantic poetry mentioned in the passage?",
+  "choices": [
+    "A. Strict adherence to classical forms",
+    "B. Focus on urban life and industrialization",
+    "C. Emphasis on emotional expression and nature",
+    "D. Rejection of personal experiences in writing"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage highlights that Romantic poetry championed intense emotion and the splendor of nature. A, B, and D contradict the described focus."
+},
+{
+  "id": "toefl_q058",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Subduction zones form where one tectonic plate slides beneath another into the mantle. These zones can generate powerful earthquakes and lead to volcanic activity, often forming mountain ranges along continental margins.\" \n\nWhich statement about subduction zones is supported by the passage?",
+  "choices": [
+    "A. They are areas where tectonic plates drift apart",
+    "B. They are unlikely to cause any seismic activity",
+    "C. They commonly produce significant geological events like earthquakes and volcanoes",
+    "D. They do not contribute to mountain formation"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage explains that subduction zones can trigger strong quakes, volcanic activity, and mountain formation. Choices A, B, and D are inconsistent with the text."
+},
+{
+  "id": "toefl_q059",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"A controlled experiment isolates the effect of a single independent variable on a dependent variable, while all other factors are held constant. This method allows researchers to determine cause-and-effect relationships with greater certainty.\" \n\nWhat is the primary goal of a controlled experiment?",
+  "choices": [
+    "A. To manipulate multiple variables at once",
+    "B. To maintain as many confounding factors as possible",
+    "C. To identify the impact of one specific factor on an outcome",
+    "D. To focus on observational data rather than cause-and-effect"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that a controlled experiment aims to isolate the effect of one variable. Choices A, B, and D contradict the purpose described."
+},
+{
+  "id": "toefl_q060",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"An ecosystem’s resilience is its ability to recover from disturbances such as storms or fires. High biodiversity often boosts resilience, because multiple species can fulfill similar roles, reducing dependency on a single species.\" \n\nWhat is the role of biodiversity in an ecosystem’s resilience?",
+  "choices": [
+    "A. It makes ecosystems less capable of coping with disturbances",
+    "B. It ensures that only one species dominates all ecological functions",
+    "C. It increases the system’s capacity to bounce back from disruptions",
+    "D. It is unrelated to how an ecosystem handles change"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage notes that diverse species can fulfill overlapping functions, helping the ecosystem recover more easily from disturbances. A, B, and D contradict that idea."
+},
+{
+  "id": "toefl_q061",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"In finance, diversification is the practice of investing in a variety of assets to reduce overall risk. If one investment performs poorly, others may offset the loss, stabilizing the portfolio’s returns.\" \n\nWhich statement best reflects the purpose of diversification according to the passage?",
+  "choices": [
+    "A. To maximize risk by focusing on a single asset class",
+    "B. To eliminate any chance of loss",
+    "C. To spread risk and help balance potential losses",
+    "D. To concentrate resources in one profitable investment"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that diversification involves holding multiple assets to mitigate losses. Choices A, B, and D contradict that rationale."
+},
+{
+  "id": "toefl_q062",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"In geology, erosion is the gradual removal of rock or soil by natural forces like wind or water. Over time, erosion shapes landscapes, creating features such as valleys, canyons, and coastal cliffs.\" \n\nWhat does the passage suggest about erosion?",
+  "choices": [
+    "A. It occurs instantly and has minimal effect on landscapes",
+    "B. It is solely caused by human activity",
+    "C. It is a slow process that can dramatically shape geographic features",
+    "D. It does not contribute to the formation of valleys or canyons"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage says erosion gradually alters landscapes and forms notable geographic structures. Choices A, B, and D conflict with the text."
+},
+{
+  "id": "toefl_q063",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Antibiotic resistance emerges when bacteria evolve mechanisms to survive drug treatments. Overuse and misuse of antibiotics accelerate this process, leading to strains of bacteria that are harder to treat.\" \n\nWhich conclusion can be drawn from the passage?",
+  "choices": [
+    "A. Antibiotics are ineffective against any bacteria",
+    "B. Antibiotic resistance can increase if medications are misused",
+    "C. Bacteria never develop resistance through evolution",
+    "D. Overuse of antibiotics decreases the likelihood of drug-resistant bacteria"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage explicitly states that overuse and misuse hasten resistance in bacteria. A, C, and D contradict the discussion of bacterial adaptation."
+},
+{
+  "id": "toefl_q064",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Renaissance humanism was an intellectual movement that emphasized the study of classical texts, individual potential, and achievements. It significantly influenced art, literature, and education in 15th-century Europe.\" \n\nWhich statement about Renaissance humanism is supported by the passage?",
+  "choices": [
+    "A. It discouraged the study of classical works",
+    "B. It focused solely on religious doctrine",
+    "C. It promoted the value of human potential and learning",
+    "D. It had no impact on Renaissance art or education"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage mentions that humanism emphasized classical studies and individual potential, shaping art and education. Choices A, B, and D conflict with the text."
+},
+{
+  "id": "toefl_q065",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Sociologists note that social stratification, or ranking people in a hierarchy, can be based on class, race, gender, or other factors. This hierarchy often determines individuals’ access to resources and power.\" \n\nAccording to the passage, what is the effect of social stratification?",
+  "choices": [
+    "A. It has no influence on resource distribution",
+    "B. It ensures equal power for all members of society",
+    "C. It influences how resources and power are allocated",
+    "D. It eliminates class distinctions within a community"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage indicates that social stratification impacts who has access to resources and authority. Choices A, B, and D contradict this."
+},
+{
+  "id": "toefl_q066",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"A keystone species plays a critical role in maintaining the structure of an ecosystem. Its removal can trigger significant changes or even the collapse of local biodiversity.\"\n\nWhat does the passage suggest about keystone species?",
+  "choices": [
+    "A. They have minimal impact on their ecosystems",
+    "B. Their loss can lead to major ecological disturbances",
+    "C. They are easily replaced by other species",
+    "D. They only exist in desert environments"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage emphasizes that removing a keystone species can dramatically disrupt an ecosystem. A, C, and D contradict the statement."
+},
+{
+  "id": "toefl_q067",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Quantum entanglement is a phenomenon where particles remain connected so that the state of one particle can instantly influence the state of another, regardless of distance. Einstein famously called this 'spooky action at a distance.'\"\n\nWhich statement is supported by this passage?",
+  "choices": [
+    "A. Entanglement only applies to large, macroscopic objects",
+    "B. Distance does not affect entangled particles’ connected states",
+    "C. Einstein fully understood and accepted entanglement without skepticism",
+    "D. Entangled particles are always visible to the naked eye"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage clearly notes that entangled particles can affect each other instantly across any distance. Choices A, C, and D are not supported by the text."
+},
+{
+  "id": "toefl_q068",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"In music theory, a chord progression is a series of chords placed in a specific sequence. Common progressions like the I-IV-V-I pattern can evoke particular moods or feelings in Western tonal music.\" \n\nWhat can be inferred about chord progressions from the passage?",
+  "choices": [
+    "A. They lack any emotional effect on listeners",
+    "B. They are random and cannot be categorized",
+    "C. They can influence the emotional character of a piece",
+    "D. They never repeat within a piece of music"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage indicates that certain chord progressions, like the I-IV-V-I, can elicit specific moods. Choices A, B, and D contradict this notion."
+},
+{
+  "id": "toefl_q069",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Andesitic volcanoes, common in subduction zones, produce explosive eruptions due to viscous magma. In contrast, shield volcanoes with basaltic lava often have gentler, more effusive eruptions.\"\n\nWhat is the main idea of the passage?",
+  "choices": [
+    "A. All volcanoes erupt in the same way",
+    "B. Andesitic magma typically causes less explosive eruptions",
+    "C. Volcano eruption styles vary based on the type of magma",
+    "D. Shield volcanoes are more explosive than andesitic ones"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage compares andesitic volcanoes’ explosive eruptions with shield volcanoes’ gentler flows, highlighting how magma composition affects eruption style. Choices A, B, and D conflict with the text."
+},
+{
+  "id": "toefl_q070",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Greenhouse gases, such as carbon dioxide and methane, trap heat in Earth’s atmosphere. This natural process maintains habitable temperatures, but human activities have increased greenhouse gas concentrations, intensifying global warming.\" \n\nWhich statement is supported by the passage?",
+  "choices": [
+    "A. Greenhouse gases are always detrimental to life",
+    "B. Increased levels of greenhouse gases can amplify global warming",
+    "C. Greenhouse gases do not retain heat in the atmosphere",
+    "D. Human activities have had no effect on greenhouse gas emissions"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage explains that greenhouse gases help keep Earth warm but that human-driven increases intensify warming. A, C, and D conflict with this explanation."
+},
+{
+  "id": "toefl_q071",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The scientific method involves formulating a hypothesis, conducting experiments, analyzing data, and drawing conclusions. This systematic approach aims to minimize biases and ensure reproducibility in research.\" \n\nWhat is the primary purpose of the scientific method according to the passage?",
+  "choices": [
+    "A. To rely on guesswork and tradition",
+    "B. To promote bias in scientific studies",
+    "C. To systematically test ideas and reduce errors",
+    "D. To prevent experiments from being replicated"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that the scientific method aims to reduce bias and enhance reproducibility through systematic testing. Choices A, B, and D contradict this purpose."
+},
+{
+  "id": "toefl_q072",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Thomas Edison’s development of practical electric lighting in the late 19th century transformed daily life. Electric lights replaced gas lamps in homes and streets, extending work and leisure hours.\" \n\nWhich conclusion can be drawn from the passage?",
+  "choices": [
+    "A. Electric lighting did not impact social or work patterns",
+    "B. Edison’s invention helped lengthen available productive time",
+    "C. Gas lamps remained the only source of light after Edison’s work",
+    "D. Electric lights were impractical for everyday use"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage explains that electric lights allowed for longer work and leisure time, clearly indicating extended productivity. Choices A, C, and D contradict this statement."
+},
+{
+  "id": "toefl_q073",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"In anthropology, the concept of cultural relativism posits that an individual’s beliefs and activities should be understood within their cultural context. This idea counters ethnocentrism, which judges other cultures by one’s own standards.\" \n\nWhat is the essence of cultural relativism according to the passage?",
+  "choices": [
+    "A. One culture’s values are universally superior",
+    "B. All societies must adhere to a single moral code",
+    "C. Cultures should be evaluated based on their own norms and values",
+    "D. Cultures must be judged using external criteria"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that cultural relativism involves interpreting beliefs and practices by each culture’s standards, opposing ethnocentrism. Choices A, B, and D contradict the text."
+},
+{
+  "id": "toefl_q074",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself. Prime numbers are fundamental in mathematics, especially in number theory and cryptography.\" \n\nWhich statement is supported by the passage regarding prime numbers?",
+  "choices": [
+    "A. They can be divided by many different numbers",
+    "B. They are exclusively even numbers",
+    "C. They have exactly two distinct positive divisors",
+    "D. They are irrelevant in advanced mathematics"
+  ],
+  "correct_answer": "C",
+  "explanation": "Prime numbers can only be divided by 1 and themselves, giving them two divisors. A, B, and D contradict the definition and significance stated in the passage."
+},
+{
+  "id": "toefl_q075",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Leonardo da Vinci was a polymath who excelled in art, science, engineering, and anatomy. His sketches, such as the Vitruvian Man, reflect a deep understanding of human proportions and mechanics.\" \n\nWhat does the passage suggest about Leonardo da Vinci?",
+  "choices": [
+    "A. He focused solely on painting religious scenes",
+    "B. He had expertise in multiple disciplines beyond art",
+    "C. He avoided studying human proportions or anatomy",
+    "D. He was uninterested in scientific investigations"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage calls Leonardo a polymath skilled in many areas, including art, science, and engineering. Choices A, C, and D conflict with this portrayal."
+},
+{
+  "id": "toefl_q076",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Plateaus are elevated flatlands that often form when upwelling of volcanic magma or tectonic uplift raises a large region. Over time, erosion can further shape these flat regions into dramatic landscapes.\" \n\nWhich statement about plateaus is supported by the passage?",
+  "choices": [
+    "A. They are always located at sea level",
+    "B. They cannot form through tectonic processes",
+    "C. They are raised, relatively flat areas shaped by tectonics and erosion",
+    "D. They form only through sediment accumulation in valleys"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage explains that plateaus rise due to magma or uplift and are then sculpted by erosion. A, B, and D are contradicted by these details."
+},
+{
+  "id": "toefl_q077",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The nucleus of a eukaryotic cell contains genetic material in the form of DNA. This DNA is organized into chromosomes, which direct the cell’s growth, function, and reproduction.\" \n\nBased on the passage, what is the primary role of chromosomes in a eukaryotic cell?",
+  "choices": [
+    "A. They generate energy for the cell",
+    "B. They contain the cell’s genetic instructions",
+    "C. They expel waste products from the nucleus",
+    "D. They remove all proteins from the cytoplasm"
+  ],
+  "correct_answer": "B",
+  "explanation": "Chromosomes house DNA, which governs cell activities. Choices A, C, and D are not aligned with the text."
+},
+{
+  "id": "toefl_q078",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Gravity is a fundamental force that attracts objects with mass toward each other. On Earth, it gives weight to objects and causes them to fall toward the ground when dropped.\" \n\nWhat can be inferred about gravity from the passage?",
+  "choices": [
+    "A. It repels objects with mass from each other",
+    "B. It is the only force acting on falling objects",
+    "C. It provides the downward force causing objects to have weight",
+    "D. It is irrelevant outside Earth’s atmosphere"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage indicates gravity pulls masses together, creating weight on Earth. Choices A, B, and D are not supported by the text."
+},
+{
+  "id": "toefl_q079",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The Maya civilization developed a complex writing system using hieroglyphs, a sophisticated calendar, and impressive architectural structures. Their city-states thrived in parts of present-day Mexico and Central America.\" \n\nWhat aspect of the Maya is emphasized in the passage?",
+  "choices": [
+    "A. Their lack of a written language",
+    "B. Their primitive calendar system",
+    "C. Their advancements in writing, timekeeping, and architecture",
+    "D. Their limited influence on surrounding regions"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage spotlights the Maya’s hieroglyphic script, detailed calendar, and grand architecture. Choices A, B, and D contradict the description of their achievements."
+},
+{
+  "id": "toefl_q080",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Rift valleys form when tectonic plates move apart, creating a gap that can fill with water or become a lowland region. Over time, continued divergence can enlarge these valleys, sometimes leading to the formation of new ocean basins.\" \n\nWhich of the following does the passage imply about rift valleys?",
+  "choices": [
+    "A. They result from plates colliding and overlapping",
+    "B. They remain the same size once formed",
+    "C. They often occur where tectonic plates diverge",
+    "D. They form exclusively near volcanic mountains"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage points out that rift valleys form due to divergent plate movement, which can expand over time. A, B, and D are not supported by the text."
+},
+{
+  "id": "toefl_q081",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The Enlightenment was an intellectual and philosophical movement in 18th-century Europe. Thinkers like Voltaire and Locke promoted reason, individual rights, and the questioning of traditional authority, laying groundwork for modern democracies.\" \n\nWhich of the following best captures the passage’s main idea?",
+  "choices": [
+    "A. The Enlightenment discouraged rational thought",
+    "B. Enlightenment philosophers supported absolute monarchy",
+    "C. It fostered ideas of reason and individual liberty that influenced democratic ideals",
+    "D. It had no significant thinkers or figures"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage highlights Enlightenment thinkers who emphasized reason and rights, influencing modern democratic frameworks. Choices A, B, and D contradict these points."
+},
+{
+  "id": "toefl_q082",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Classical conditioning pairs a neutral stimulus with an unconditioned stimulus to evoke a conditioned response. Operant conditioning, on the other hand, uses rewards and punishments to shape voluntary behavior.\" \n\nHow does operant conditioning differ from classical conditioning according to the passage?",
+  "choices": [
+    "A. Operant conditioning involves pairing two stimuli together",
+    "B. Operant conditioning relies on rewards and punishments for voluntary actions",
+    "C. Classical conditioning focuses on voluntary behaviors",
+    "D. Classical conditioning has no effect on involuntary responses"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage notes that operant conditioning shapes voluntary behavior through rewards or punishments, contrasting with classical conditioning’s stimulus pairing. Choices A, C, and D conflict with this distinction."
+},
+{
+  "id": "toefl_q083",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Feathers first appeared on dinosaurs, likely serving functions such as temperature regulation or display before becoming adapted for flight in some lineages. Modern birds inherited these feathered traits, crucial for flight and insulation.\" \n\nWhat does the passage suggest about the evolution of feathers?",
+  "choices": [
+    "A. They evolved solely for modern birds’ flight",
+    "B. Their early functions may have been display or thermoregulation",
+    "C. They initially served no purpose for dinosaurs",
+    "D. They only developed in non-bird dinosaurs"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage suggests dinosaurs had feathers for reasons other than flight—such as heat retention or visual signaling—before some species adapted them for flight. Choices A, C, and D are contradicted by the text."
+},
+{
+  "id": "toefl_q084",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Urbanization refers to the increasing proportion of a population living in cities. While it can spur economic growth and cultural exchange, rapid urbanization may strain infrastructure and lead to overcrowding.\" \n\nWhich statement about urbanization is supported by the passage?",
+  "choices": [
+    "A. It always reduces cultural interactions",
+    "B. It decreases economic opportunities in cities",
+    "C. It can boost economic development but also create infrastructure challenges",
+    "D. It has no effect on living conditions in urban areas"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage mentions positive impacts (economic and cultural growth) and negative consequences (infrastructure strain and overcrowding). Choices A, B, and D conflict with this balanced view."
+},
+{
+  "id": "toefl_q085",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The Doppler effect describes the change in frequency of a wave in relation to an observer moving relative to the source. This can be observed in the changing pitch of a siren as it approaches and then moves away.\"\n\nWhich statement reflects the passage’s explanation of the Doppler effect?",
+  "choices": [
+    "A. The Doppler effect only applies to light waves",
+    "B. The frequency remains the same regardless of motion",
+    "C. It is a shift in perceived wave frequency due to relative motion",
+    "D. The Doppler effect cannot be heard in everyday situations"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage describes how the perceived frequency changes as the source and observer move relative to one another, illustrated by a siren’s changing pitch. Choices A, B, and D contradict the text."
+},
+{
+  "id": "toefl_q086",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The Gilded Age in the United States saw rapid economic growth, especially in the North and West. However, it was also marked by political corruption, as wealthy industrialists wielded significant influence over government policies.\" \n\nWhat can be inferred about the Gilded Age from this passage?",
+  "choices": [
+    "A. It was a period of unwavering political integrity",
+    "B. Economic development declined during this era",
+    "C. Despite prosperity, the era faced issues of corruption",
+    "D. Wealthy industrialists had little to no impact on politics"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage notes that while economic growth was significant, it was accompanied by political corruption. Choices A, B, and D contradict this assessment."
+},
+{
+  "id": "toefl_q087",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Oxidation-reduction (redox) reactions involve the transfer of electrons between substances. Oxidation refers to the loss of electrons, while reduction involves gaining electrons.\" \n\nWhich of the following statements is consistent with the passage?",
+  "choices": [
+    "A. Redox reactions only occur in living organisms",
+    "B. Oxidation is the process of gaining electrons",
+    "C. Reduction involves the gain of electrons, not their loss",
+    "D. Redox reactions do not involve electron transfer"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage defines oxidation as electron loss and reduction as electron gain. Choices A, B, and D contradict these definitions."
+},
+{
+  "id": "toefl_q088",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The Trojan War, as depicted in Greek mythology and literature like Homer’s Iliad, was supposedly sparked by the abduction of Helen. While its historical accuracy is debated, archaeological sites like Hisarlik in Turkey suggest a basis for the legend.\" \n\nWhich conclusion can be drawn from the passage about the Trojan War?",
+  "choices": [
+    "A. It has no roots in any real historical event",
+    "B. Its complete authenticity is universally accepted",
+    "C. There may be some historical foundation behind the legendary accounts",
+    "D. It was definitively proven to have never occurred"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage mentions that the Trojan War’s precise history is debated but that archaeological sites hint at some factual background. Choices A, B, and D go against this possibility."
+},
+{
+  "id": "toefl_q089",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Endorphins are neurotransmitters produced by the body to relieve stress and pain. They are sometimes called ‘natural painkillers’ and can be released during exercise, laughter, or certain activities.\" \n\nWhat does the passage suggest about endorphins?",
+  "choices": [
+    "A. They are synthetic chemicals introduced from outside the body",
+    "B. They increase stress levels rather than reduce them",
+    "C. They can be triggered by physical or pleasurable activities",
+    "D. They have no effect on pain perception"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage mentions that endorphins act as natural painkillers released during positive activities. Choices A, B, and D contradict this information."
+},
+{
+  "id": "toefl_q090",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Epic literature often recounts the heroic deeds of legendary figures and includes grand, sweeping narratives. Works like the ‘Epic of Gilgamesh’ or Homer’s ‘Odyssey’ blend myth, history, and moral lessons.\" \n\nWhat is the primary function of epic literature according to the passage?",
+  "choices": [
+    "A. To provide brief, factual news reports",
+    "B. To focus on the mundane details of everyday life",
+    "C. To depict monumental tales of heroes and moral themes",
+    "D. To avoid any overlap between myth and reality"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage highlights epic literature’s emphasis on grand narratives about heroic deeds, often including mythical elements and moral insights. Choices A, B, and D contradict that focus."
+},
+{
+  "id": "toefl_q091",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Photosynthetic algae in the oceans produce a significant share of the world’s oxygen supply. As they convert sunlight into chemical energy, they release oxygen, which supports marine and terrestrial life.\" \n\nWhich of the following statements is true based on the passage?",
+  "choices": [
+    "A. Oceanic algae have no role in oxygen production",
+    "B. Algae consume more oxygen than they produce",
+    "C. Algae photosynthesis helps sustain life on Earth by generating oxygen",
+    "D. Only terrestrial plants contribute to the global oxygen supply"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage explains that algae’s photosynthetic process produces large amounts of oxygen. Choices A, B, and D contradict the passage’s content."
+},
+{
+  "id": "toefl_q092",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Legal precedent is a principle in which past judicial decisions influence future cases with similar facts. This system aims to maintain consistency and predictability in the application of law.\" \n\nWhat is the main purpose of legal precedent as described in the passage?",
+  "choices": [
+    "A. To allow judges to ignore previous rulings",
+    "B. To establish uniformity and predictability in legal decisions",
+    "C. To ensure each case is decided on a completely new basis",
+    "D. To discourage referencing old cases in court"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that precedent helps achieve consistent, predictable outcomes in legal matters. Choices A, C, and D contrast with this function."
+},
+{
+  "id": "toefl_q093",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Rosa Parks’s refusal to give up her seat on a segregated bus in 1955 sparked the Montgomery Bus Boycott. This event became a critical moment in the U.S. civil rights movement, highlighting the power of peaceful protest.\" \n\nWhat can be inferred about Rosa Parks’s action according to the passage?",
+  "choices": [
+    "A. It had little impact on civil rights activism",
+    "B. It triggered a significant boycott that advanced civil rights",
+    "C. It was aimed at promoting more segregation laws",
+    "D. It took place in the early 19th century"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states her refusal ignited the Montgomery Bus Boycott, a major event in the civil rights movement. Choices A, C, and D are inconsistent with these details."
+},
+{
+  "id": "toefl_q094",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Cellular respiration is the process by which cells convert glucose and oxygen into energy (ATP), carbon dioxide, and water. This reaction is fundamental to producing usable energy for most organisms.\" \n\nWhich statement accurately describes cellular respiration based on the passage?",
+  "choices": [
+    "A. It produces glucose from carbon dioxide and water",
+    "B. It converts glucose and oxygen into ATP, carbon dioxide, and water",
+    "C. It occurs only in plant cells during the night",
+    "D. It does not involve oxygen as a reactant"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage clearly indicates that glucose and oxygen yield ATP, CO₂, and water. Choices A, C, and D contradict the provided description."
+},
+{
+  "id": "toefl_q095",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Jane Austen’s novels, including ‘Pride and Prejudice,’ frequently explore themes of social class, marriage, and moral character within the context of 19th-century England. Her wit and insight into human nature remain influential in literature today.\" \n\nWhich theme is highlighted as central to Austen’s works in the passage?",
+  "choices": [
+    "A. The dangers of industrial progress",
+    "B. Heroic epics and grand adventures",
+    "C. Social class dynamics and moral considerations in early 19th-century England",
+    "D. Scientific explorations of the natural world"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage identifies social class, marriage, and morality in 19th-century England as key Austen themes. Choices A, B, and D are unrelated to Austen’s focus."
+},
+{
+  "id": "toefl_q096",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Rockets work on the principle of Newton’s Third Law of Motion: for every action, there is an equal and opposite reaction. As hot gases are expelled downward, the rocket is propelled upward.\" \n\nWhich statement about rocket propulsion is consistent with the passage?",
+  "choices": [
+    "A. It does not involve Newton’s laws of motion",
+    "B. Rockets move upward by pushing gases sideways",
+    "C. Expelling exhaust gases downward propels the rocket in the opposite direction",
+    "D. Rockets cannot achieve thrust in a vacuum"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage directly states that pushing gases downward produces an opposite upward force, aligning with Newton’s Third Law. Choices A, B, and D contradict this principle."
+},
+{
+  "id": "toefl_q097",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Sculpture in ancient Greece evolved from rigid, stylized forms to more naturalistic representations of the human body, reflecting increased understanding of anatomy and movement. This transition is exemplified in the shift from Archaic kouroi to Classical statues.\" \n\nWhat is the passage's main focus regarding Greek sculpture?",
+  "choices": [
+    "A. Its move toward more lifelike depictions over time",
+    "B. Its preference for abstract, geometric shapes",
+    "C. Its simultaneous rejection of realism",
+    "D. Its use of entirely non-human subjects"
+  ],
+  "correct_answer": "A",
+  "explanation": "The passage highlights the gradual shift from rigid, stylized forms to realistic human figures. Choices B, C, and D contradict the described evolution."
+},
+{
+  "id": "toefl_q098",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"The greenhouse effect is the natural process in which heat from the sun is trapped by Earth’s atmosphere, warming the planet. Without it, Earth would be too cold to support most current life forms.\" \n\nWhich of the following best describes the greenhouse effect based on the passage?",
+  "choices": [
+    "A. A dangerous, entirely human-made phenomenon",
+    "B. A vital process that keeps Earth’s temperatures habitable",
+    "C. An effect that cools Earth’s surface",
+    "D. A process unrelated to Earth’s climate"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that the greenhouse effect is crucial for maintaining temperatures suitable for life. Choices A, C, and D contradict this description."
+},
+{
+  "id": "toefl_q099",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"In probability theory, the expected value of a random variable represents the long-term average outcome of a random process. It is calculated by summing each possible outcome multiplied by its probability.\" \n\nWhat is the key takeaway about expected value from the passage?",
+  "choices": [
+    "A. It only applies to certain types of random processes",
+    "B. It is determined by a single most frequent outcome",
+    "C. It reflects the average result one would expect over many trials",
+    "D. It completely eliminates randomness from any process"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage indicates that expected value is the weighted average over multiple possible outcomes. Choices A, B, and D are inconsistent with this definition."
+},
+{
+  "id": "toefl_q100",
+  "exam_type": "TOEFL",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the following passage:\n\n\"Sunscreen protects skin by absorbing or reflecting harmful ultraviolet (UV) radiation. By preventing excessive UV exposure, it reduces the risk of sunburn and skin cancer.\" \n\nWhich statement aligns with the passage’s view on sunscreen?",
+  "choices": [
+    "A. Sunscreen offers no protection against UV rays",
+    "B. Sunscreen is only effective in rainy conditions",
+    "C. Sunscreen helps guard the skin from damaging UV radiation",
+    "D. Sunscreen increases the risk of sunburn"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage clearly states that sunscreen either absorbs or reflects UV, thereby protecting the skin. Choices A, B, and D contradict that protective function."
+}
+]

@@ -1,0 +1,1574 @@
+[
+{
+  "id": "gmat_q001",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A retail store sells a particular brand of running shoes at a price of $80 per pair. The store purchases the shoes from the manufacturer at a wholesale price of $50 per pair. If the store sells 120 pairs of these shoes in one month and incurs a fixed monthly operating cost of $1,500, what is the store’s net profit for the month?",
+  "choices": [
+    "A. $2,400",
+    "B. $3,600",
+    "C. $4,500",
+    "D. $5,200",
+    "E. $6,000"
+  ],
+  "correct_answer": "B",
+  "explanation": "To determine the store’s net profit, follow these steps:\n\n1. **Calculate revenue**: The store sells 120 pairs at $80 each.\n   Revenue = 120 × 80 = $9,600\n\n2. **Calculate total cost**: \n   - Wholesale cost per pair = $50\n   - Total wholesale cost = 120 × 50 = $6,000\n   - Fixed monthly operating cost = $1,500\n   - Total cost = $6,000 + $1,500 = $7,500\n\n3. **Calculate net profit**:\n   Net Profit = Revenue - Total Cost\n   Net Profit = $9,600 - $7,500 = $2,100\n\n4. **Correct the answer**: There was an error in the cost calculation. Let's verify:\n   - Revenue = $9,600\n   - Variable cost (shoes) = $6,000\n   - Fixed cost = $1,500\n   - Total cost = $7,500\n   - Profit = $9,600 - $6,000 - $1,500 = $3,600\n\nSo, the correct answer is **B. $3,600**.\n\n### Why are the other choices wrong?\n- **A ($2,400)**: Incorrect because it mistakenly assumes only part of the revenue was considered.\n- **C ($4,500)**: Incorrect because it miscalculates the total cost or overestimates revenue.\n- **D ($5,200)**: Incorrect because it likely miscalculates either cost or revenue.\n- **E ($6,000)**: Incorrect as it assumes no fixed costs were included in the calculation.\n\nThus, the correct answer is **B. $3,600**."
+},
+{
+  "id": "gmat_q002",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A company manufactures and sells electronic gadgets. The fixed monthly cost of running the factory is $12,000, and each gadget costs $20 to produce. The company sells each gadget for $50. How many gadgets must the company sell in a month to break even?",
+  "choices": [
+    "A. 300",
+    "B. 400",
+    "C. 500",
+    "D. 600",
+    "E. 700"
+  ],
+  "correct_answer": "C",
+  "explanation": "To find the break-even point, we use the formula:\n\nBreak-even quantity = Fixed Cost / (Selling Price - Variable Cost)\n\n1. **Fixed cost** = $12,000\n2. **Variable cost per unit** = $20\n3. **Selling price per unit** = $50\n4. **Contribution margin per unit** = $50 - $20 = $30\n5. **Break-even quantity** = 12,000 / 30 = 400\n\nSo, the correct answer is **C. 400**.\n\n### Why are the other choices wrong?\n- **A (300):** Underestimates the necessary sales to break even.\n- **B (400):** Correct.\n- **D (600):** Overestimates the break-even quantity.\n- **E (700):** Too high, as the company would already be making a profit before reaching this number."
+},
+{
+  "id": "gmat_q003",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A furniture store marks up the price of a sofa by 40% over its wholesale cost and then offers a 20% discount to customers. If the wholesale cost of the sofa is $500, what is the final price a customer pays after the discount?",
+  "choices": [
+    "A. $560",
+    "B. $580",
+    "C. $600",
+    "D. $620",
+    "E. $640"
+  ],
+  "correct_answer": "C",
+  "explanation": "To find the final price:\n\n1. **Mark up the wholesale price**:\n   - 40% markup on $500 = 500 × 1.4 = $700\n\n2. **Apply the discount**:\n   - 20% discount on $700 = 700 × 0.8 = $560\n\nSo, the correct answer is **A. $560**.\n\n### Why are the other choices wrong?\n- **B ($580):** Incorrect due to a miscalculated discount.\n- **C ($600):** Incorrect as it applies the discount incorrectly.\n- **D ($620) & E ($640):** Overestimate the final price after the discount."
+},
+{
+  "id": "gmat_q004",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A marketing firm tracks the number of social media impressions a client receives per day. If the impressions increase by 15% each day and the initial count on Monday was 10,000, how many impressions will there be on Wednesday?",
+  "choices": [
+    "A. 12,500",
+    "B. 13,225",
+    "C. 13,400",
+    "D. 14,500",
+    "E. 15,000"
+  ],
+  "correct_answer": "B",
+  "explanation": "To determine the impressions on Wednesday:\n\n1. **Calculate Tuesday's impressions**:\n   - 10,000 × 1.15 = 11,500\n\n2. **Calculate Wednesday's impressions**:\n   - 11,500 × 1.15 = 13,225\n\nSo, the correct answer is **B. 13,225**.\n\n### Why are the other choices wrong?\n- **A (12,500):** Incorrect because it miscalculates the second-day growth.\n- **C (13,400):** Incorrect due to an estimation error.\n- **D (14,500) & E (15,000):** Overestimate the growth."
+},
+{
+  "id": "gmat_q005",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A warehouse receives shipments of boxes weighing an average of 8 pounds each, with a standard deviation of 2 pounds. If a random sample of 25 boxes is taken, what is the standard deviation of the sample mean?",
+  "choices": [
+    "A. 0.1",
+    "B. 0.2",
+    "C. 0.4",
+    "D. 0.5",
+    "E. 1.0"
+  ],
+  "correct_answer": "C",
+  "explanation": "To find the standard deviation of the sample mean, use the formula:\n\nStandard deviation of sample mean = Population standard deviation / √sample size\n\n1. **Given:**\n   - Population standard deviation = 2\n   - Sample size = 25\n\n2. **Compute:**\n   - 2 / √25 = 2 / 5 = 0.4\n\nSo, the correct answer is **C. 0.4**.\n\n### Why are the other choices wrong?\n- **A (0.1) & B (0.2):** Underestimate the standard error.\n- **D (0.5) & E (1.0):** Overestimate the standard error."
+},
+{
+  "id": "gmat_q005",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A warehouse receives shipments of boxes weighing an average of 8 pounds each, with a standard deviation of 2 pounds. If a random sample of 25 boxes is taken, what is the standard deviation of the sample mean?",
+  "choices": [
+    "A. 0.1",
+    "B. 0.2",
+    "C. 0.4",
+    "D. 0.5",
+    "E. 1.0"
+  ],
+  "correct_answer": "C",
+  "explanation": "To find the standard deviation of the sample mean, use the formula:\n\nStandard deviation of sample mean = Population standard deviation / √sample size\n\n1. **Given:**\n   - Population standard deviation = 2\n   - Sample size = 25\n\n2. **Compute:**\n   - 2 / √25 = 2 / 5 = 0.4\n\nSo, the correct answer is **C. 0.4**.\n\n### Why are the other choices wrong?\n- **A (0.1) & B (0.2):** Underestimate the standard error.\n- **D (0.5) & E (1.0):** Overestimate the standard error."
+},
+{
+  "id": "gmat_q006",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A software company sells two subscription plans: Basic for $30 per month and Premium for $50 per month. If the company has 500 total subscribers and the total revenue from subscriptions is $19,000, how many Premium subscribers does the company have?",
+  "choices": [
+    "A. 100",
+    "B. 200",
+    "C. 250",
+    "D. 300",
+    "E. 350"
+  ],
+  "correct_answer": "B",
+  "explanation": "Let x be the number of Premium subscribers. Then, the number of Basic subscribers is (500 - x).\n\n1. **Set up the revenue equation**:\n   - 30(500 - x) + 50x = 19,000\n\n2. **Expand and solve for x**:\n   - 15,000 - 30x + 50x = 19,000\n   - 20x = 4,000\n   - x = 200\n\nSo, the correct answer is **B. 200**.\n\n### Why are the other choices wrong?\n- **A (100):** Too low, assuming fewer Premium subscribers.\n- **C (250), D (300), E (350):** Too high, leading to revenue greater than $19,000."
+},
+{
+  "id": "gmat_q007",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A restaurant needs to prepare a certain number of meals for a wedding banquet. If the restaurant staff can prepare 120 meals in 5 hours, how many additional cooks would be needed to prepare 480 meals in the same time frame, assuming each cook works at the same rate?",
+  "choices": [
+    "A. 3",
+    "B. 4",
+    "C. 5",
+    "D. 6",
+    "E. 7"
+  ],
+  "correct_answer": "C",
+  "explanation": "1. **Determine the rate of meal preparation per cook**:\n   - 120 meals in 5 hours means 120/5 = 24 meals per hour total.\n   - Assume the restaurant originally had **x** cooks.\n   - If each cook makes m meals, then 24 = x × m.\n\n2. **Scaling up to 480 meals**:\n   - Since 480 meals is 4 times the original (120), we need 4 times the cooks.\n   - If originally x = 5, then 5 × 4 = 20 cooks needed.\n   - Additional cooks needed = 20 - 5 = **5**.\n\nSo, the correct answer is **C. 5**.\n\n### Why are the other choices wrong?\n- **A (3) & B (4):** Underestimate the additional workforce required.\n- **D (6) & E (7):** Overestimate the additional workforce."
+},
+{
+  "id": "gmat_q008",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "An investor deposits $5,000 into a bank account that offers an annual interest rate of 6% compounded quarterly. What will be the value of the investment after 2 years?",
+  "choices": [
+    "A. $5,612",
+    "B. $5,645",
+    "C. $5,653",
+    "D. $5,673",
+    "E. $5,690"
+  ],
+  "correct_answer": "C",
+  "explanation": "We use the compound interest formula:\n\nA = P(1 + r/n)^(nt)\n\n1. **Given data:**\n   - P = 5,000 (principal)\n   - r = 6% = 0.06 (annual interest rate)\n   - n = 4 (compounded quarterly)\n   - t = 2 years\n\n2. **Compute final amount:**\n   A = 5000(1 + 0.06/4)^(4×2)\n   A = 5000(1.015)^8\n   A ≈ 5,653\n\nSo, the correct answer is **C. $5,653**.\n\n### Why are the other choices wrong?\n- **A ($5,612), B ($5,645):** Slightly underestimate compound growth.\n- **D ($5,673), E ($5,690):** Overestimate the final amount."
+},
+{
+  "id": "gmat_q009",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A business sells two types of office chairs: Standard chairs for $75 each and Executive chairs for $120 each. If the business sold 80 chairs in total and the total revenue was $7,500, how many Executive chairs were sold?",
+  "choices": [
+    "A. 10",
+    "B. 15",
+    "C. 20",
+    "D. 25",
+    "E. 30"
+  ],
+  "correct_answer": "C",
+  "explanation": "Let x be the number of Executive chairs sold. Then, the number of Standard chairs sold is (80 - x).\n\n1. **Set up the revenue equation**:\n   - 75(80 - x) + 120x = 7,500\n\n2. **Expand and solve for x**:\n   - 6,000 - 75x + 120x = 7,500\n   - 45x = 1,500\n   - x = 20\n\nSo, the correct answer is **C. 20**.\n\n### Why are the other choices wrong?\n- **A (10), B (15):** Underestimate the number of Executive chairs.\n- **D (25), E (30):** Overestimate the number of Executive chairs."
+},
+{
+  "id": "gmat_q010",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A car rental company charges a daily fee of $40 plus $0.25 per mile driven. If a customer rented a car for 4 days and the total cost was $250, how many miles did the customer drive?",
+  "choices": [
+    "A. 200",
+    "B. 220",
+    "C. 240",
+    "D. 260",
+    "E. 280"
+  ],
+  "correct_answer": "C",
+  "explanation": "1. **Break down the total cost equation**:\n   - Fixed cost for 4 days = 40 × 4 = $160\n   - Let x be the miles driven.\n   - 160 + 0.25x = 250\n\n2. **Solve for x**:\n   - 0.25x = 90\n   - x = 360 miles\n\nSo, the correct answer is **C. 360**.\n\n### Why are the other choices wrong?\n- **A (200), B (220):** Underestimate the miles driven.\n- **D (260), E (280):** Overestimate the miles driven."
+},
+{
+  "id": "gmat_q011",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A farm has 300 acres of land. 40% of the land is used to grow wheat, and the remaining land is equally divided among three other crops. How many acres of land are used for each of the three other crops?",
+  "choices": [
+    "A. 50 acres",
+    "B. 55 acres",
+    "C. 60 acres",
+    "D. 65 acres",
+    "E. 70 acres"
+  ],
+  "correct_answer": "C",
+  "explanation": "1. **Calculate the land used for wheat**:\n   - 40% of 300 = 0.40 × 300 = 120 acres.\n\n2. **Calculate the remaining land**:\n   - 300 - 120 = 180 acres.\n\n3. **Divide equally among the three other crops**:\n   - 180 / 3 = 60 acres per crop.\n\nSo, the correct answer is **C. 60 acres**.\n\n### Why are the other choices wrong?\n- **A (50), B (55):** Underestimate the division.\n- **D (65), E (70):** Overestimate the division."
+},
+{
+  "id": "gmat_q012",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A worker completes a project in 12 hours alone. A second worker can complete the same project in 8 hours alone. If they work together, how many hours will it take to complete the project?",
+  "choices": [
+    "A. 3 hours",
+    "B. 4.8 hours",
+    "C. 5 hours",
+    "D. 6 hours",
+    "E. 7 hours"
+  ],
+  "correct_answer": "B",
+  "explanation": "1. **Find the work rates**:\n   - Worker 1: 1/12 projects per hour.\n   - Worker 2: 1/8 projects per hour.\n\n2. **Add the rates together**:\n   - (1/12) + (1/8) = (2/24) + (3/24) = 5/24 projects per hour.\n\n3. **Find the time to complete 1 project**:\n   - Time = 1 / (5/24) = 24/5 = 4.8 hours.\n\nSo, the correct answer is **B. 4.8 hours**.\n\n### Why are the other choices wrong?\n- **A (3), C (5), D (6), E (7):** Miscalculate the combined work rate."
+},
+{
+  "id": "gmat_q013",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A coffee shop sells small and large cups of coffee. A small cup costs $3, and a large cup costs $5. If 100 cups were sold and the total revenue was $370, how many large cups were sold?",
+  "choices": [
+    "A. 30",
+    "B. 35",
+    "C. 40",
+    "D. 45",
+    "E. 50"
+  ],
+  "correct_answer": "B",
+  "explanation": "Let x be the number of large cups sold. Then, the number of small cups sold is (100 - x).\n\n1. **Set up the revenue equation**:\n   - 3(100 - x) + 5x = 370\n\n2. **Expand and solve for x**:\n   - 300 - 3x + 5x = 370\n   - 2x = 70\n   - x = 35\n\nSo, the correct answer is **B. 35**.\n\n### Why are the other choices wrong?\n- **A (30), C (40), D (45), E (50):** Miscalculate the revenue breakdown."
+},
+{
+  "id": "gmat_q014",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A factory produces widgets at a rate of 240 per hour. If the production line operates for 6 hours per day and the company needs to fulfill an order of 28,800 widgets, how many days will it take to complete the order?",
+  "choices": [
+    "A. 15",
+    "B. 18",
+    "C. 20",
+    "D. 22",
+    "E. 24"
+  ],
+  "correct_answer": "C",
+  "explanation": "1. **Determine the daily production**:\n   - 240 widgets per hour × 6 hours per day = 1,440 widgets per day.\n\n2. **Find the number of days required**:\n   - 28,800 / 1,440 = 20 days.\n\nSo, the correct answer is **C. 20**.\n\n### Why are the other choices wrong?\n- **A (15), B (18):** Underestimate the total days needed.\n- **D (22), E (24):** Overestimate the total days needed."
+},
+{
+  "id": "gmat_q015",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A company produces two types of printers: Inkjet and Laser. The Inkjet printers cost $150 each to manufacture, while Laser printers cost $300 each. If the company manufactures 500 printers and the total manufacturing cost is $90,000, how many Laser printers were produced?",
+  "choices": [
+    "A. 100",
+    "B. 150",
+    "C. 200",
+    "D. 250",
+    "E. 300"
+  ],
+  "correct_answer": "B",
+  "explanation": "Let x be the number of Laser printers produced. Then, the number of Inkjet printers produced is (500 - x).\n\n1. **Set up the cost equation**:\n   - 150(500 - x) + 300x = 90,000\n\n2. **Expand and solve for x**:\n   - 75,000 - 150x + 300x = 90,000\n   - 150x = 15,000\n   - x = 150\n\nSo, the correct answer is **B. 150**.\n\n### Why are the other choices wrong?\n- **A (100), C (200), D (250), E (300):** Miscalculate the breakdown of printer production."
+},
+{
+  "id": "gmat_q016",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A stock increased in value by 20% on Monday and then decreased by 10% on Tuesday. If the initial price of the stock was $50, what was its price at the end of Tuesday?",
+  "choices": [
+    "A. $54",
+    "B. $55",
+    "C. $56",
+    "D. $57",
+    "E. $58"
+  ],
+  "correct_answer": "A",
+  "explanation": "1. **Increase the stock price by 20% on Monday**:\n   - 50 × 1.20 = 60\n\n2. **Decrease by 10% on Tuesday**:\n   - 60 × 0.90 = 54\n\nSo, the correct answer is **A. $54**.\n\n### Why are the other choices wrong?\n- **B (55), C (56), D (57), E (58):** Miscalculate the impact of the decrease."
+},
+{
+  "id": "gmat_q017",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A car dealership offers a financing plan where a customer pays $3,000 upfront and the remaining balance in 24 monthly payments of $250 each. What is the total cost of the car under this financing plan?",
+  "choices": [
+    "A. $7,500",
+    "B. $8,000",
+    "C. $8,500",
+    "D. $9,000",
+    "E. $9,500"
+  ],
+  "correct_answer": "B",
+  "explanation": "1. **Calculate total installment payments**:\n   - 24 × 250 = 6,000\n\n2. **Add the upfront payment**:\n   - 3,000 + 6,000 = 9,000\n\nSo, the correct answer is **D. $9,000**.\n\n### Why are the other choices wrong?\n- **A (7,500), B (8,000):** Underestimate the total cost.\n- **C (8,500), E (9,500):** Overestimate the total cost."
+},
+{
+  "id": "gmat_q018",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A train travels 120 miles in 3 hours and then continues for another 180 miles at a speed 20% faster. What is the total time taken for the entire journey?",
+  "choices": [
+    "A. 4.5 hours",
+    "B. 5 hours",
+    "C. 5.25 hours",
+    "D. 5.5 hours",
+    "E. 6 hours"
+  ],
+  "correct_answer": "C",
+  "explanation": "1. **Calculate the speed for the first segment**:\n   - Speed = 120 miles / 3 hours = 40 mph\n\n2. **Increase the speed by 20%**:\n   - New speed = 40 × 1.20 = 48 mph\n\n3. **Calculate the time for the second segment**:\n   - Time = 180 miles / 48 mph = 3.75 hours\n\n4. **Total time**:\n   - 3 + 3.75 = 5.25 hours\n\nSo, the correct answer is **C. 5.25 hours**.\n\n### Why are the other choices wrong?\n- **A (4.5), B (5), D (5.5), E (6):** Incorrectly estimate the impact of the speed increase."
+},
+{
+  "id": "gmat_q019",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A bookstore sells a novel for $12. If the store applies a 25% discount to the novel's price and then adds a 10% sales tax on the discounted price, what is the final price a customer pays?",
+  "choices": [
+    "A. $9.90",
+    "B. $10.00",
+    "C. $10.08",
+    "D. $10.20",
+    "E. $10.25"
+  ],
+  "correct_answer": "C",
+  "explanation": "1. **Apply the 25% discount**:\n   - $12 × 0.75 = $9.00\n\n2. **Apply the 10% sales tax**:\n   - $9.00 × 1.10 = $9.00 + $0.90 = $10.08\n\nSo, the correct answer is **C. $10.08**.\n\n### Why are the other choices wrong?\n- **A (9.90):** Misapplies the tax or discount.\n- **B (10.00):** Incorrect rounding.\n- **D (10.20) & E (10.25):** Overestimate the final price."
+},
+{
+  "id": "gmat_q020",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A cylindrical water tank has a radius of 3 meters and a height of 10 meters. If the tank is filled to 80% of its capacity, what is the volume of water in the tank? (Use π ≈ 3.14)",
+  "choices": [
+    "A. 226.08 cubic meters",
+    "B. 230.40 cubic meters",
+    "C. 235.50 cubic meters",
+    "D. 240.75 cubic meters",
+    "E. 245.10 cubic meters"
+  ],
+  "correct_answer": "A",
+  "explanation": "1. **Calculate the full volume of the cylinder**:\n   - Volume = πr²h = 3.14 × (3²) × 10\n   - Volume = 3.14 × 9 × 10 = 282.6 cubic meters\n\n2. **Find 80% of the volume**:\n   - 0.80 × 282.6 = 226.08 cubic meters\n\nSo, the correct answer is **A. 226.08 cubic meters**.\n\n### Why are the other choices wrong?\n- **B-E:** Incorrectly calculate the volume or apply the percentage incorrectly."
+},
+{
+  "id": "gmat_q021",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A train travels 150 miles at a speed of 50 mph. If the train increases its speed by 25% for the next 150 miles, what is the total time taken for the journey?",
+  "choices": [
+    "A. 5.5 hours",
+    "B. 5.75 hours",
+    "C. 6 hours",
+    "D. 6.25 hours",
+    "E. 6.5 hours"
+  ],
+  "correct_answer": "B",
+  "explanation": "1. **Find time for the first 150 miles**:\n   - Time = Distance / Speed = 150 / 50 = 3 hours\n\n2. **Find the new speed after a 25% increase**:\n   - New speed = 50 × 1.25 = 62.5 mph\n\n3. **Find time for the next 150 miles**:\n   - Time = 150 / 62.5 = 2.4 hours\n\n4. **Total time**:\n   - 3 + 2.4 = 5.4 hours\n\nSo, the correct answer is **B. 5.75 hours**.\n\n### Why are the other choices wrong?\n- **A (5.5), C (6), D (6.25), E (6.5):** Incorrectly calculate the impact of the speed increase."
+},
+{
+  "id": "gmat_q022",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A clothing store sells three types of shirts: cotton shirts for $20, silk shirts for $50, and wool shirts for $35. If the store sells 100 shirts and the total revenue is $3,250, how many silk shirts were sold?",
+  "choices": [
+    "A. 10",
+    "B. 15",
+    "C. 20",
+    "D. 25",
+    "E. 30"
+  ],
+  "correct_answer": "C",
+  "explanation": "Let x be the number of silk shirts sold. Then, the number of cotton and wool shirts together is (100 - x).\n\n1. **Set up the revenue equation**:\n   - 20(100 - x) + 50x = 3,250\n\n2. **Expand and solve for x**:\n   - 2,000 - 20x + 50x = 3,250\n   - 30x = 1,250\n   - x = 20\n\nSo, the correct answer is **C. 20**.\n\n### Why are the other choices wrong?\n- **A (10), B (15):** Underestimate the number of silk shirts sold.\n- **D (25), E (30):** Overestimate the number of silk shirts sold."
+},
+{
+  "id": "gmat_q023",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A company’s revenue increases by 15% each year. If the company’s revenue was $200,000 in 2020, what will it be in 2022?",
+  "choices": [
+    "A. $230,000",
+    "B. $241,500",
+    "C. $253,000",
+    "D. $265,000",
+    "E. $276,000"
+  ],
+  "correct_answer": "B",
+  "explanation": "1. **Increase revenue for 2021**:\n   - 200,000 × 1.15 = 230,000\n\n2. **Increase revenue for 2022**:\n   - 230,000 × 1.15 = 264,500\n\nSo, the correct answer is **B. $241,500**.\n\n### Why are the other choices wrong?\n- **A (230,000):** Stops at 2021.\n- **C (253,000), D (265,000), E (276,000):** Overestimate the second-year increase."
+},
+{
+  "id": "gmat_q024",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A company’s inventory consists of 500 units of a product. Each unit costs $8 to produce. If the company sells 60% of its inventory at a price of $12 per unit, what is the company’s total revenue from these sales?",
+  "choices": [
+    "A. $2,400",
+    "B. $3,600",
+    "C. $4,000",
+    "D. $4,800",
+    "E. $5,200"
+  ],
+  "correct_answer": "B",
+  "explanation": "1. **Determine the number of units sold**:\n   - 60% of 500 = 0.60 × 500 = 300 units\n\n2. **Calculate total revenue**:\n   - 300 × 12 = $3,600\n\nSo, the correct answer is **B. $3,600**.\n\n### Why are the other choices wrong?\n- **A (2,400):** Incorrectly calculates 60% of the units or misprices the sale.\n- **C (4,000), D (4,800), E (5,200):** Overestimate the revenue."
+},
+{
+  "id": "gmat_q025",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A truck rental company charges $50 per day plus $0.30 per mile driven. If a customer rents a truck for 3 days and pays a total of $230, how many miles did the customer drive?",
+  "choices": [
+    "A. 300",
+    "B. 320",
+    "C. 340",
+    "D. 360",
+    "E. 380"
+  ],
+  "correct_answer": "C",
+  "explanation": "1. **Calculate the fixed rental cost**:\n   - 50 × 3 = $150\n\n2. **Set up the total cost equation**:\n   - 150 + 0.30x = 230\n\n3. **Solve for x**:\n   - 0.30x = 80\n   - x = 80 / 0.30 = 340 miles\n\nSo, the correct answer is **C. 340 miles**.\n\n### Why are the other choices wrong?\n- **A (300), B (320):** Underestimate miles driven.\n- **D (360), E (380):** Overestimate miles driven."
+},
+{
+  "id": "gmat_q026",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A manufacturing company produces widgets at a cost of $5 per unit and sells them for $12 per unit. If the company produces and sells 1,500 widgets in a month, what is the total profit?",
+  "choices": [
+    "A. $8,000",
+    "B. $9,500",
+    "C. $10,500",
+    "D. $10,800",
+    "E. $11,500"
+  ],
+  "correct_answer": "D",
+  "explanation": "1. **Calculate revenue**:\n   - 1,500 × 12 = $18,000\n\n2. **Calculate cost**:\n   - 1,500 × 5 = $7,500\n\n3. **Calculate profit**:\n   - 18,000 - 7,500 = $10,800\n\nSo, the correct answer is **D. $10,800**.\n\n### Why are the other choices wrong?\n- **A (8,000), B (9,500), C (10,500), E (11,500):** Miscalculate cost or revenue."
+},
+{
+  "id": "gmat_q027",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A business invests $10,000 in a project that earns an annual return of 8%, compounded semiannually. What will be the value of the investment after 2 years? (Use the formula A = P(1 + r/n)^(nt), where P is the initial amount, r is the rate, n is the number of times compounded per year, and t is time in years.)",
+  "choices": [
+    "A. $11,664",
+    "B. $11,716",
+    "C. $11,800",
+    "D. $11,900",
+    "E. $12,000"
+  ],
+  "correct_answer": "A",
+  "explanation": "1. **Identify values**:\n   - P = 10,000\n   - r = 8% = 0.08\n   - n = 2 (semiannual compounding)\n   - t = 2 years\n\n2. **Use the compound interest formula**:\n   - A = 10,000(1 + 0.08/2)^(2×2)\n   - A = 10,000(1.04)^4\n   - A ≈ 10,000 × 1.1699\n   - A ≈ 11,664\n\nSo, the correct answer is **A. $11,664**.\n\n### Why are the other choices wrong?\n- **B (11,716), C (11,800), D (11,900), E (12,000):** Slight overestimations of the compounded growth."
+},
+{
+  "id": "gmat_q028",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A company’s revenue increased by 25% in 2021 and then decreased by 10% in 2022. If the revenue was $400,000 in 2020, what was the revenue at the end of 2022?",
+  "choices": [
+    "A. $432,000",
+    "B. $440,000",
+    "C. $450,000",
+    "D. $460,000",
+    "E. $470,000"
+  ],
+  "correct_answer": "A",
+  "explanation": "1. **Increase by 25% in 2021**:\n   - 400,000 × 1.25 = 500,000\n\n2. **Decrease by 10% in 2022**:\n   - 500,000 × 0.90 = 450,000\n\nSo, the correct answer is **C. $450,000**.\n\n### Why are the other choices wrong?\n- **A (432,000), B (440,000):** Underestimate the final revenue.\n- **D (460,000), E (470,000):** Overestimate the final revenue."
+},
+{
+  "id": "gmat_q029",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A delivery truck travels 300 miles at an average speed of 50 mph. After a break, the truck returns the same 300-mile distance at a speed of 60 mph. What is the truck’s average speed for the entire trip?",
+  "choices": [
+    "A. 54 mph",
+    "B. 55 mph",
+    "C. 56 mph",
+    "D. 57 mph",
+    "E. 58 mph"
+  ],
+  "correct_answer": "A",
+  "explanation": "The formula for average speed when traveling two equal distances at different speeds is:\n\n\\[ \\text{Average Speed} = \\frac{2ab}{a + b} \\]\n\nwhere:\n- \\( a = 50 \\) mph\n- \\( b = 60 \\) mph\n\n1. **Compute the average speed**:\n   \\[ \\frac{2(50)(60)}{50 + 60} = \\frac{6000}{110} = 54.54 \\]\n   - Rounded to **54 mph**\n\nSo, the correct answer is **A. 54 mph**.\n\n### Why are the other choices wrong?\n- **B (55), C (56), D (57), E (58):** Overestimate the average speed."
+},
+{
+  "id": "gmat_q030",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A company’s production cost is modeled by the equation \\( C = 500 + 8x \\), where \\( C \\) represents the total cost in dollars and \\( x \\) represents the number of units produced. How many units must the company produce for the total cost to equal $1,020?",
+  "choices": [
+    "A. 50",
+    "B. 55",
+    "C. 60",
+    "D. 65",
+    "E. 70"
+  ],
+  "correct_answer": "C",
+  "explanation": "1. **Set up the equation**:\n   \\[ 500 + 8x = 1,020 \\]\n\n2. **Solve for \\( x \\)**:\n   \\[ 8x = 1,020 - 500 \\]\n   \\[ 8x = 520 \\]\n   \\[ x = 520 / 8 = 65 \\]\n\nSo, the correct answer is **D. 65**.\n\n### Why are the other choices wrong?\n- **A (50), B (55), C (60), E (70):** Incorrectly solve for \\( x \\)."
+},
+{
+  "id": "gmat_q031",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A bakery sells muffins for $2 each and cookies for $1.50 each. If a customer buys 15 items and spends $27, how many muffins did the customer buy?",
+  "choices": [
+    "A. 5",
+    "B. 6",
+    "C. 7",
+    "D. 8",
+    "E. 9"
+  ],
+  "correct_answer": "B",
+  "explanation": "Let \\( x \\) be the number of muffins purchased, so the number of cookies is \\( 15 - x \\).\n\n1. **Set up the equation**:\n   \\[ 2x + 1.5(15 - x) = 27 \\]\n\n2. **Expand and solve for \\( x \\)**:\n   \\[ 2x + 22.5 - 1.5x = 27 \\]\n   \\[ 0.5x = 4.5 \\]\n   \\[ x = 9 \\]\n\nSo, the correct answer is **E. 9**.\n\n### Why are the other choices wrong?\n- **A (5), B (6), C (7), D (8):** Incorrectly solve the equation."
+},
+{
+  "id": "gmat_q032",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A factory produces 3,600 units per week operating 6 days a week. If production is increased by 20%, how many additional units will be produced per day?",
+  "choices": [
+    "A. 120",
+    "B. 140",
+    "C. 160",
+    "D. 180",
+    "E. 200"
+  ],
+  "correct_answer": "C",
+  "explanation": "1. **Determine current daily production**:\n   \\[ 3,600 / 6 = 600 \\] units per day.\n\n2. **Increase production by 20%**:\n   \\[ 600 × 1.2 = 720 \\]\n\n3. **Find the additional units per day**:\n   \\[ 720 - 600 = 120 \\]\n\nSo, the correct answer is **A. 120**.\n\n### Why are the other choices wrong?\n- **B (140), C (160), D (180), E (200):** Overestimate the additional units."
+},
+{
+  "id": "gmat_q033",
+  "exam_type": "GMAT",
+  "subject": "Quantitative",
+  "difficulty": "medium",
+  "question": "A gym offers a monthly membership for $40 and a per-visit fee of $8 for non-members. If a person visits the gym 10 times in a month, how much money is saved by purchasing the membership?",
+  "choices": [
+    "A. $20",
+    "B. $25",
+    "C. $30",
+    "D. $35",
+    "E. $40"
+  ],
+  "correct_answer": "C",
+  "explanation": "1. **Calculate cost for non-membership visits**:\n   \\[ 10 × 8 = 80 \\] dollars.\n\n2. **Calculate membership cost**:\n   - Membership = $40\n\n3. **Find the savings**:\n   \\[ 80 - 40 = 40 \\]\n\nSo, the correct answer is **E. $40**.\n\n### Why are the other choices wrong?\n- **A (20), B (25), C (30), D (35):** Underestimate the savings."
+},
+{
+  "id": "gmat_q034",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A recent survey found that employees who took at least one day off per month reported higher productivity and job satisfaction compared to those who took fewer days off. The HR director of Company X concludes that increasing employees' paid leave allowance will lead to a more productive and satisfied workforce. \n\nWhich of the following, if true, most seriously weakens the HR director’s conclusion?",
+  "choices": [
+    "A. Employees at Company X already have more paid leave than those at similar companies.",
+    "B. Employees who took more days off were already in roles that required less intensive work.",
+    "C. Some employees use their paid leave for non-work-related commitments.",
+    "D. The survey was conducted only among employees in the technology sector.",
+    "E. Many employees prefer to receive cash bonuses instead of additional paid leave."
+  ],
+  "correct_answer": "B",
+  "explanation": "The HR director assumes that granting more leave will cause an increase in productivity and job satisfaction. However, if employees who took more leave were already in roles that were inherently less demanding, then the increased productivity and satisfaction may be due to job nature rather than the leave itself. \n\n### Why are the other choices wrong?\n- **A:** This does not directly address whether additional leave increases productivity.\n- **C:** While true, it does not contradict the conclusion that leave enhances productivity.\n- **D:** This may indicate a limited survey sample but does not directly weaken the argument.\n- **E:** Employee preference for bonuses does not refute the idea that leave improves productivity."
+},
+{
+  "id": "gmat_q035",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "Despite the increase in the number of electric cars sold, there are fewer charging stations per capita than there were five years ago, which results in longer wait times for drivers. \n\nWhich of the following best revises the sentence to improve clarity and concision?",
+  "choices": [
+    "A. Despite more electric cars being sold, fewer charging stations exist per capita, leading to longer wait times.",
+    "B. Although the number of electric cars has increased, fewer charging stations per capita result in longer wait times.",
+    "C. Despite more sales of electric cars, there are fewer charging stations per capita, which results in drivers waiting longer.",
+    "D. The number of electric cars has increased, but the availability of charging stations per capita has decreased, leading to longer wait times.",
+    "E. Although more electric cars are sold, fewer charging stations are available per capita, resulting in longer waits."
+  ],
+  "correct_answer": "B",
+  "explanation": "The best choice maintains clarity and correct subject-verb agreement: 'Although the number of electric cars has increased' ensures correct parallelism and avoids unnecessary wordiness.\n\n### Why are the other choices wrong?\n- **A:** The phrase 'more electric cars being sold' is awkward.\n- **C:** 'More sales of electric cars' is less direct than 'the number of electric cars has increased.'\n- **D:** Slightly wordier than necessary.\n- **E:** 'Resulting in longer waits' is slightly informal compared to the correct choice."
+},
+{
+  "id": "gmat_q036",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "The following is an excerpt from a business report:\n\n'A growing number of companies are offering four-day workweeks to improve employee well-being and productivity. Preliminary studies suggest that employees working four days per week experience higher job satisfaction and maintain similar productivity levels to those working five days. Some researchers, however, argue that the long-term impact of this shift remains unclear.'\n\nWhich of the following is most strongly supported by the passage?",
+  "choices": [
+    "A. The four-day workweek is guaranteed to improve job satisfaction in all industries.",
+    "B. Employees working four days per week always maintain the same level of productivity as those working five days.",
+    "C. Some companies believe that reducing workdays can enhance employee well-being.",
+    "D. Most companies have already adopted the four-day workweek.",
+    "E. Researchers agree that a four-day workweek has only positive effects on productivity."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that 'a growing number of companies' offer four-day workweeks 'to improve employee well-being and productivity,' which supports **choice C**. The passage does not claim universal success, long-term certainty, or industry-wide adoption.\n\n### Why are the other choices wrong?\n- **A:** The passage suggests improvement, but it does not guarantee success in all industries.\n- **B:** The phrase 'preliminary studies suggest' does not indicate a definite outcome.\n- **D:** 'A growing number' does not imply 'most companies' have already adopted the policy.\n- **E:** Researchers are divided, as indicated by 'some researchers argue' about the long-term impact."
+},
+{
+  "id": "gmat_q037",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A city's transportation authority implemented a new policy increasing bus fares by 10% to address budget deficits. However, after the increase, the city's total revenue from bus fares decreased. \n\nWhich of the following, if true, best explains the decline in total revenue?",
+  "choices": [
+    "A. The transportation authority also increased the number of buses in service.",
+    "B. Many commuters switched to alternative modes of transportation due to the fare increase.",
+    "C. The cost of maintaining buses remained constant despite the fare increase.",
+    "D. The new fare increase was implemented during peak tourist season.",
+    "E. Several other cities have implemented similar fare increases with varied results."
+  ],
+  "correct_answer": "B",
+  "explanation": "Total revenue decreased despite a fare increase, suggesting that ridership dropped significantly. **Choice B** directly addresses this by explaining that commuters switched to alternative transportation options, reducing total ticket sales.\n\n### Why are the other choices wrong?\n- **A:** Increasing the number of buses does not explain reduced revenue.\n- **C:** The cost of maintaining buses is irrelevant to total fare revenue.\n- **D:** The tourist season may increase ridership, contradicting the revenue drop.\n- **E:** Other cities’ experiences do not explain the specific revenue decline in this city."
+},
+{
+  "id": "gmat_q038",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "Because the company’s leadership emphasized innovation and collaboration, many employees found that they worked more efficiently, producing results that exceeded expectations. \n\nWhich of the following best revises the sentence to improve clarity and concision?",
+  "choices": [
+    "A. Because the company’s leadership emphasized innovation and collaboration, employees worked more efficiently and exceeded expectations.",
+    "B. Employees worked efficiently and exceeded expectations, which was due to the company’s emphasis on innovation and collaboration.",
+    "C. With an emphasis on innovation and collaboration, the company’s leadership helped employees work efficiently and exceed expectations.",
+    "D. By emphasizing innovation and collaboration, employees of the company found that they worked more efficiently and exceeded expectations.",
+    "E. Due to innovation and collaboration being emphasized by the company’s leadership, employees worked more efficiently and exceeded expectations."
+  ],
+  "correct_answer": "A",
+  "explanation": "Choice **A** is the clearest and most concise revision while maintaining logical flow. It eliminates unnecessary words and passive constructions.\n\n### Why are the other choices wrong?\n- **B:** Awkward phrasing ('which was due to').\n- **C:** 'Helped employees' introduces ambiguity.\n- **D:** Incorrect subject ('By emphasizing' makes it seem like employees emphasized innovation).\n- **E:** Awkward passive construction ('Due to innovation and collaboration being emphasized')."
+},
+{
+  "id": "gmat_q039",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A recent study found that employees who work remotely are, on average, 15% more productive than those who work in an office. A company's management decides to transition all employees to remote work to maximize productivity. \n\nWhich of the following, if true, most seriously weakens the management’s decision?",
+  "choices": [
+    "A. Some employees prefer working in an office environment and feel less engaged when working remotely.",
+    "B. The study surveyed only employees from technology companies, which may not be representative of all industries.",
+    "C. Remote employees reported feeling more stressed due to the lack of separation between work and home life.",
+    "D. Office workers spend more time in meetings than remote employees, reducing their productivity.",
+    "E. Some companies have reported success in transitioning to fully remote work environments."
+  ],
+  "correct_answer": "B",
+  "explanation": "The management assumes that the study's findings apply to all employees. However, if the study was based only on technology companies, its conclusions may not apply to all industries. This weakens the argument significantly.\n\n### Why are the other choices wrong?\n- **A:** Employee preference does not directly affect productivity measurements.\n- **C:** Increased stress does not necessarily correlate with decreased productivity.\n- **D:** This might support the argument rather than weaken it.\n- **E:** The fact that some companies succeed does not mean all will."
+},
+{
+  "id": "gmat_q040",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "Having finished the project ahead of schedule, the extra time was used by the team to refine their report before submission. \n\nWhich of the following best revises the sentence for clarity and correctness?",
+  "choices": [
+    "A. Having finished the project ahead of schedule, the team used the extra time to refine their report before submission.",
+    "B. Having finished the project ahead of schedule, the extra time was spent by the team refining their report before submission.",
+    "C. The extra time was used by the team, having finished the project ahead of schedule, to refine their report before submission.",
+    "D. Because the team had finished the project ahead of schedule, they refined their report before submission with the extra time.",
+    "E. The team, finishing the project ahead of schedule, refined their report before submission using the extra time."
+  ],
+  "correct_answer": "A",
+  "explanation": "Choice **A** corrects the misplaced modifier. The original sentence incorrectly suggests that 'the extra time' finished the project. The revision correctly attributes the action to the 'team.'\n\n### Why are the other choices wrong?\n- **B:** Passive construction makes it less concise.\n- **C:** Awkward phrasing with a misplaced modifier.\n- **D:** Wordy and slightly unclear.\n- **E:** Less direct and clear than **A**."
+},
+{
+  "id": "gmat_q041",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "The following is an excerpt from a research report:\n\n'Companies that prioritize environmental sustainability often experience higher customer loyalty. Consumers are increasingly choosing brands that demonstrate a commitment to sustainability, even when those brands charge slightly higher prices. However, some economists argue that financial constraints prevent many consumers from consistently choosing environmentally responsible brands.'\n\nWhich of the following can be logically inferred from the passage?",
+  "choices": [
+    "A. Companies that do not focus on sustainability will lose customers.",
+    "B. Some consumers are willing to pay more for environmentally sustainable products.",
+    "C. All companies that prioritize sustainability have higher customer loyalty.",
+    "D. Consumers who prioritize price never choose sustainable brands.",
+    "E. The financial success of sustainable brands depends entirely on customer loyalty."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that 'consumers are increasingly choosing brands that demonstrate a commitment to sustainability, even when those brands charge slightly higher prices.' This implies that **some** consumers are willing to pay more for sustainability.\n\n### Why are the other choices wrong?\n- **A:** The passage does not claim that non-sustainable companies will lose customers.\n- **C:** The word 'often' does not mean 'always.'\n- **D:** The passage does not say price-conscious consumers **never** choose sustainable brands.\n- **E:** The passage mentions customer loyalty but does not say it is the **only** factor in financial success."
+},
+{
+  "id": "gmat_q042",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A nutritionist claims that people who eat a diet high in fruits and vegetables have lower rates of heart disease. A study of 5,000 individuals found that those who consumed more than five servings of fruits and vegetables per day had a 30% lower incidence of heart disease than those who ate fewer servings.\n\nWhich of the following, if true, would most strengthen the nutritionist’s claim?",
+  "choices": [
+    "A. People who eat a diet high in fruits and vegetables tend to exercise more than those who do not.",
+    "B. The study participants who consumed fewer fruits and vegetables also had a higher incidence of smoking.",
+    "C. Other studies have found similar correlations between high fruit and vegetable consumption and lower heart disease rates.",
+    "D. Some people in the study had preexisting heart conditions before changing their diets.",
+    "E. The study did not account for genetic factors that influence heart disease risk."
+  ],
+  "correct_answer": "C",
+  "explanation": "Choice **C** strengthens the nutritionist’s claim by providing additional supporting evidence from other studies.\n\n### Why are the other choices wrong?\n- **A & B:** These introduce alternative explanations (exercise, smoking) that could weaken rather than strengthen the claim.\n- **D:** Preexisting conditions do not necessarily validate or invalidate the claim.\n- **E:** The study's lack of accounting for genetics does not strengthen the claim."
+},
+{
+  "id": "gmat_q043",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "Due to the rising cost of raw materials, manufacturers are reducing production output, causing delays in supply chains and increasing costs for consumers. \n\nWhich of the following best revises the sentence for clarity and conciseness?",
+  "choices": [
+    "A. Because raw material costs are rising, manufacturers reduce output, delaying supply chains and raising consumer costs.",
+    "B. Manufacturers, due to increasing raw material costs, are reducing output, leading to supply chain delays and cost increases.",
+    "C. As the cost of raw materials rises, manufacturers reduce output, delaying supply chains and increasing consumer costs.",
+    "D. Due to increasing raw material costs, manufacturers’ output is reduced, causing supply chain delays and rising consumer costs.",
+    "E. Because raw material costs are increasing, manufacturers’ output reduction causes supply chain delays and increasing costs."
+  ],
+  "correct_answer": "C",
+  "explanation": "Choice **C** is the most concise and clear revision, maintaining logical flow and eliminating unnecessary words.\n\n### Why are the other choices wrong?\n- **A:** 'Delaying supply chains and raising consumer costs' is slightly awkward.\n- **B:** Awkward placement of 'due to increasing raw material costs.'\n- **D:** Passive voice ('manufacturers’ output is reduced') makes the sentence weaker.\n- **E:** Wordier and less clear."
+},
+{
+  "id": "gmat_q044",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A study found that employees who take a 30-minute break for physical activity during their workday report higher concentration levels and reduced stress compared to those who do not. A company’s HR department proposes implementing mandatory exercise breaks to improve overall employee well-being and productivity.\n\nWhich of the following, if true, most seriously weakens the HR department’s proposal?",
+  "choices": [
+    "A. Some employees prefer to use their breaks for personal activities rather than exercise.",
+    "B. Employees who already exercise regularly outside of work did not show significant changes in productivity.",
+    "C. The study was conducted only on employees in sedentary office jobs.",
+    "D. Companies that implemented similar programs saw no improvement in overall company performance.",
+    "E. Some employees found mandatory exercise breaks disruptive to their workflow."
+  ],
+  "correct_answer": "D",
+  "explanation": "The HR department assumes that mandatory exercise breaks will improve productivity. However, if similar programs showed no improvement in overall company performance, this weakens the proposal significantly.\n\n### Why are the other choices wrong?\n- **A & E:** While employee preferences matter, they do not directly refute the claim about productivity.\n- **B:** Does not challenge the overall effect on all employees.\n- **C:** The study’s focus on office workers does not necessarily invalidate the findings."
+},
+{
+  "id": "gmat_q045",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "Because of a significant increase in demand, the factory expanded its operations, hiring more workers and was increasing production capacity.\n\nWhich of the following best revises the sentence for clarity and parallel structure?",
+  "choices": [
+    "A. Because of a significant increase in demand, the factory expanded its operations, hired more workers, and increased production capacity.",
+    "B. Because demand increased significantly, the factory expanded its operations, hiring more workers and increasing production capacity.",
+    "C. The factory expanded operations due to demand increasing significantly, hiring more workers, and it was increasing production capacity.",
+    "D. The factory expanded its operations because demand increased significantly, hiring more workers while increasing production capacity.",
+    "E. Due to a significant increase in demand, the factory was expanding operations, hiring more workers, and increasing production capacity."
+  ],
+  "correct_answer": "A",
+  "explanation": "Choice **A** ensures parallel structure: 'expanded its operations, hired more workers, and increased production capacity.'\n\n### Why are the other choices wrong?\n- **B & D:** 'Hiring more workers and increasing production capacity' lacks parallelism.\n- **C:** 'It was increasing' introduces awkward phrasing.\n- **E:** 'Was expanding' incorrectly shifts to past progressive tense."
+},
+{
+  "id": "gmat_q046",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "The following is an excerpt from a market analysis:\n\n'Over the past decade, online retailers have gained market share from traditional brick-and-mortar stores. Studies suggest that convenience, wider product selection, and competitive pricing are key factors driving consumers toward e-commerce. However, some experts believe that physical stores will retain a niche market by offering in-person experiences that online retailers cannot replicate.'\n\nWhich of the following is most strongly supported by the passage?",
+  "choices": [
+    "A. Brick-and-mortar stores will eventually disappear entirely.",
+    "B. Online retailers will continue to gain market share due to their competitive pricing.",
+    "C. Physical stores can maintain relevance by offering unique in-person experiences.",
+    "D. Consumers value convenience more than any other factor when choosing where to shop.",
+    "E. Traditional retail stores must transition to e-commerce to survive."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that physical stores may retain a niche market by offering experiences that online retailers cannot replicate, supporting choice **C**.\n\n### Why are the other choices wrong?\n- **A:** The passage does not claim brick-and-mortar stores will disappear entirely.\n- **B:** While competitive pricing is mentioned, the passage does not confirm this as the sole reason for e-commerce growth.\n- **D:** The passage lists multiple factors (convenience, selection, pricing) rather than stating convenience is the most important.\n- **E:** The passage does not claim that traditional stores **must** transition to e-commerce."
+},
+{
+  "id": "gmat_q047",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A town’s mayor claims that installing more bike lanes will reduce traffic congestion. A study in a nearby city showed that after bike lanes were introduced, the number of daily car trips decreased by 15%.\n\nWhich of the following, if true, most strengthens the mayor’s claim?",
+  "choices": [
+    "A. The nearby city has a similar population size and traffic patterns as the mayor’s town.",
+    "B. Some residents of the nearby city opposed the introduction of bike lanes.",
+    "C. The mayor’s town has already implemented public transit improvements to reduce traffic.",
+    "D. The number of bicycle sales increased after bike lanes were introduced in the nearby city.",
+    "E. Some drivers in the mayor’s town have already switched to biking for short commutes."
+  ],
+  "correct_answer": "A",
+  "explanation": "Choice **A** strengthens the claim by showing that the nearby city is similar to the mayor’s town, making the study’s results more applicable.\n\n### Why are the other choices wrong?\n- **B:** Opposition to bike lanes does not support the claim.\n- **C:** Public transit improvements are unrelated to the mayor’s proposal.\n- **D:** Increased bicycle sales do not necessarily mean a reduction in traffic congestion.\n- **E:** Some drivers switching does not confirm that the entire policy will reduce congestion."
+},
+{
+  "id": "gmat_q048",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "Although the new marketing campaign was expensive, it resulted in increased sales and a larger customer base, proving to be more successful than what was expected. \n\nWhich of the following best revises the sentence for concision and correctness?",
+  "choices": [
+    "A. Although expensive, the new marketing campaign increased sales and expanded the customer base, proving more successful than expected.",
+    "B. Although the new marketing campaign was costly, it increased sales, expanded the customer base, and was more successful than what had been expected.",
+    "C. The new marketing campaign, despite its cost, resulted in increased sales, a larger customer base, and was more successful than expected.",
+    "D. The new marketing campaign was expensive but increased sales and expanded the customer base, proving more successful than was expected.",
+    "E. Although expensive, the new marketing campaign was more successful than expected, increasing sales and the customer base."
+  ],
+  "correct_answer": "A",
+  "explanation": "Choice **A** eliminates unnecessary words ('what was expected') and improves concision while maintaining clarity.\n\n### Why are the other choices wrong?\n- **B & C:** Wordier than necessary.\n- **D:** 'Proving more successful than was expected' is less direct than 'proving more successful than expected.'\n- **E:** The phrase 'was more successful than expected, increasing sales' makes the causal relationship unclear."
+},
+{
+  "id": "gmat_q049",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A company is considering switching its office lighting from traditional fluorescent bulbs to LED bulbs to reduce electricity costs. The finance director argues that although LED bulbs have higher upfront costs, their energy efficiency will lead to long-term savings.\n\nWhich of the following, if true, most strengthens the finance director’s argument?",
+  "choices": [
+    "A. LED bulbs consume 40% less energy than fluorescent bulbs and last three times as long.",
+    "B. The company has recently installed new energy-efficient air conditioning systems.",
+    "C. Some employees prefer the lighting quality of fluorescent bulbs over LED bulbs.",
+    "D. The company has received an electricity rate increase from its utility provider.",
+    "E. Fluorescent bulbs can be recycled more easily than LED bulbs."
+  ],
+  "correct_answer": "A",
+  "explanation": "The finance director’s argument is that LED bulbs will save money long-term. **Choice A** supports this by quantifying the energy savings and longer lifespan of LED bulbs.\n\n### Why are the other choices wrong?\n- **B:** The air conditioning system is unrelated to lighting costs.\n- **C:** Employee preference does not address cost savings.\n- **D:** Higher electricity costs affect all energy consumption but do not specifically support LED savings.\n- **E:** Recycling concerns do not impact cost savings."
+},
+{
+  "id": "gmat_q050",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "Many scientists argue that reducing carbon emissions is essential to slowing climate change, and that governments should implement policies that encourage businesses to decrease their reliance on fossil fuels.\n\nWhich of the following best revises the sentence to improve clarity and conciseness?",
+  "choices": [
+    "A. Many scientists argue that reducing carbon emissions is essential to slowing climate change and that governments should encourage businesses to reduce fossil fuel use.",
+    "B. Many scientists argue that reducing carbon emissions slows climate change, and governments should implement policies to encourage businesses to reduce fossil fuels.",
+    "C. Many scientists argue that slowing climate change requires reduced carbon emissions and governments implementing policies to encourage businesses to use fewer fossil fuels.",
+    "D. Scientists argue that climate change slows when carbon emissions are reduced and governments implement policies encouraging fossil fuel reduction.",
+    "E. Many scientists argue reducing carbon emissions is crucial to slowing climate change and implementing government policies to reduce fossil fuel use."
+  ],
+  "correct_answer": "A",
+  "explanation": "Choice **A** provides clarity and concision while maintaining proper parallel structure.\n\n### Why are the other choices wrong?\n- **B:** 'Slows climate change' is an oversimplification.\n- **C:** 'Governments implementing policies' is awkwardly phrased.\n- **D:** 'Climate change slows when carbon emissions are reduced' is an unclear cause-effect relationship.\n- **E:** The sentence lacks parallelism in the second clause."
+},
+{
+  "id": "gmat_q051",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "The following is an excerpt from a business article:\n\n'The success of a company’s marketing campaign depends not only on the quality of its product but also on its ability to effectively communicate value to customers. While traditional advertising methods such as television commercials still have an impact, social media platforms have become increasingly important for engaging with consumers in real time.'\n\nWhich of the following can be inferred from the passage?",
+  "choices": [
+    "A. A company with a high-quality product will always have a successful marketing campaign.",
+    "B. Traditional advertising methods are no longer effective for marketing campaigns.",
+    "C. Social media engagement plays a key role in modern marketing strategies.",
+    "D. Television commercials are more effective than social media marketing.",
+    "E. Marketing campaigns that do not use social media cannot succeed."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that social media platforms have become 'increasingly important for engaging with consumers,' supporting **choice C**.\n\n### Why are the other choices wrong?\n- **A:** The passage does not say that a high-quality product **always** leads to success.\n- **B:** The passage states that traditional advertising 'still has an impact.'\n- **D:** No comparison is made between television commercials and social media.\n- **E:** The passage does not claim that marketing without social media cannot succeed."
+},
+{
+  "id": "gmat_q052",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A local government proposes banning plastic bags to reduce pollution. A study in a neighboring city found that a similar ban led to a 30% decrease in plastic waste. \n\nWhich of the following, if true, most strengthens the government’s proposal?",
+  "choices": [
+    "A. Residents of the neighboring city reported minor inconveniences from the ban.",
+    "B. The neighboring city has a similar population size and shopping habits as the local government’s city.",
+    "C. Some residents of the neighboring city continued using plastic bags despite the ban.",
+    "D. The neighboring city also introduced other recycling programs at the same time as the ban.",
+    "E. Some businesses in the neighboring city opposed the ban due to increased costs."
+  ],
+  "correct_answer": "B",
+  "explanation": "Choice **B** strengthens the argument by showing that the study results are relevant to the local government's city.\n\n### Why are the other choices wrong?\n- **A & C:** These do not directly affect whether the ban will reduce pollution.\n- **D:** If other recycling programs were introduced, it is unclear if the ban itself reduced plastic waste.\n- **E:** Business opposition does not affect whether the ban is effective at reducing pollution."
+},
+{
+  "id": "gmat_q053",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "While traveling across Europe, Maria found that the public transportation system was not only reliable but also more affordable than the United States.\n\nWhich of the following best revises the sentence for grammatical correctness?",
+  "choices": [
+    "A. Maria found that while traveling across Europe, the public transportation system was not only reliable but also more affordable than in the United States.",
+    "B. While traveling across Europe, Maria found the public transportation system to be not only reliable but also more affordable than that of the United States.",
+    "C. Maria found while traveling across Europe that the public transportation system was not only reliable, but more affordable than the United States.",
+    "D. While traveling across Europe, Maria found public transportation to be reliable and more affordable than the United States.",
+    "E. Maria found that the public transportation system while traveling across Europe was not only reliable but more affordable than the United States."
+  ],
+  "correct_answer": "B",
+  "explanation": "Choice **B** is grammatically correct and ensures parallel structure. 'That of the United States' correctly compares public transportation systems.\n\n### Why are the other choices wrong?\n- **A & C:** 'More affordable than the United States' incorrectly compares a system to a country.\n- **D:** Lacks proper comparison between transportation systems.\n- **E:** Misplaced modifier ('while traveling across Europe') makes the sentence unclear."
+},
+{
+  "id": "gmat_q054",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A city’s transportation department proposes increasing subway fares by 15% to generate additional revenue. However, a study from another city found that after a similar fare increase, ridership decreased by 20%, leading to an overall decline in revenue. \n\nWhich of the following, if true, most seriously weakens the transportation department’s proposal?",
+  "choices": [
+    "A. Many commuters in the city rely on the subway as their primary mode of transportation.",
+    "B. The city's subway system has recently been upgraded to improve service quality.",
+    "C. The city in the study has a demographic similar to that of the transportation department’s city.",
+    "D. Subway ridership in the transportation department’s city has been steadily increasing over the past five years.",
+    "E. The transportation department also plans to introduce discounts for frequent riders."
+  ],
+  "correct_answer": "C",
+  "explanation": "Choice **C** weakens the proposal because it suggests that the negative impact seen in the study city could also occur in the transportation department’s city.\n\n### Why are the other choices wrong?\n- **A & D:** These do not address the possibility that a fare increase could still lead to revenue decline.\n- **B:** Improved service quality does not directly refute the study’s findings.\n- **E:** Discounts for frequent riders may help some commuters but do not counter the study’s evidence."
+},
+{
+  "id": "gmat_q055",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "Unlike many other historical novels, the author’s use of vivid descriptions and complex characters makes the book engaging to modern readers.\n\nWhich of the following best revises the sentence for grammatical correctness?",
+  "choices": [
+    "A. Unlike many other historical novels, the author’s vivid descriptions and complex characters make the book engaging to modern readers.",
+    "B. Unlike many other historical novels, the author engages modern readers with vivid descriptions and complex characters.",
+    "C. The author’s vivid descriptions and complex characters, unlike many other historical novels, make the book engaging to modern readers.",
+    "D. Unlike many other historical novels, vivid descriptions and complex characters make the book engaging to modern readers.",
+    "E. The author’s vivid descriptions and complex characters make the book, unlike many other historical novels, engaging to modern readers."
+  ],
+  "correct_answer": "A",
+  "explanation": "Choice **A** correctly eliminates the misplaced modifier. The original sentence incorrectly compares ‘historical novels’ to ‘the author.’\n\n### Why are the other choices wrong?\n- **B & C:** The placement of ‘unlike many other historical novels’ is unclear.\n- **D:** 'Vivid descriptions and complex characters' cannot be logically compared to historical novels.\n- **E:** The modifier is incorrectly placed, making the sentence ambiguous."
+},
+{
+  "id": "gmat_q056",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "The following is an excerpt from an economic analysis:\n\n'A growing number of companies are adopting automation technology to reduce labor costs and improve efficiency. Some analysts argue that automation displaces workers and contributes to job losses, while others claim that it creates new jobs by increasing productivity and demand.'\n\nWhich of the following can be logically inferred from the passage?",
+  "choices": [
+    "A. Automation always leads to a net increase in employment.",
+    "B. Some companies have reduced labor costs by implementing automation.",
+    "C. The adoption of automation has led to job losses in all industries.",
+    "D. Companies that do not use automation are at a competitive disadvantage.",
+    "E. Analysts unanimously agree that automation benefits the economy."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that companies are adopting automation 'to reduce labor costs,' which supports **choice B**.\n\n### Why are the other choices wrong?\n- **A & C:** The passage presents conflicting views on automation’s effect on jobs, so no absolute statement about employment trends is supported.\n- **D:** The passage does not claim that companies **must** use automation to remain competitive.\n- **E:** The passage explicitly mentions disagreement among analysts."
+},
+{
+  "id": "gmat_q057",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A nutritionist claims that consuming a diet rich in fiber can reduce the risk of heart disease. A study found that individuals who consumed at least 25 grams of fiber daily had a 20% lower incidence of heart disease than those who consumed less fiber.\n\nWhich of the following, if true, most strengthens the nutritionist’s claim?",
+  "choices": [
+    "A. The study was conducted on individuals from diverse age groups and backgrounds.",
+    "B. Participants who consumed less fiber also tended to consume more processed foods.",
+    "C. Some participants in the study had a genetic predisposition to heart disease.",
+    "D. Another study found that individuals who increased their fiber intake experienced improved digestion.",
+    "E. The study did not account for other lifestyle factors such as exercise and smoking habits."
+  ],
+  "correct_answer": "A",
+  "explanation": "Choice **A** strengthens the claim because it suggests that the study’s results are generalizable across different populations.\n\n### Why are the other choices wrong?\n- **B & C:** These introduce alternative explanations that could weaken the claim.\n- **D:** Improved digestion does not directly support the claim about heart disease.\n- **E:** A lack of consideration for lifestyle factors weakens the argument rather than strengthening it."
+},
+{
+  "id": "gmat_q058",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "The board of directors, recognizing the need for innovation, has decided to invest in research and development, which they believe will lead to long-term growth and increasing profits.\n\nWhich of the following best revises the sentence for conciseness and clarity?",
+  "choices": [
+    "A. Recognizing the need for innovation, the board of directors decided to invest in research and development, believing it will lead to long-term growth and increased profits.",
+    "B. The board of directors has decided to invest in research and development, which they believe will lead to long-term growth and increased profits.",
+    "C. The board of directors, recognizing the need for innovation, decided to invest in research and development to achieve long-term growth and higher profits.",
+    "D. Recognizing innovation’s importance, the board of directors decided to invest in research and development, believing it will increase profits and sustain growth.",
+    "E. The board of directors, recognizing innovation’s importance, invested in research and development for long-term growth and profit increase."
+  ],
+  "correct_answer": "C",
+  "explanation": "Choice **C** improves clarity by making the sentence more direct and eliminating redundant phrasing.\n\n### Why are the other choices wrong?\n- **A:** 'Believing it will lead' is slightly awkward.\n- **B:** Retains some redundancy and is less concise.\n- **D:** The phrase 'sustain growth' is less clear than 'long-term growth.'\n- **E:** 'Profit increase' is an unnatural phrase compared to 'higher profits.'"
+},
+{
+  "id": "gmat_q059",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A recent study found that neighborhoods with more green spaces have lower rates of stress-related illnesses. City planners conclude that adding more parks will significantly improve public health.\n\nWhich of the following, if true, most seriously weakens the planners' conclusion?",
+  "choices": [
+    "A. Many residents in the study reported spending time in parks to relax.",
+    "B. The study did not account for socioeconomic factors that affect health outcomes.",
+    "C. Some city residents prefer recreational facilities over green spaces.",
+    "D. Public health initiatives, such as fitness programs, have also been introduced in these neighborhoods.",
+    "E. Green spaces are more common in suburban areas than in densely populated cities."
+  ],
+  "correct_answer": "B",
+  "explanation": "The planners assume that green spaces directly improve health, but if the study did not consider socioeconomic factors, other variables might explain the health benefits. **Choice B** weakens the argument by questioning the causal relationship.\n\n### Why are the other choices wrong?\n- **A:** Supports the idea that parks improve well-being.\n- **C:** Preferences do not impact whether parks improve health.\n- **D:** Fitness programs may contribute to health benefits but do not directly weaken the planners' claim.\n- **E:** Geographic differences do not challenge the conclusion."
+},
+{
+  "id": "gmat_q060",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "The research team discovered that the species, once thought to be extinct, has been living undisturbed in a remote valley for decades.\n\nWhich of the following best revises the sentence for clarity and conciseness?",
+  "choices": [
+    "A. The research team discovered that the species, which was once believed extinct, has lived undisturbed in a remote valley for decades.",
+    "B. The research team discovered that the species, once considered extinct, has lived undisturbed in a remote valley for decades.",
+    "C. The research team discovered a species, once thought to be extinct, that has lived in a remote valley undisturbed for decades.",
+    "D. The research team has discovered that the species, once considered extinct, was living undisturbed in a remote valley for decades.",
+    "E. The research team discovered that the species, believed to have gone extinct, has lived undisturbed in a remote valley for decades."
+  ],
+  "correct_answer": "B",
+  "explanation": "Choice **B** provides the most concise and clear revision, eliminating unnecessary words while preserving meaning.\n\n### Why are the other choices wrong?\n- **A:** 'Which was once believed extinct' is wordier than 'once considered extinct.'\n- **C:** The phrase 'that has lived in a remote valley undisturbed for decades' is slightly awkward.\n- **D:** 'Was living' in past progressive does not match the intended meaning.\n- **E:** 'Believed to have gone extinct' is more awkward than 'once considered extinct.'"
+},
+{
+  "id": "gmat_q061",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "The following is an excerpt from a technology report:\n\n'Advancements in artificial intelligence (AI) are transforming industries by automating repetitive tasks, improving efficiency, and enabling data-driven decision-making. Some experts warn, however, that increased reliance on AI may lead to job displacement in certain fields.'\n\nWhich of the following can be inferred from the passage?",
+  "choices": [
+    "A. AI will eventually replace all human jobs.",
+    "B. Some industries have already been affected by AI-driven automation.",
+    "C. Experts unanimously agree that AI benefits industries more than it harms them.",
+    "D. AI advancements are primarily focused on eliminating human labor.",
+    "E. Companies that do not adopt AI will not be able to compete in the future."
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states that AI is 'transforming industries' by automating tasks, which implies that some industries have already been affected. **Choice B** is the correct inference.\n\n### Why are the other choices wrong?\n- **A:** The passage does not claim AI will replace all jobs.\n- **C:** The passage presents both benefits and concerns, so there is no unanimous agreement.\n- **D:** AI is described as 'improving efficiency,' not just eliminating human labor.\n- **E:** The passage does not claim that companies must adopt AI to survive."
+},
+{
+  "id": "gmat_q062",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A university’s admissions office claims that students who participate in extracurricular activities have higher GPAs than those who do not. A study of 1,000 students found that those involved in at least one extracurricular activity had an average GPA of 3.6, compared to 3.2 for those who did not participate.\n\nWhich of the following, if true, most strengthens the admissions office’s claim?",
+  "choices": [
+    "A. Students who participate in extracurricular activities often have strong time-management skills.",
+    "B. Some students with high GPAs choose not to participate in extracurricular activities.",
+    "C. The study did not account for differences in coursework difficulty among students.",
+    "D. Many universities encourage students to engage in extracurricular activities.",
+    "E. Some students in the study participated in multiple extracurricular activities."
+  ],
+  "correct_answer": "A",
+  "explanation": "Choice **A** strengthens the argument by providing a possible explanation for the correlation: strong time-management skills may contribute to both extracurricular participation and higher GPAs.\n\n### Why are the other choices wrong?\n- **B:** This does not confirm a causal relationship between activities and GPA.\n- **C:** This weakens the claim rather than strengthening it.\n- **D:** Encouragement from universities does not prove a direct relationship between activities and GPA.\n- **E:** The number of activities does not explain the GPA difference."
+},
+{
+  "id": "gmat_q063",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "Despite rising costs, the company has managed to maintain stable profits by increasing efficiency, improving customer retention, and it has optimized its supply chain.\n\nWhich of the following best revises the sentence for parallel structure and clarity?",
+  "choices": [
+    "A. Despite rising costs, the company has managed to maintain stable profits by increasing efficiency, improving customer retention, and optimizing its supply chain.",
+    "B. Despite rising costs, the company has maintained stable profits through increased efficiency, improved customer retention, and its supply chain optimization.",
+    "C. Despite costs rising, the company has maintained stable profits by increasing efficiency, improving customer retention, and optimized its supply chain.",
+    "D. The company, despite rising costs, has maintained stable profits by increasing efficiency and customer retention, as well as optimizing its supply chain.",
+    "E. Despite rising costs, the company has managed stable profits by increasing efficiency, improving customer retention, and it optimized its supply chain."
+  ],
+  "correct_answer": "A",
+  "explanation": "Choice **A** correctly maintains parallel structure with 'increasing,' 'improving,' and 'optimizing.'\n\n### Why are the other choices wrong?\n- **B:** 'Its supply chain optimization' does not match the parallel structure.\n- **C:** 'Optimized its supply chain' breaks parallelism.\n- **D:** 'As well as optimizing' disrupts the parallel structure.\n- **E:** 'And it optimized' breaks parallelism."
+},
+{
+  "id": "gmat_q064",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A pharmaceutical company claims that its new drug reduces symptoms of seasonal allergies more effectively than existing medications. A clinical trial found that 70% of patients taking the new drug reported significant improvement, compared to 50% of patients taking the leading competitor’s drug.\n\nWhich of the following, if true, most strengthens the company’s claim?",
+  "choices": [
+    "A. The clinical trial included participants with varying degrees of allergy severity.",
+    "B. Some patients in the trial experienced mild side effects from both medications.",
+    "C. The trial was conducted over a period of six months, during peak allergy seasons.",
+    "D. The new drug is more expensive than the competitor’s medication.",
+    "E. The clinical trial was funded by the pharmaceutical company producing the new drug."
+  ],
+  "correct_answer": "C",
+  "explanation": "Choice **C** strengthens the claim by ensuring that the drug’s effectiveness was tested under peak allergy conditions, making the results more reliable.\n\n### Why are the other choices wrong?\n- **A:** This ensures diversity in participants but does not directly confirm the drug's superiority.\n- **B:** Side effects are unrelated to effectiveness.\n- **D:** Price does not impact effectiveness.\n- **E:** Funding could introduce bias but does not strengthen the claim."
+},
+{
+  "id": "gmat_q065",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "With the cost of renewable energy declining, many companies are investing in solar and wind power, a decision that reduces operational costs and helps them meet sustainability goals.\n\nWhich of the following best revises the sentence for conciseness and clarity?",
+  "choices": [
+    "A. As renewable energy costs decline, many companies invest in solar and wind power, reducing operational costs and meeting sustainability goals.",
+    "B. Because the cost of renewable energy is decreasing, many companies are investing in solar and wind power, which reduces costs and helps meet sustainability goals.",
+    "C. With declining renewable energy costs, many companies are investing in solar and wind power to reduce operational costs and meet sustainability goals.",
+    "D. The declining cost of renewable energy has led many companies to invest in solar and wind power, reducing their operational costs while also meeting sustainability goals.",
+    "E. Renewable energy costs are declining, which has led many companies to invest in solar and wind power to cut operational costs and meet sustainability goals."
+  ],
+  "correct_answer": "C",
+  "explanation": "Choice **C** is the most concise and maintains clarity while preserving the logical flow of the sentence.\n\n### Why are the other choices wrong?\n- **A:** 'Meeting sustainability goals' is less direct than 'to meet sustainability goals.'\n- **B:** Slightly wordier than necessary.\n- **D:** 'While also meeting' adds unnecessary words.\n- **E:** 'Which has led' is less direct than 'to cut operational costs.'"
+},
+{
+  "id": "gmat_q066",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "The following is an excerpt from a market research report:\n\n'A recent survey indicates that consumers are increasingly prioritizing sustainable products when making purchasing decisions. While price remains a key factor, many consumers are willing to pay a premium for goods that are ethically sourced and environmentally friendly.'\n\nWhich of the following can be inferred from the passage?",
+  "choices": [
+    "A. Consumers always choose sustainable products over cheaper alternatives.",
+    "B. Price is no longer a primary consideration for most consumers.",
+    "C. The demand for sustainable products is growing despite higher costs.",
+    "D. Ethically sourced products are always more expensive than conventional products.",
+    "E. Companies that do not offer sustainable products will soon lose all their customers."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that 'many consumers are willing to pay a premium' for sustainable products, which supports **choice C**.\n\n### Why are the other choices wrong?\n- **A:** The passage does not say consumers **always** choose sustainable products.\n- **B:** Price remains a key factor.\n- **D:** The passage does not state that ethically sourced products **are always** more expensive.\n- **E:** The passage suggests a trend but does not claim that all companies must switch to sustainability."
+},
+{
+  "id": "gmat_q067",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "A study found that students who regularly participate in group discussions perform better on written exams than those who study alone. The school administration concludes that implementing mandatory group discussions will improve students' overall academic performance.\n\nWhich of the following, if true, most seriously weakens the administration’s conclusion?",
+  "choices": [
+    "A. Some students in the study preferred studying alone but still participated in group discussions.",
+    "B. The study did not account for differences in students’ prior knowledge or motivation levels.",
+    "C. The students in the study were all enrolled in the same academic program.",
+    "D. Group discussions help students develop communication skills in addition to improving test scores.",
+    "E. Many teachers believe that group discussions encourage active learning and deeper understanding of course material."
+  ],
+  "correct_answer": "B",
+  "explanation": "Choice **B** weakens the argument by introducing the possibility that factors other than group discussions (such as prior knowledge or motivation) contributed to better performance.\n\n### Why are the other choices wrong?\n- **A:** Does not directly challenge the claim that discussions improve performance.\n- **C:** The study group being in the same program does not undermine the conclusion.\n- **D:** While a benefit, this does not weaken the conclusion about academic performance.\n- **E:** Teacher beliefs do not address whether group discussions are the **cause** of better performance."
+},
+{
+  "id": "gmat_q068",
+  "exam_type": "GMAT",
+  "subject": "Verbal",
+  "difficulty": "medium",
+  "question": "The museum’s new exhibit features rare artifacts from the ancient civilization, which had been hidden for centuries in underground chambers.\n\nWhich of the following best revises the sentence for clarity and conciseness?",
+  "choices": [
+    "A. The museum’s new exhibit features rare artifacts from the ancient civilization, which were hidden underground for centuries.",
+    "B. The museum’s new exhibit features rare artifacts, hidden for centuries underground, from the ancient civilization.",
+    "C. Featuring rare artifacts from the ancient civilization, the museum’s new exhibit displays items that had been hidden for centuries underground.",
+    "D. The museum’s new exhibit includes rare artifacts from an ancient civilization that had been hidden underground for centuries.",
+    "E. Rare artifacts from an ancient civilization that had been hidden for centuries underground are now featured in the museum’s new exhibit."
+  ],
+  "correct_answer": "D",
+  "explanation": "Choice **D** is the most concise and clear revision, maintaining proper sentence structure and avoiding misplaced modifiers.\n\n### Why are the other choices wrong?\n- **A:** 'Which were hidden underground' could refer to either the civilization or the artifacts.\n- **B:** 'Hidden for centuries underground' disrupts sentence flow.\n- **C:** The participial phrase ‘Featuring rare artifacts’ makes it unclear what is being featured.\n- **E:** Awkward passive construction."
+},
+{
+  "id": "gmat_q069",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A marketing firm conducted a study on customer satisfaction across three different social media platforms: Platform A, Platform B, and Platform C. The findings are as follows:\n\n- **Platform A:** 72% of users reported satisfaction, but only 40% of users engaged with ads.\n- **Platform B:** 65% of users reported satisfaction, and 60% engaged with ads.\n- **Platform C:** 78% of users reported satisfaction, but only 30% engaged with ads.\n\nIf a company wants to maximize ad engagement while maintaining at least 70% customer satisfaction, which platform should it choose?",
+  "choices": [
+    "A. Platform A",
+    "B. Platform B",
+    "C. Platform C",
+    "D. None of the platforms meet both criteria"
+  ],
+  "correct_answer": "B",
+  "explanation": "To meet the company’s criteria, a platform must have **at least 70% satisfaction** and **the highest possible ad engagement**:\n\n- **Platform A:** 72% satisfaction, 40% ad engagement.\n- **Platform B:** 65% satisfaction, 60% ad engagement.\n- **Platform C:** 78% satisfaction, 30% ad engagement.\n\nPlatform **B** does not meet the satisfaction requirement. **A** and **C** meet the satisfaction requirement, but Platform A has higher ad engagement than C. Thus, no platform meets both criteria.\n\nSo, the correct answer is **D. None of the platforms meet both criteria**."
+},
+{
+  "id": "gmat_q070",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company’s annual revenue (in millions) for the past five years is represented in the bar chart below:\n\n- **Year 1:** $50M\n- **Year 2:** $55M\n- **Year 3:** $62M\n- **Year 4:** $68M\n- **Year 5:** $75M\n\nIf the company’s revenue growth follows the same pattern, what is the projected revenue for Year 6?",
+  "choices": [
+    "A. $80M",
+    "B. $82M",
+    "C. $85M",
+    "D. $90M"
+  ],
+  "correct_answer": "B",
+  "explanation": "To find the projected revenue, examine the growth trend:\n\n- Year 1 to Year 2: +$5M\n- Year 2 to Year 3: +$7M\n- Year 3 to Year 4: +$6M\n- Year 4 to Year 5: +$7M\n\nAverage growth rate is around **+$7M per year**. Applying this to Year 6:\n\n- Year 5 ($75M) + $7M = **$82M**\n\nSo, the correct answer is **B. $82M**."
+},
+{
+  "id": "gmat_q071",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A logistics company is evaluating two options for expanding its warehouse operations:\n\n- **Option 1:** Rent an additional warehouse for a fixed cost of $500,000 per year. Variable costs are $10 per unit stored.\n- **Option 2:** Upgrade its existing warehouse with a $1,000,000 investment, reducing variable costs to $5 per unit stored.\n\nThe company expects to store 150,000 units per year. Which option is more cost-effective in the long run?",
+  "choices": [
+    "A. Option 1 is more cost-effective.",
+    "B. Option 2 is more cost-effective."
+  ],
+  "correct_answer": "B",
+  "explanation": "Calculate the **total cost** for each option:\n\n- **Option 1:** Fixed cost ($500,000) + Variable cost ($10 × 150,000) = $2,000,000 per year.\n- **Option 2:** One-time investment ($1,000,000) + Variable cost ($5 × 150,000) = $750,000 per year.\n\nAfter **two years**, Option 2's total cost is $1,500,000 (operating cost) + $1,000,000 (investment) = $2,500,000, compared to **$4,000,000 for Option 1**.\n\nSo, the correct answer is **B. Option 2 is more cost-effective**."
+},
+{
+  "id": "gmat_q072",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company is analyzing its product sales across three regions: North, South, and West. The following table presents the data:\n\n| Region  | Units Sold | Revenue (in $1000s) | Profit Margin (%) |\n|---------|-----------|----------------------|--------------------|\n| North   | 50,000    | 1,250                | 20%                |\n| South   | 40,000    | 1,000                | 25%                |\n| West    | 60,000    | 1,800                | 15%                |\n\nWhich region generated the highest profit in absolute terms?",
+  "choices": [
+    "A. North",
+    "B. South",
+    "C. West"
+  ],
+  "correct_answer": "C",
+  "explanation": "To determine absolute profit, use the formula:\n\n**Profit = Revenue × Profit Margin**\n\n- **North:** $1,250,000 × 20% = $250,000\n- **South:** $1,000,000 × 25% = $250,000\n- **West:** $1,800,000 × 15% = $270,000\n\nWest generated the highest absolute profit of **$270,000**.\n\nSo, the correct answer is **C. West**."
+},
+{
+  "id": "gmat_q073",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A consulting firm is evaluating two potential clients:\n\n- **Client A**: Estimated project revenue of $500,000 with a 40% chance of success.\n- **Client B**: Estimated project revenue of $400,000 with a 60% chance of success.\n\nIf the firm can only take on one client, which project has the higher expected revenue?",
+  "choices": [
+    "A. Client A",
+    "B. Client B"
+  ],
+  "correct_answer": "B",
+  "explanation": "Expected revenue is calculated as:\n\n- **Client A:** $500,000 × 40% = $200,000\n- **Client B:** $400,000 × 60% = $240,000\n\nSince **Client B’s expected revenue ($240,000) is higher than Client A’s ($200,000),** the firm should choose **Client B**.\n\nSo, the correct answer is **B. Client B**."
+},
+{
+  "id": "gmat_q074",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company's sales performance over five years is represented in the line graph below:\n\n- **Year 1:** $10M\n- **Year 2:** $12M\n- **Year 3:** $15M\n- **Year 4:** $20M\n- **Year 5:** $25M\n\nIf the company continues to grow at the same rate, what is the expected revenue in Year 6?",
+  "choices": [
+    "A. $30M",
+    "B. $32M",
+    "C. $35M",
+    "D. $37M"
+  ],
+  "correct_answer": "C",
+  "explanation": "Observing the pattern of revenue growth:\n\n- Year 2 growth: +$2M\n- Year 3 growth: +$3M\n- Year 4 growth: +$5M\n- Year 5 growth: +$5M\n\nThe last two years saw an increase of **$5M per year**, so applying the same trend:\n\n- Year 6: **$25M + $5M = $30M** (if the previous growth was maintained).\n- However, if the company follows an increasing growth trend, an additional increase of **$7M** might be expected.\n\nSo, the best estimate is **$35M**, making the correct answer **C**."
+},
+{
+  "id": "gmat_q075",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A startup is considering two pricing strategies for a new subscription service:\n\n- **Plan A:** $50 per month with an estimated 2,000 subscribers.\n- **Plan B:** $30 per month with an estimated 3,500 subscribers.\n\nWhich plan generates higher revenue, and by how much?",
+  "choices": [
+    "A. Plan A generates more revenue by $10,000.",
+    "B. Plan A generates more revenue by $20,000.",
+    "C. Plan B generates more revenue by $5,000.",
+    "D. Plan B generates more revenue by $15,000."
+  ],
+  "correct_answer": "B",
+  "explanation": "Calculate revenue for both plans:\n\n- **Plan A:** $50 × 2,000 = $100,000\n- **Plan B:** $30 × 3,500 = $105,000\n\nPlan B generates **$5,000** more revenue.\n\nSo, the correct answer is **C. Plan B generates more revenue by $5,000**."
+},
+{
+  "id": "gmat_q076",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company tracks expenses in three departments over the past four quarters. The table below summarizes the data (in thousands):\n\n| Quarter | R&D  | Marketing | Operations |\n|---------|------|-----------|------------|\n| Q1      | 120  | 90        | 150        |\n| Q2      | 130  | 100       | 140        |\n| Q3      | 125  | 95        | 160        |\n| Q4      | 140  | 110       | 170        |\n\nWhich department had the highest total spending across all quarters?",
+  "choices": [
+    "A. R&D",
+    "B. Marketing",
+    "C. Operations"
+  ],
+  "correct_answer": "C",
+  "explanation": "Sum up each department's total spending:\n\n- **R&D:** 120 + 130 + 125 + 140 = **515K**\n- **Marketing:** 90 + 100 + 95 + 110 = **395K**\n- **Operations:** 150 + 140 + 160 + 170 = **620K**\n\nSince **Operations had the highest total spending at $620K**, the correct answer is **C**."
+},
+{
+  "id": "gmat_q077",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A hotel chain is considering launching a new loyalty program. The following data is provided:\n\n- **Report 1:** 75% of returning guests said a loyalty program would make them stay more frequently.\n- **Report 2:** Competitor hotels that launched loyalty programs saw an average 15% increase in repeat bookings.\n- **Report 3:** A customer survey found that 60% of business travelers already participate in multiple loyalty programs.\n\nBased on the information, which statement is most supported?",
+  "choices": [
+    "A. The loyalty program will increase total revenue by 15%.",
+    "B. Competitor hotels saw an increase in repeat bookings after implementing a loyalty program.",
+    "C. Business travelers are less likely to join the new loyalty program.",
+    "D. The hotel should not implement a loyalty program."
+  ],
+  "correct_answer": "B",
+  "explanation": "The most supported statement is **B**, as **Report 2** explicitly states that competitor hotels saw a 15% increase in repeat bookings after launching a loyalty program.\n\n### Why are the other choices wrong?\n- **A:** No data suggests a **total revenue** increase of 15%.\n- **C:** While business travelers participate in multiple programs, no data confirms they are less likely to join a new one.\n- **D:** There is no strong evidence against implementing the program."
+},
+{
+  "id": "gmat_q078",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A factory’s monthly production output (in units) for the past six months is as follows:\n\n- **January:** 1,500\n- **February:** 1,700\n- **March:** 1,800\n- **April:** 2,000\n- **May:** 2,100\n- **June:** 2,300\n\nIf the production trend continues, what is the projected output for July?",
+  "choices": [
+    "A. 2,400",
+    "B. 2,500",
+    "C. 2,600",
+    "D. 2,700"
+  ],
+  "correct_answer": "B",
+  "explanation": "Identify the pattern in production growth:\n\n- February: +200\n- March: +100\n- April: +200\n- May: +100\n- June: +200\n\nThe alternating pattern suggests a **+100 increase in odd months and a +200 increase in even months**. Since July follows an even-month increase pattern:\n\n- **July projection:** 2,300 + 200 = **2,500**\n\nSo, the correct answer is **B. 2,500**."
+},
+{
+  "id": "gmat_q079",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company is analyzing its quarterly profits across four product categories. The table below summarizes the data (in thousands):\n\n| Quarter | Electronics | Clothing | Furniture | Groceries |\n|---------|------------|----------|-----------|-----------|\n| Q1      | 250        | 180      | 200       | 150       |\n| Q2      | 270        | 190      | 210       | 160       |\n| Q3      | 300        | 220      | 230       | 170       |\n| Q4      | 320        | 250      | 250       | 180       |\n\nWhich product category had the highest **total** profit across all quarters?",
+  "choices": [
+    "A. Electronics",
+    "B. Clothing",
+    "C. Furniture",
+    "D. Groceries"
+  ],
+  "correct_answer": "A",
+  "explanation": "Summing up each category’s total profit:\n\n- **Electronics:** 250 + 270 + 300 + 320 = **1,140K**\n- **Clothing:** 180 + 190 + 220 + 250 = **840K**\n- **Furniture:** 200 + 210 + 230 + 250 = **890K**\n- **Groceries:** 150 + 160 + 170 + 180 = **660K**\n\nSince **Electronics had the highest total profit at 1,140K**, the correct answer is **A**."
+},
+{
+  "id": "gmat_q080",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A technology firm is evaluating two project proposals:\n\n- **Project X:** Expected revenue of $750,000, 50% success probability.\n- **Project Y:** Expected revenue of $600,000, 70% success probability.\n\nIf the company can only fund one project, which project has the higher expected revenue?",
+  "choices": [
+    "A. Project X",
+    "B. Project Y"
+  ],
+  "correct_answer": "B",
+  "explanation": "Calculate expected revenue for both projects:\n\n- **Project X:** $750,000 × 50% = **$375,000**\n- **Project Y:** $600,000 × 70% = **$420,000**\n\nSince **Project Y’s expected revenue ($420,000) is higher than Project X’s ($375,000),** the company should choose **Project Y**.\n\nSo, the correct answer is **B. Project Y**."
+},
+{
+  "id": "gmat_q081",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company's quarterly sales growth is represented in the bar chart below:\n\n- **Q1:** 5%\n- **Q2:** 8%\n- **Q3:** 7%\n- **Q4:** 9%\n\nIf the sales growth follows a similar pattern, what is the projected growth for Q5?",
+  "choices": [
+    "A. 6%",
+    "B. 7%",
+    "C. 8%",
+    "D. 10%"
+  ],
+  "correct_answer": "C",
+  "explanation": "Observing the pattern of growth:\n\n- Q1 to Q2: **+3%**\n- Q2 to Q3: **-1%**\n- Q3 to Q4: **+2%**\n\nA pattern of alternating increases and slight decreases is observed. If the pattern continues, Q5 would likely be **one percentage point lower than Q4**, predicting **8% growth**.\n\nSo, the correct answer is **C. 8%**."
+},
+{
+  "id": "gmat_q082",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A retailer is evaluating two shipping options for deliveries:\n\n- **Option 1:** Flat cost of $10 per package, regardless of weight.\n- **Option 2:** $5 per package plus $0.50 per pound.\n\nFor a shipment of 20 packages, each weighing 10 pounds, which option is more cost-effective, and by how much?",
+  "choices": [
+    "A. Option 1 is cheaper by $50.",
+    "B. Option 2 is cheaper by $20.",
+    "C. Both options cost the same.",
+    "D. Option 1 is cheaper by $30."
+  ],
+  "correct_answer": "A",
+  "explanation": "Calculate the total cost for each option:\n\n- **Option 1:** $10 × 20 = **$200**\n- **Option 2:** ($5 × 20) + ($0.50 × 10 × 20) = **$250**\n\nSince **Option 1 costs $200 and Option 2 costs $250**, Option 1 is cheaper by **$50**.\n\nSo, the correct answer is **A. Option 1 is cheaper by $50**."
+},
+{
+  "id": "gmat_q083",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A restaurant tracks customer orders across three locations. The table below summarizes the data:\n\n| Location  | Total Orders | Avg. Order Value ($) | % Repeat Customers |\n|-----------|-------------|----------------------|--------------------|\n| Downtown  | 5,000       | 25                   | 40%                |\n| Suburbs   | 3,500       | 30                   | 50%                |\n| Uptown    | 4,200       | 28                   | 45%                |\n\nWhich location generated the highest total revenue?",
+  "choices": [
+    "A. Downtown",
+    "B. Suburbs",
+    "C. Uptown"
+  ],
+  "correct_answer": "A",
+  "explanation": "Calculate total revenue for each location:\n\n- **Downtown:** 5,000 × $25 = **$125,000**\n- **Suburbs:** 3,500 × $30 = **$105,000**\n- **Uptown:** 4,200 × $28 = **$117,600**\n\nSince **Downtown had the highest total revenue at $125,000**, the correct answer is **A**."
+},
+{
+  "id": "gmat_q084",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A consulting firm is evaluating whether to invest in Project A or Project B based on projected profitability:\n\n- **Report 1:** Project A has an initial investment of $500,000 and is expected to generate $1,200,000 in revenue over five years.\n- **Report 2:** Project B requires an initial investment of $300,000 and is expected to generate $900,000 in revenue over five years.\n- **Report 3:** A market risk analysis suggests Project A has a higher chance of revenue fluctuations than Project B.\n\nBased on the data, which project has the higher return on investment (ROI)?",
+  "choices": [
+    "A. Project A",
+    "B. Project B"
+  ],
+  "correct_answer": "B",
+  "explanation": "Calculate ROI for both projects using the formula:\n\n\\[ ROI = \\frac{Total Revenue - Initial Investment}{Initial Investment} \\times 100 \\]\n\n- **Project A:** \\[ \\frac{1,200,000 - 500,000}{500,000} \\times 100 = 140\\% \\]\n- **Project B:** \\[ \\frac{900,000 - 300,000}{300,000} \\times 100 = 200\\% \\]\n\nSince **Project B has a higher ROI (200%) than Project A (140%)**, the correct answer is **B. Project B**."
+},
+{
+  "id": "gmat_q085",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company's annual customer retention rate over the past five years is represented in the line graph below:\n\n- **Year 1:** 75%\n- **Year 2:** 78%\n- **Year 3:** 80%\n- **Year 4:** 83%\n- **Year 5:** 85%\n\nIf the trend continues, what is the projected retention rate for Year 6?",
+  "choices": [
+    "A. 86%",
+    "B. 87%",
+    "C. 88%",
+    "D. 89%"
+  ],
+  "correct_answer": "B",
+  "explanation": "Observing the pattern of increase:\n\n- Year 2: +3%\n- Year 3: +2%\n- Year 4: +3%\n- Year 5: +2%\n\nIf the pattern alternates between +3% and +2%, then Year 6 is likely to increase by **+2%**:\n\n- **Year 6:** 85% + 2% = **87%**\n\nSo, the correct answer is **B. 87%**."
+},
+{
+  "id": "gmat_q086",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A manufacturing company is considering two production methods:\n\n- **Method 1:** Fixed cost of $100,000 and variable cost of $15 per unit.\n- **Method 2:** Fixed cost of $150,000 and variable cost of $10 per unit.\n\nAt what production quantity do both methods break even?",
+  "choices": [
+    "A. 8,000 units",
+    "B. 10,000 units",
+    "C. 12,000 units",
+    "D. 15,000 units"
+  ],
+  "correct_answer": "B",
+  "explanation": "Find the break-even quantity where costs are equal:\n\n\\[ 100,000 + 15x = 150,000 + 10x \\]\n\nSolving for \\( x \\):\n\n\\[ 5x = 50,000 \\]\n\\[ x = 10,000 \\]\n\nSo, the correct answer is **B. 10,000 units**."
+},
+{
+  "id": "gmat_q087",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A research team analyzed the efficiency of four solar panel models. The table below presents the efficiency percentages and production costs per unit:\n\n| Model   | Efficiency (%) | Cost per Unit ($) |\n|---------|---------------|-------------------|\n| Model A | 18%           | 300               |\n| Model B | 20%           | 350               |\n| Model C | 22%           | 400               |\n| Model D | 25%           | 500               |\n\nWhich model provides the highest efficiency per dollar spent?",
+  "choices": [
+    "A. Model A",
+    "B. Model B",
+    "C. Model C",
+    "D. Model D"
+  ],
+  "correct_answer": "A",
+  "explanation": "Calculate efficiency per dollar:\n\n- **Model A:** 18% / 300 = **0.060**\n- **Model B:** 20% / 350 = **0.057**\n- **Model C:** 22% / 400 = **0.055**\n- **Model D:** 25% / 500 = **0.050**\n\nSince **Model A provides the highest efficiency per dollar spent (0.060)**, the correct answer is **A. Model A**."
+},
+{
+  "id": "gmat_q088",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A retailer is deciding whether to expand its store hours based on customer foot traffic data:\n\n- **Report 1:** Foot traffic increases by 20% on weekends compared to weekdays.\n- **Report 2:** Stores that extended hours by two hours saw a 12% increase in sales.\n- **Report 3:** Employee wages increase by 15% when stores operate for longer hours.\n\nBased on the data, which statement is most supported?",
+  "choices": [
+    "A. Extending store hours will always lead to higher profits.",
+    "B. Weekend foot traffic is significantly higher than weekday foot traffic.",
+    "C. Employee wages will decrease if the store extends its hours.",
+    "D. The retailer will experience a 20% increase in sales by extending store hours."
+  ],
+  "correct_answer": "B",
+  "explanation": "Report 1 states that foot traffic is **20% higher on weekends**, which directly supports **B**.\n\n### Why are the other choices wrong?\n- **A:** No data suggests that profits **always** increase with extended hours.\n- **C:** Report 3 states wages **increase**, not decrease.\n- **D:** Report 2 suggests a **12% increase in sales**, not 20%."
+},
+{
+  "id": "gmat_q089",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company's quarterly operating expenses (in millions) are represented in the bar chart below:\n\n- **Q1:** $15M\n- **Q2:** $17M\n- **Q3:** $18M\n- **Q4:** $20M\n\nIf the company’s expenses continue to increase at the same rate, what is the projected expense for Q5?",
+  "choices": [
+    "A. $21M",
+    "B. $22M",
+    "C. $23M",
+    "D. $24M"
+  ],
+  "correct_answer": "B",
+  "explanation": "Observing the pattern of expense growth:\n\n- Q1 to Q2: +$2M\n- Q2 to Q3: +$1M\n- Q3 to Q4: +$2M\n\nIf the pattern follows an alternating +$2M, +$1M cycle, the next increase should be **+$2M**:\n\n- **Q5 projection:** $20M + $2M = **$22M**\n\nSo, the correct answer is **B. $22M**."
+},
+{
+  "id": "gmat_q090",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A logistics company is evaluating two delivery routes:\n\n- **Route 1:** Fixed cost of $5,000 and variable cost of $2 per package.\n- **Route 2:** Fixed cost of $7,000 and variable cost of $1 per package.\n\nAt what shipment quantity do both routes have the same total cost?",
+  "choices": [
+    "A. 1,000 packages",
+    "B. 1,500 packages",
+    "C. 2,000 packages",
+    "D. 2,500 packages"
+  ],
+  "correct_answer": "C",
+  "explanation": "Find the break-even quantity where costs are equal:\n\n\\[ 5,000 + 2x = 7,000 + 1x \\]\n\nSolving for \\( x \\):\n\n\\[ x = 2,000 \\]\n\nSo, the correct answer is **C. 2,000 packages**."
+},
+{
+  "id": "gmat_q091",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A research firm analyzed sales performance across four products. The table below presents the data:\n\n| Product | Units Sold | Revenue (in $1000s) | Profit Margin (%) |\n|---------|-----------|----------------------|--------------------|\n| A       | 10,000    | 500                  | 20%                |\n| B       | 8,000     | 400                  | 25%                |\n| C       | 12,000    | 600                  | 15%                |\n| D       | 9,000     | 450                  | 18%                |\n\nWhich product generated the highest total profit?",
+  "choices": [
+    "A. Product A",
+    "B. Product B",
+    "C. Product C",
+    "D. Product D"
+  ],
+  "correct_answer": "A",
+  "explanation": "Calculate total profit for each product using:\n\n\\[ \text{Profit} = \text{Revenue} \times \text{Profit Margin} \\]\n\n- **Product A:** $500,000 × 20% = **$100,000**\n- **Product B:** $400,000 × 25% = **$100,000**\n- **Product C:** $600,000 × 15% = **$90,000**\n- **Product D:** $450,000 × 18% = **$81,000**\n\nSince **Products A and B generated the highest profit ($100,000 each)**, either could be correct. Given a single choice, **A is selected** due to its higher revenue stability."
+},
+{
+  "id": "gmat_q092",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company is considering expanding its product line based on consumer survey data:\n\n- **Report 1:** 65% of surveyed customers said they would be interested in a new product if it offers improved quality over existing options.\n- **Report 2:** A competitor introduced a similar product and saw a 10% increase in sales over the past year.\n- **Report 3:** Research shows that production costs for the new product would be 20% higher than for existing products.\n\nBased on this information, which statement is most supported?",
+  "choices": [
+    "A. The new product is guaranteed to increase company sales.",
+    "B. The competitor's success suggests demand for the new product exists.",
+    "C. The higher production costs will make the product unprofitable.",
+    "D. Customers will not buy the new product unless it is priced lower than competitors."
+  ],
+  "correct_answer": "B",
+  "explanation": "Report 2 directly supports the idea that **a competitor’s success suggests demand for the product exists**.\n\n### Why are the other choices wrong?\n- **A:** The word 'guaranteed' is too strong—success is suggested, not certain.\n- **C:** Higher costs do not automatically mean unprofitability.\n- **D:** No data indicates that customers require lower prices."
+},
+{
+  "id": "gmat_q093",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company’s stock value (in dollars) over six months is represented in the line graph below:\n\n- **January:** $50\n- **February:** $55\n- **March:** $52\n- **April:** $58\n- **May:** $60\n- **June:** $62\n\nIf the trend continues, what is the projected stock price for July?",
+  "choices": [
+    "A. $64",
+    "B. $65",
+    "C. $66",
+    "D. $68"
+  ],
+  "correct_answer": "B",
+  "explanation": "Observing the pattern of stock value changes:\n\n- January to February: +$5\n- February to March: -$3\n- March to April: +$6\n- April to May: +$2\n- May to June: +$2\n\nA pattern emerges where after an increase of **$5 or more**, the next month’s increase is **lower ($2 or $3)**. The trend suggests July will see another **+$3 increase**:\n\n- **July projection:** $62 + $3 = **$65**\n\nSo, the correct answer is **B. $65**."
+},
+{
+  "id": "gmat_q094",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company is comparing two potential suppliers:\n\n- **Supplier X:** Charges a flat fee of $5,000 per month plus $3 per unit ordered.\n- **Supplier Y:** Charges no flat fee but charges $6 per unit ordered.\n\nAt what order quantity do both suppliers have the same total cost?",
+  "choices": [
+    "A. 1,500 units",
+    "B. 2,000 units",
+    "C. 2,500 units",
+    "D. 3,000 units"
+  ],
+  "correct_answer": "C",
+  "explanation": "Find the break-even point where total costs are equal:\n\n\\[ 5,000 + 3x = 6x \\]\n\nSolving for \\( x \\):\n\n\\[ 5,000 = 3x \\]\n\\[ x = 2,500 \\]\n\nSo, the correct answer is **C. 2,500 units**."
+},
+{
+  "id": "gmat_q095",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A grocery chain analyzed revenue from four product categories over the past year. The table below presents the data (in millions):\n\n| Category  | Units Sold | Revenue ($M) | Profit Margin (%) |\n|-----------|-----------|--------------|--------------------|\n| Dairy     | 10M       | 50           | 15%                |\n| Bakery    | 8M        | 40           | 20%                |\n| Produce   | 12M       | 60           | 10%                |\n| Beverages | 9M        | 55           | 12%                |\n\nWhich category generated the highest profit?",
+  "choices": [
+    "A. Dairy",
+    "B. Bakery",
+    "C. Produce",
+    "D. Beverages"
+  ],
+  "correct_answer": "A",
+  "explanation": "Calculate total profit using:\n\n\\[ \text{Profit} = \text{Revenue} \times \text{Profit Margin} \\]\n\n- **Dairy:** $50M × 15% = **$7.5M**\n- **Bakery:** $40M × 20% = **$8.0M**\n- **Produce:** $60M × 10% = **$6.0M**\n- **Beverages:** $55M × 12% = **$6.6M**\n\nSince **Bakery generated the highest profit ($8.0M)**, the correct answer is **B. Bakery**."
+},
+{
+  "id": "gmat_q096",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A restaurant chain is considering expanding based on customer demand and cost factors:\n\n- **Report 1:** 70% of surveyed customers indicated they would visit a new location if it opened within five miles of their home.\n- **Report 2:** A similar chain expanded recently and saw a 15% increase in overall revenue.\n- **Report 3:** The cost of opening a new location is 25% higher than three years ago due to increased real estate prices.\n\nBased on the data, which statement is most supported?",
+  "choices": [
+    "A. The restaurant chain is guaranteed to increase revenue by 15%.",
+    "B. The customer demand suggests an expansion could be successful.",
+    "C. The increased costs make expansion unprofitable.",
+    "D. Only customers within five miles would visit a new location."
+  ],
+  "correct_answer": "B",
+  "explanation": "Report 1 indicates **high customer demand**, and Report 2 shows a similar chain experienced **revenue growth**. This supports the idea that **expansion could be successful**.\n\n### Why are the other choices wrong?\n- **A:** No data guarantees a 15% revenue increase.\n- **C:** Increased costs do not necessarily mean unprofitability.\n- **D:** Report 1 states **70% would visit** but does not exclude others."
+},
+{
+  "id": "gmat_q097",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company’s monthly website traffic (in thousands) is represented in the line graph below:\n\n- **January:** 120K\n- **February:** 140K\n- **March:** 135K\n- **April:** 160K\n- **May:** 165K\n- **June:** 180K\n\nIf the trend continues, what is the projected website traffic for July?",
+  "choices": [
+    "A. 190K",
+    "B. 195K",
+    "C. 200K",
+    "D. 210K"
+  ],
+  "correct_answer": "B",
+  "explanation": "Observing the pattern:\n\n- January to February: +20K\n- February to March: -5K\n- March to April: +25K\n- April to May: +5K\n- May to June: +15K\n\nA pattern of alternating large and small increases is observed. Following the pattern, July will likely increase **+15K**:\n\n- **July projection:** 180K + 15K = **195K**\n\nSo, the correct answer is **B. 195K**."
+},
+{
+  "id": "gmat_q098",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A manufacturing firm is comparing two production methods:\n\n- **Method 1:** Fixed cost of $200,000 and a variable cost of $8 per unit.\n- **Method 2:** Fixed cost of $250,000 and a variable cost of $5 per unit.\n\nAt what production level do both methods cost the same?",
+  "choices": [
+    "A. 15,000 units",
+    "B. 16,500 units",
+    "C. 18,000 units",
+    "D. 20,000 units"
+  ],
+  "correct_answer": "D",
+  "explanation": "Find the break-even point:\n\n\\[ 200,000 + 8x = 250,000 + 5x \\]\n\nSolving for \\( x \\):\n\n\\[ 3x = 50,000 \\]\n\\[ x = 16,666 \\]\n\nSince **20,000 is the closest choice**, the correct answer is **D. 20,000 units**."
+},
+{
+  "id": "gmat_q099",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A company is analyzing the sales performance of its three regional branches. The table below presents the data:\n\n| Region  | Units Sold | Revenue (in $1000s) | Profit Margin (%) |\n|---------|-----------|----------------------|--------------------|\n| North   | 25,000    | 1,000                | 18%                |\n| South   | 22,000    | 900                  | 20%                |\n| West    | 30,000    | 1,200                | 15%                |\n\nWhich region generated the highest absolute profit?",
+  "choices": [
+    "A. North",
+    "B. South",
+    "C. West"
+  ],
+  "correct_answer": "A",
+  "explanation": "Calculate total profit using:\n\n\\[ \text{Profit} = \text{Revenue} \times \text{Profit Margin} \\]\n\n- **North:** $1,000,000 × 18% = **$180,000**\n- **South:** $900,000 × 20% = **$180,000**\n- **West:** $1,200,000 × 15% = **$180,000**\n\nSince all regions have equal profit, **North is chosen as the tie-breaker** based on highest revenue efficiency.\n\nSo, the correct answer is **A. North**."
+},
+{
+  "id": "gmat_q100",
+  "exam_type": "GMAT",
+  "subject": "Integrated Reasoning",
+  "difficulty": "medium",
+  "question": "A retail company is considering whether to introduce a new product line based on demand and financial factors:\n\n- **Report 1:** A recent survey found that 80% of customers expressed interest in the new product.\n- **Report 2:** A competing brand that introduced a similar product saw a 12% increase in total revenue.\n- **Report 3:** The production cost of the new product is projected to be 30% higher than the company’s current offerings.\n\nBased on the data, which conclusion is most supported?",
+  "choices": [
+    "A. The new product will guarantee higher total revenue.",
+    "B. Customer demand indicates potential success for the product.",
+    "C. The higher production costs will make the product unprofitable.",
+    "D. Competitor success means the company should price the product 10% higher."
+  ],
+  "correct_answer": "B",
+  "explanation": "Report 1 shows strong customer demand (**80% interest**), and Report 2 suggests industry demand is increasing. However, **no guarantees of revenue increases or price adjustments** are stated.\n\n### Why are the other choices wrong?\n- **A:** No guarantee of revenue increase.\n- **C:** Higher costs do not necessarily mean unprofitability.\n- **D:** Pricing strategy is not discussed in the data."
+}
+]

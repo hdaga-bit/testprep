@@ -1,0 +1,47 @@
+[
+  {
+    "id": "usmle2_q020",
+    "exam_type": "USMLE2",
+    "subject": "pediatrics",
+    "difficulty": "medium",
+    "question": "A 10-year-old boy is brought in due to short stature. His growth chart shows he has dropped from the 25th percentile to below the 5th percentile in the last year. He has no chronic illnesses, and his parents are of average height. Laboratory tests show low insulin-like growth factor (IGF-1) levels. What is the best next step in management?",
+    "choices": [
+      "A. Reassure the parents this is familial short stature",
+      "B. Start growth hormone therapy without further testing",
+      "C. Obtain an MRI of the brain to evaluate the pituitary",
+      "D. Check bone age with a hand/wrist X-ray"
+    ],
+    "correct_answer": "D",
+    "explanation": "The correct answer is D. Checking bone age helps differentiate constitutional growth delay from true growth hormone deficiency or other causes. A (familial short stature) is less likely with a recent drop in percentile. B (start GH therapy) is premature without thorough evaluation. C (MRI) might be indicated if GH deficiency is confirmed, but first assess bone age."
+  },
+  {
+    "id": "usmle2_q070",
+    "exam_type": "USMLE2",
+    "subject": "internal medicine",
+    "difficulty": "medium",
+    "question": "A 50-year-old man complains of burning chest pain that worsens at night. Endoscopy shows erosive esophagitis. He has no alarm features like weight loss or bleeding. After lifestyle modifications, which medication is the best initial long-term therapy for erosive GERD?",
+    "choices": [
+      "A. H2 receptor blocker (ranitidine) as needed",
+      "B. Proton pump inhibitor (omeprazole) daily",
+      "C. Antacid suspension after meals",
+      "D. Sucralfate four times daily"
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. A daily proton pump inhibitor is the most effective treatment for erosive GERD. A (H2 blocker) can help mild symptoms but is less potent. C (antacids) are for quick relief, not long-term management. D (sucralfate) is used primarily in peptic ulcer disease or stress ulcers, not first-line for chronic GERD."
+  },
+  {
+    "id": "usmle2_q100",
+    "exam_type": "USMLE2",
+    "subject": "family medicine",
+    "difficulty": "medium",
+    "question": "A 29-year-old woman complains of a recurrent 'cold sore' on her lip that crops up under stress. It is a small vesicular lesion on the vermillion border. Which viral infection is most commonly responsible?",
+    "choices": [
+      "A. Herpes simplex virus type 1",
+      "B. Herpes simplex virus type 2",
+      "C. Varicella-zoster virus",
+      "D. Coxsackie virus"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. Herpes simplex virus type 1 commonly causes oral lesions (cold sores) that recur around the lips. HSV-2 (B) typically affects the genital area. C (VZV) causes chickenpox and shingles. D (Coxsackie virus) causes hand-foot-mouth disease and herpangina."
+  }
+]

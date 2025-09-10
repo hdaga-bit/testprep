@@ -1,0 +1,135 @@
+2025-07-21 11:08:33,039 - root - DEBUG - Selected exam type: USMLE_STEP_1
+2025-07-21 11:08:33,176 - root - INFO - Starting question retrieval for USMLE_STEP_1
+2025-07-21 11:08:33,382 - root - INFO - Generating new questions for USMLE_STEP_1 using Strategic AI Engine
+2025-07-21 11:08:33,396 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'system', 'content': 'You are an expert test question generator. Create high-quality, accurate questions with detailed explanations.'}, {'role': 'user', 'content': '\nGenerate 20 high-quality USMLE_STEP_1 practice question(s) with the following specifications:\n\nEXAM TYPE: USMLE_STEP_1\nDIFFICULTY: medium/5 (where 1=beginner, 5=expert)\nTOPIC: general\nQUESTION FORMAT: Multiple choice with 4 options\n\nREQUIREMENTS:\n1. Questions must be authentic and realistic for USMLE_STEP_1\n2. Difficulty level medium appropriate for the exam\n3. Focus specifically on general\n4. Include detailed explanations for correct answers\n5. Ensure options are plausible and distinct\n\nOUTPUT FORMAT (JSON):\n{\n    "questions": [\n        {\n            "question_text": "Clear, concise question text",\n            "options": ["Option A", "Option B", "Option C", "Option D"],\n            "correct_answer": 0,\n            "explanation": "Detailed explanation of why the correct answer is right and others are wrong",\n            "difficulty": medium,\n            "topic_area": "general"\n        }\n    ]\n}\n\nGenerate exactly 20 question(s) following this format.\n'}], 'model': 'gpt-4o', 'response_format': {'type': 'json_object'}, 'temperature': 0.7}}
+2025-07-21 11:08:33,402 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/chat/completions
+2025-07-21 11:08:33,402 - httpcore.connection - DEBUG - connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-07-21 11:08:33,415 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7f3f26797f50>
+2025-07-21 11:08:33,415 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7f3f16a4a210> server_hostname='api.openai.com' timeout=5.0
+2025-07-21 11:08:33,427 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7f3f16a15f50>
+2025-07-21 11:08:33,427 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-07-21 11:08:33,427 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-07-21 11:08:33,427 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-07-21 11:08:33,427 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-07-21 11:08:33,428 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+[2025-07-21 11:09:03 +0000] [5785] [CRITICAL] WORKER TIMEOUT (pid:5796)
+2025-07-21 11:09:03,449 - httpcore.http11 - DEBUG - receive_response_headers.failed exception=SystemExit(1)
+2025-07-21 11:09:03,449 - httpcore.http11 - DEBUG - response_closed.started
+2025-07-21 11:09:03,450 - httpcore.http11 - DEBUG - response_closed.complete
+[2025-07-21 11:09:03 +0000] [5796] [ERROR] Error handling request /start-practice
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/gunicorn/workers/sync.py", line 134, in handle
+    self.handle_request(listener, req, client, addr)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/gunicorn/workers/sync.py", line 177, in handle_request
+    respiter = self.wsgi(environ, resp.start_response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask_login/utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/app.py", line 340, in start_practice
+    result = get_practice_questions(exam_type)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/practice.py", line 201, in get_practice_questions
+    questions = get_trial_questions(exam_type, session['used_questions'])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/practice.py", line 118, in get_trial_questions
+    generated_questions = engine.generate_questions(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/strategic_ai_engine.py", line 85, in generate_questions
+    response = client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/openai/_utils/_utils.py", line 279, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 914, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/openai/_base_client.py", line 1242, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/openai/_base_client.py", line 919, in request
+    return self._request(
+           ^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/openai/_base_client.py", line 955, in _request
+    response = self._client.send(
+               ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 128, in read
+    return self._sock.recv(max_bytes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/clx0mcir7qw8zk36zbr4jra789g3knf6-python3-3.11.10/lib/python3.11/ssl.py", line 1295, in recv
+    return self.read(buflen)
+           ^^^^^^^^^^^^^^^^^
+  File "/nix/store/clx0mcir7qw8zk36zbr4jra789g3knf6-python3-3.11.10/lib/python3.11/ssl.py", line 1168, in read
+    return self._sslobj.read(len)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-07-21 11:09:03 +0000] [5796] [INFO] Worker exiting (pid: 5796)
+[2025-07-21 11:09:04 +0000] [5951] [INFO] Booting worker with pid: 5951
+2025-07-21 11:09:08,650 - root - INFO - Initializing badges...
+2025-07-21 11:09:08,885 - root - INFO - Badges already exist (14)
+2025-07-21 11:09:09,457 - setup_admin - INFO - is_admin column already exists
+2025-07-21 11:09:09,591 - setup_admin - INFO - Successfully made first user an admin
+2025-07-21 11:09:09,592 - root - INFO - Starting cache initialization
+2025-07-21 11:09:09,593 - root - INFO - Started cache initialization thread
+2025-07-21 11:09:10,128 - root - WARNING - No questions found for USMLE_STEP_1
+2025-07-21 11:09:10,133 - root - INFO - Current cache size: 0 questions
+2025-07-21 11:09:10,194 - root - WARNING - No questions found for USMLE_STEP_2
+2025-07-21 11:09:10,261 - root - WARNING - No questions found for NCLEX
+2025-07-21 11:09:10,327 - root - WARNING - No questions found for GRE
+2025-07-21 11:09:10,541 - root - ERROR - Error during cache initialization: 'options' is an invalid keyword argument for CachedQuestion
+2025-07-21 11:09:10,594 - root - INFO - Preloaded 87 questions for GMAT
+2025-07-21 11:09:10,661 - root - WARNING - No questions found for MCAT
+2025-07-21 11:09:10,737 - root - INFO - Preloaded 100 questions for IELTS
+2025-07-21 11:09:10,810 - root - INFO - Preloaded 100 questions for TOEFL
+2025-07-21 11:09:10,877 - root - WARNING - No questions found for SAT
+2025-07-21 11:09:10,943 - root - WARNING - No questions found for ACT
+2025-07-21 11:09:11,016 - root - INFO - Preloaded 100 questions for PMP
+2025-07-21 11:09:11,087 - root - INFO - Preloaded 100 questions for CFA

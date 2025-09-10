@@ -1,0 +1,47 @@
+[
+  {
+    "id": "usmle_q020",
+    "exam_type": "USMLE",
+    "subject": "immunology",
+    "difficulty": "medium",
+    "question": "A 28-year-old woman develops a red, itchy rash after wearing nickel jewelry for a few days. This rash is likely mediated by T lymphocytes and does not involve antibodies. Which hypersensitivity type best describes this reaction?",
+    "choices": [
+      "A. Type I hypersensitivity",
+      "B. Type II hypersensitivity",
+      "C. Type III hypersensitivity",
+      "D. Type IV hypersensitivity"
+    ],
+    "correct_answer": "D",
+    "explanation": "The correct answer is D. Type IV hypersensitivity (delayed type) is mediated by T cells and causes contact dermatitis (like from nickel). Choice A is IgE-mediated. Choice B involves antibodies against cell surfaces. Choice C involves immune complex deposition."
+  },
+  {
+    "id": "usmle_q050",
+    "exam_type": "USMLE",
+    "subject": "pharmacology",
+    "difficulty": "medium",
+    "question": "A 30-year-old woman is prescribed a selective serotonin reuptake inhibitor (SSRI) for major depression. Which effect describes how SSRIs increase serotonin levels in the synaptic cleft?",
+    "choices": [
+      "A. They block the breakdown of serotonin by monoamine oxidase",
+      "B. They inhibit the reuptake of serotonin from the synaptic cleft",
+      "C. They increase serotonin release from presynaptic vesicles",
+      "D. They block dopamine reuptake selectively"
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. SSRIs inhibit the reuptake of serotonin by blocking the serotonin transporter, increasing its concentration in the synaptic cleft. Choice A describes monoamine oxidase inhibitors (MAOIs). Choice C more closely describes certain other agents (like some amphetamines). Choice D describes selective dopamine reuptake inhibitors, not SSRIs."
+  },
+  {
+    "id": "usmle_q100",
+    "exam_type": "USMLE",
+    "subject": "microbiology",
+    "difficulty": "medium",
+    "question": "A 5-year-old child presents with fever and swelling of the cheek area over the past few days. Physical exam reveals inflammation over the parotid gland. She is unvaccinated. Which virus, transmitted by respiratory droplets, most likely causes this parotitis?",
+    "choices": [
+      "A. Mumps virus",
+      "B. Rabies virus",
+      "C. Polio virus",
+      "D. Cytomegalovirus (CMV)"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. Mumps virus (a paramyxovirus) typically causes parotitis, is spread by respiratory droplets, and is prevented by the MMR vaccine. Rabies (B) is transmitted via animal bites. Polio virus (C) spreads fecal-orally. Cytomegalovirus (D) spreads in bodily fluids but typically doesn’t cause parotitis in healthy children."
+  }
+]

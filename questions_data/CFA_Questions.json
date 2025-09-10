@@ -1,0 +1,17 @@
+[
+{
+  "id": "cfa_q001",
+  "exam_type": "CFA",
+  "subject": "finance",
+  "difficulty": "medium",
+  "question": "ABC Corp invests $500,000 in a 5% bond. How much interest is earned yearly?",
+  "choices": [
+    "A. $20,000",
+    "B. $25,000",
+    "C. $50,000"
+  ],
+  "correct_answer": "B",
+  "explanation": "5% of $500,000 is $25,000."
+},
+    "C. $80,000"
+]

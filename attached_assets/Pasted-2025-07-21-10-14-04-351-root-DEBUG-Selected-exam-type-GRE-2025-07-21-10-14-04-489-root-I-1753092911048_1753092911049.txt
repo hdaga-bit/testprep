@@ -1,0 +1,31 @@
+2025-07-21 10:14:04,351 - root - DEBUG - Selected exam type: GRE
+2025-07-21 10:14:04,489 - root - INFO - Starting question retrieval for GRE
+2025-07-21 10:14:04,653 - root - ERROR - No questions available for GRE
+2025-07-21 10:14:04,653 - root - ERROR - Failed to load practice questions
+2025-07-21 10:14:05,008 - root - INFO - Session active for user_id 1
+2025-07-21 10:14:05,945 - root - INFO - Session active for user_id 1
+2025-07-21 10:14:13,091 - root - INFO - Session active for user_id 1
+2025-07-21 10:14:13,091 - root - DEBUG - Selected exam type: USMLE_STEP_1
+2025-07-21 10:14:13,226 - root - INFO - Starting question retrieval for USMLE_STEP_1
+2025-07-21 10:14:13,360 - root - ERROR - No questions available for USMLE_STEP_1
+2025-07-21 10:14:13,361 - root - ERROR - Failed to load practice questions
+2025-07-21 10:14:13,715 - root - INFO - Session active for user_id 1
+2025-07-21 10:14:14,653 - root - INFO - Session active for user_id 1
+2025-07-21 10:14:19,812 - root - INFO - Session active for user_id 1
+2025-07-21 10:14:19,813 - root - DEBUG - Selected exam type: USMLE_STEP_2
+2025-07-21 10:14:19,947 - root - INFO - Starting question retrieval for USMLE_STEP_2
+2025-07-21 10:14:20,082 - root - ERROR - No questions available for USMLE_STEP_2
+2025-07-21 10:14:20,082 - root - ERROR - Failed to load practice questions
+2025-07-21 10:14:20,477 - root - INFO - Session active for user_id 1
+2025-07-21 10:14:21,662 - root - INFO - Session active for user_id 1
+2025-07-21 10:14:26,324 - root - INFO - Session active for user_id 1
+2025-07-21 10:14:26,325 - root - DEBUG - Selected exam type: GMAT
+2025-07-21 10:14:26,463 - root - INFO - Starting question retrieval for GMAT
+2025-07-21 10:14:26,665 - root - INFO - Selected 20 questions for trial user
+2025-07-21 10:14:26,665 - root - INFO - Selected 20 trial questions
+2025-07-21 10:14:26,665 - root - INFO - Question selection completed in 0.20s
+2025-07-21 10:14:26,665 - root - DEBUG - Session keys: ['_fresh', '_id', '_permanent', '_user_id', 'csrf_token', 'used_questions', 'user_name', 'question_ids', 'current_index', 'exam_type']
+2025-07-21 10:14:27,026 - root - INFO - Session active for user_id 1
+2025-07-21 10:14:27,166 - root - DEBUG - Formatting math content for GMAT question
+2025-07-21 10:14:27,308 - root - DEBUG - Rendering question with 5 choices
+2025-07-21 10:14:27,810 - root - INFO - Session active for user_id 1

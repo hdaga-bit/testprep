@@ -1,0 +1,12 @@
+DO NOT SKIP ANY PART OF THIS FILE. READ AND IMPLEMENT EVERY DETAIL BELOW EXACTLY AS WRITTEN. FAILURE TO FOLLOW THESE INSTRUCTIONS WILL REQUIRE A ROLLBACK.
+
+1. UPDATE LANDING PAGE (`index.html`):
+   - Replace the current content with the following sections from the provided specifications:
+     - **Header and Hero Section**: Use "O’Study Website Header and Hero Section" with fixed header (#121212 black background, white text), O’study SVG logo (top-left, 3rem height), navigation menu ("About," "Pricing," "Contact") with 6 anchor links (font-size: 2rem, font-weight: 550), and a royal blue CTA button ("Try O'Study") on the right.
+     - **Hero Section**: Beige/tan background (#eae6dc), <h1> "The Only Test Prep That Grows With You—Unlimited Questions, Adaptive Learning, Perfect Score Potential" (font-size: 3rem, font-weight: 700), and a card with <h2> "Change your future.", <p> "Start your test prep journey today.", and a blue "Get Started" button.
+   - **General Description**: Add "O’Study General Description" with flex layout, left image (college students studying, 50% width, 12rem height), and right text about AI-powered learning.
+   - **University Endorsements**: Include "O’Study University Endorsements" with gold background (#d4a859), <h3> heading, and six university logos (Harvard, UPenn Wharton, UCLA David Geffen, UChicago Booth, Dartmouth, MIT).
+   - **Anthropic Product Announcement**: Add "Anthropic Product Announcement Section" with beige/tan background, <h2> and <p> for O'Study 3.7 Sonnet and Code, two feature cards, and "Our Work" heading.
+   - **Footer**: Implement "Anthropic Website Footer" with upper section (office photo, text), main footer (grid layout, five columns: Product, Research, Commitments, Learning resources, Help and security), and white Anthropic logo.
+   - **Content Examples**: Add "O’Study Content Examples" with grid layout, three cards (Inside the mind of a procrastinator, Attention Is All You Need, Introduction to the Human Brain), and tagline "Save hours, learn smarter."
+   - **Pricing**: Replace with "O’Study Pricing" (single Pro card, $15/month, black background, white text, features list).

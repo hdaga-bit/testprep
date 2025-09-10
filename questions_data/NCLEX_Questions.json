@@ -1,0 +1,32 @@
+[
+    {
+        "id": "nclex_q050",
+        "exam_type": "NCLEX",
+        "subject": "nursing care",
+        "difficulty": "medium",
+        "question": "A patient presents with symptoms related to nursing care. What is the nurse's priority intervention?",
+        "choices": [
+            "A. Administer the prescribed medication immediately.",
+            "B. Monitor the patient's vital signs and reassess in 30 minutes.",
+            "C. Educate the patient on lifestyle modifications.",
+            "D. Document the symptoms and notify the provider if needed."
+        ],
+        "correct_answer": "A",
+        "explanation": "The priority intervention in most acute conditions is to administer the prescribed medication to stabilize the patient. Monitoring is important but should not delay treatment. Education and documentation are necessary but secondary to immediate intervention."
+    },
+    {
+        "id": "nclex_q100",
+        "exam_type": "NCLEX",
+        "subject": "nursing care",
+        "difficulty": "medium",
+        "question": "A patient presents with symptoms related to nursing care. What is the nurse's priority intervention?",
+        "choices": [
+            "A. Administer the prescribed medication immediately.",
+            "B. Monitor the patient's vital signs and reassess in 30 minutes.",
+            "C. Educate the patient on lifestyle modifications.",
+            "D. Document the symptoms and notify the provider if needed."
+        ],
+        "correct_answer": "A",
+        "explanation": "The priority intervention in most acute conditions is to administer the prescribed medication to stabilize the patient. Monitoring is important but should not delay treatment. Education and documentation are necessary but secondary to immediate intervention."
+    }
+]

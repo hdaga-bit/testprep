@@ -1,0 +1,302 @@
+[
+  {
+    "id": "mcat_q005",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies the impact of social structures on individual economic mobility. She finds that people born into wealthier families have greater access to higher education and well-paying jobs, while those from low-income backgrounds face systemic barriers.\n\nWhich sociological concept best explains this phenomenon?",
+    "choices": [
+      "A. Social capital",
+      "B. Cultural relativism",
+      "C. Meritocracy",
+      "D. Ethnocentrism"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. Social capital refers to the advantages individuals gain through social connections, networks, and resources. Wealthy families provide more social capital to their children, aiding economic success. B is incorrect because cultural relativism involves understanding cultures without judgment. C is incorrect because meritocracy assumes success is solely based on ability. D is incorrect because ethnocentrism is judging another culture by one’s own standards."
+  },
+  {
+    "id": "mcat_q010",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studying group behavior observes that individuals in a large protest are more likely to engage in aggressive actions compared to when they are alone. This is attributed to reduced feelings of personal responsibility in a crowd.\n\nWhich sociological phenomenon best explains this behavior?",
+    "choices": [
+      "A. Group polarization",
+      "B. Deindividuation",
+      "C. Social loafing",
+      "D. Social facilitation"
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. Deindividuation occurs when individuals in a group lose self-awareness and feel less personally responsible for their actions, leading to behaviors they might not exhibit alone. A is incorrect because group polarization refers to groups making more extreme decisions. C is incorrect because social loafing describes reduced effort in group tasks. D is incorrect because social facilitation involves improved performance on simple tasks in a group."
+  },
+  {
+    "id": "mcat_q015",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist observes that individuals from different social classes experience unequal access to healthcare. The wealthiest individuals receive high-quality care, while lower-income individuals face significant barriers.\n\nWhich sociological concept best describes this phenomenon?",
+    "choices": [
+      "A. Social stratification",
+      "B. Cultural capital",
+      "C. Groupthink",
+      "D. Anomie"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. Social stratification refers to the hierarchical arrangement of individuals in society, leading to inequalities in resources like healthcare. B is incorrect because cultural capital refers to knowledge and skills that provide social advantages. C is incorrect because groupthink is about decision-making within a group. D is incorrect because anomie refers to a breakdown of societal norms."
+  },
+  {
+    "id": "mcat_q020",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies a workplace where employees are assigned different roles based on their education and experience. Some employees have high-status positions with decision-making authority, while others perform more routine tasks with little autonomy.\n\nWhich sociological concept best describes this scenario?",
+    "choices": [
+      "A. Role conflict",
+      "B. Social mobility",
+      "C. Social stratification",
+      "D. Cultural transmission"
+    ],
+    "correct_answer": "C",
+    "explanation": "The correct answer is C. Social stratification refers to a hierarchical arrangement of individuals within a society based on factors such as occupation, education, and income. A is incorrect because role conflict occurs when a person has incompatible demands from multiple roles. B is incorrect because social mobility refers to movement between social classes. D is incorrect because cultural transmission is the passing of cultural values across generations."
+  },
+  {
+    "id": "mcat_q025",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies a society where children inherit their social status from their parents, with little opportunity to move between social classes. Social mobility is extremely limited.\n\nWhich type of social system best describes this society?",
+    "choices": [
+      "A. Meritocracy",
+      "B. Caste system",
+      "C. Class system",
+      "D. Bureaucracy"
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. A caste system is a rigid social hierarchy where status is inherited and movement between classes is restricted. A is incorrect because meritocracy is based on ability and effort. C is incorrect because class systems allow for mobility. D is incorrect because bureaucracy refers to organizational structures, not social class systems."
+  },
+  {
+    "id": "mcat_q030",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist examines how individuals adapt their behavior in response to societal norms. She finds that people often modify their actions in public to align with group expectations, even when their personal beliefs differ.\n\nWhich sociological concept best describes this phenomenon?",
+    "choices": [
+      "A. Social facilitation",
+      "B. Social conformity",
+      "C. Role strain",
+      "D. Impression management"
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. Social conformity occurs when individuals adjust their behavior to align with societal norms or group expectations. A is incorrect because social facilitation refers to improved performance in the presence of others. C is incorrect because role strain refers to stress from conflicting role expectations. D is incorrect because impression management involves consciously shaping one’s self-presentation."
+  },
+  {
+    "id": "mcat_q035",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies how different societies classify people based on race, ethnicity, and social status. She finds that these classifications change across cultures and historical periods.\n\nWhich sociological perspective best explains this phenomenon?",
+    "choices": [
+      "A. Conflict theory",
+      "B. Symbolic interactionism",
+      "C. Structural functionalism",
+      "D. Social constructionism"
+    ],
+    "correct_answer": "D",
+    "explanation": "The correct answer is D. Social constructionism argues that social categories, including race and class, are created and maintained through societal norms and interactions. A is incorrect because conflict theory focuses on power struggles. B is incorrect because symbolic interactionism examines individual interactions, not broad societal structures. C is incorrect because structural functionalism views society as a system where different components serve necessary functions."
+  },
+  {
+    "id": "mcat_q040",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies the differences in healthcare access between urban and rural populations. The researcher finds that urban residents have better access to healthcare facilities and preventive medicine, while rural residents experience higher rates of chronic illnesses due to limited healthcare resources.\n\nWhich sociological concept best explains this finding?",
+    "choices": [
+      "A. Cultural capital",
+      "B. Social reproduction",
+      "C. Social gradient in health",
+      "D. Labeling theory"
+    ],
+    "correct_answer": "C",
+    "explanation": "The correct answer is C. The social gradient in health refers to the observation that socioeconomic status influences health outcomes, with those in disadvantaged situations often experiencing worse health. A is incorrect because cultural capital refers to social assets such as education and style of speech. B is incorrect because social reproduction refers to the transmission of social inequality across generations. D is incorrect because labeling theory explains how being labeled influences self-identity and behavior."
+  },
+  {
+    "id": "mcat_q045",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies a community where religious leaders play a significant role in politics, social norms, and daily life. Government decisions are often influenced by religious doctrine, and individuals are expected to conform to religious traditions.\n\nWhich type of government does this best describe?",
+    "choices": [
+      "A. Oligarchy",
+      "B. Theocracy",
+      "C. Monarchy",
+      "D. Totalitarianism"
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. A theocracy is a government system where religious leaders rule in the name of a deity, and religious doctrine influences laws and policies. A is incorrect because an oligarchy is ruled by a small group based on wealth or power. C is incorrect because a monarchy is ruled by a king or queen. D is incorrect because totalitarianism is characterized by absolute control over all aspects of life."
+  },
+  {
+    "id": "mcat_q050",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies a workplace where employees are ranked in a strict hierarchy based on job title and authority. Promotions are based on clear rules, and employees must follow detailed procedures.\n\nWhich type of organization does this best describe?",
+    "choices": [
+      "A. Bureaucracy",
+      "B. Meritocracy",
+      "C. Oligarchy",
+      "D. Anomie"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. A bureaucracy is characterized by structured hierarchy, written rules, and formalized job roles. B is incorrect because meritocracy emphasizes achievement-based advancement. C is incorrect because an oligarchy is ruled by a few powerful individuals. D is incorrect because anomie refers to a breakdown of societal norms."
+  },
+  {
+    "id": "mcat_q055",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies a workplace where employees are expected to dress and behave formally, even though these rules are not explicitly stated. New employees quickly learn these expectations by observing others.\n\nWhich sociological concept best describes this phenomenon?",
+    "choices": [
+      "A. Social norms",
+      "B. Cultural relativism",
+      "C. Social mobility",
+      "D. Role strain"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. Social norms are unwritten rules that guide behavior in a society or group. B is incorrect because cultural relativism refers to understanding other cultures without judgment. C is incorrect because social mobility refers to movement between social classes. D is incorrect because role strain refers to tension within a single role."
+  },
+  {
+    "id": "mcat_q060",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies a society where economic inequality is justified by the belief that hard work leads to success, while poverty is seen as the result of personal failure. \n\nWhich sociological concept best describes this phenomenon?",
+    "choices": [
+      "A. Meritocracy",
+      "B. Social reproduction",
+      "C. Cultural relativism",
+      "D. Social capital"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. Meritocracy is the belief that success is based on individual effort and ability rather than social background. B is incorrect because social reproduction refers to the passing of social inequality across generations. C is incorrect because cultural relativism involves evaluating cultural practices without bias. D is incorrect because social capital refers to the networks and relationships that provide social advantages."
+  },
+  {
+    "id": "mcat_q065",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist observes that individuals from wealthy backgrounds tend to have better educational opportunities and job prospects than those from lower-income backgrounds.\n\nWhich sociological concept best explains this phenomenon?",
+    "choices": [
+      "A. Social capital",
+      "B. Social reproduction",
+      "C. Structural functionalism",
+      "D. Social mobility"
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. Social reproduction refers to the passing of social and economic inequality from one generation to the next. A is incorrect because social capital refers to networks and relationships that provide social advantages. C is incorrect because structural functionalism focuses on how social structures maintain stability. D is incorrect because social mobility refers to movement between social classes."
+  },
+  {
+    "id": "mcat_q070",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies a workplace where women consistently earn less than men for performing the same job. Despite having equal qualifications and experience, women are less likely to be promoted to leadership positions.\n\nWhich sociological concept best explains this phenomenon?",
+    "choices": [
+      "A. Glass ceiling",
+      "B. Social mobility",
+      "C. Social capital",
+      "D. Cultural relativism"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. The glass ceiling refers to an invisible barrier that prevents women and minorities from advancing to leadership positions despite having similar qualifications. B is incorrect because social mobility refers to movement between social classes. C is incorrect because social capital relates to social networks and connections. D is incorrect because cultural relativism refers to understanding cultural differences without judgment."
+  },
+  {
+    "id": "mcat_q075",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist examines the role of mass media in shaping public perceptions of social issues. She finds that news outlets selectively highlight certain events while downplaying others, influencing what people consider important.\n\nWhich sociological theory best explains this phenomenon?",
+    "choices": [
+      "A. Conflict theory",
+      "B. Symbolic interactionism",
+      "C. Agenda-setting theory",
+      "D. Social constructionism"
+    ],
+    "correct_answer": "C",
+    "explanation": "The correct answer is C. Agenda-setting theory states that media influences which topics are perceived as significant by selectively covering certain issues. A is incorrect because conflict theory focuses on power struggles. B is incorrect because symbolic interactionism examines individual meanings in social interactions. D is incorrect because social constructionism focuses on the creation of social reality through shared beliefs."
+  },
+  {
+    "id": "mcat_q080",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies a country where the government provides universal healthcare and free higher education, aiming to reduce economic inequality.\n\nWhich type of economic system does this country most likely follow?",
+    "choices": [
+      "A. Capitalism",
+      "B. Socialism",
+      "C. Mercantilism",
+      "D. Feudalism"
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. Socialism involves government intervention to reduce economic inequality, including providing services like healthcare and education. A is incorrect because capitalism prioritizes free markets with minimal government intervention. C is incorrect because mercantilism focuses on trade and wealth accumulation. D is incorrect because feudalism is a medieval system based on land ownership and social hierarchy."
+  },
+  {
+    "id": "mcat_q085",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies a group of individuals who immigrate to a new country. Over time, they adopt the language, dress, and customs of the dominant culture while maintaining aspects of their original culture.\n\nWhich term best describes this process?",
+    "choices": [
+      "A. Assimilation",
+      "B. Cultural relativism",
+      "C. Multiculturalism",
+      "D. Acculturation"
+    ],
+    "correct_answer": "D",
+    "explanation": "The correct answer is D. Acculturation refers to adapting to a new culture while retaining elements of one’s original culture. A is incorrect because assimilation involves fully adopting the dominant culture, often losing aspects of one’s original identity. B is incorrect because cultural relativism is the practice of evaluating a culture based on its own standards. C is incorrect because multiculturalism promotes coexistence of multiple cultural identities without requiring adaptation."
+  },
+  {
+    "id": "mcat_q090",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies a group of people who share common values, interests, and a sense of identity but do not necessarily live in the same geographic location.\n\nWhich sociological concept best describes this group?",
+    "choices": [
+      "A. Primary group",
+      "B. Secondary group",
+      "C. In-group",
+      "D. Reference group"
+    ],
+    "correct_answer": "D",
+    "explanation": "The correct answer is D. A reference group is a group that individuals use as a standard for evaluating themselves, even if they do not directly interact with its members. A is incorrect because primary groups involve close, personal relationships. B is incorrect because secondary groups are large, impersonal, and task-oriented. C is incorrect because in-groups refer to groups a person identifies with socially, which may not always serve as a reference for personal evaluation."
+  },
+  {
+    "id": "mcat_q095",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies how an individual’s social network influences their access to job opportunities and career advancement.\n\nWhich sociological concept best describes this phenomenon?",
+    "choices": [
+      "A. Social capital",
+      "B. Cultural capital",
+      "C. Social mobility",
+      "D. Social stratification"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. Social capital refers to the advantages gained through social networks and relationships. B is incorrect because cultural capital refers to non-financial social assets like education and style. C is incorrect because social mobility refers to movement between social classes. D is incorrect because social stratification refers to hierarchical social structures."
+  },
+  {
+    "id": "mcat_q100",
+    "exam_type": "MCAT",
+    "subject": "Sociology",
+    "difficulty": "medium",
+    "question": "A sociologist studies a country where the top 1% of the population controls most of the wealth and political power, while lower-income groups have limited influence over policies.\n\nWhich sociological theory best explains this distribution of power?",
+    "choices": [
+      "A. Functionalism",
+      "B. Symbolic interactionism",
+      "C. Conflict theory",
+      "D. Social constructivism"
+    ],
+    "correct_answer": "C",
+    "explanation": "The correct answer is C. Conflict theory examines power imbalances and societal structures that favor the elite at the expense of the disadvantaged. A is incorrect because functionalism focuses on societal stability and roles. B is incorrect because symbolic interactionism studies individual interactions. D is incorrect because social constructivism focuses on how social reality is created through shared beliefs."
+  }
+]

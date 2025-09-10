@@ -1,0 +1,43 @@
+﻿Thank you for the updates to index.html—the landing page is starting to take shape! Now, let’s add the following features to enhance the user experience across all pages, while ensuring the existing UI (from ui_update_instructions.txt) remains intact. Please implement ALL of the following requirements exactly as specified.
+1. Answer Formatting in practice.html and practice.py:
+   * When a user submits an answer:
+      * If incorrect, display "Wrong" on a separate line (e.g., <p class="feedback wrong">Wrong</p>), with no additional text immediately following.
+      * If correct, display "Correct" on a separate line (e.g., <p class="feedback correct">Correct</p>).
+      * Below the "Wrong" or "Correct" line, display the correct answer (e.g., "Correct answer: A") on a new line.
+      * Display the explanation (from the question’s explanation field) with each answer choice explanation (A, B, C, D, etc.) on separate lines (e.g., <p>A: [explanation]</p>, <p>B: [explanation]</p>).
+   * Style in style.css: .wrong { color: red; font-family: 'Inter', sans-serif; font-size: 16px; }, .correct { color: green; font-family: 'Inter', sans-serif; font-size: 16px; }, explanation text (Arial, 16px, black).
+2. Navigation Consistency Across All Pages:
+   * Add a consistent navigation bar to ALL pages (index.html, dashboard.html, practice.html, pricing.html, profile.html) using the same header structure from index.html (fixed-position, background #121212, white text, O’Study logo, links: "About," "Pricing," "Contact," "Try O'Study" button).
+   * On practice.html, add an "Exit Practice" button (blue #4169e1, white text, Arial, 18px, border-radius: 0.5rem, padding: 0.75rem 1.5rem) that redirects to dashboard.html.
+   * Ensure navigation links are functional (e.g., "Pricing" links to pricing.html, "Contact" to Instagram as specified).
+3. Persistent Login Session:
+   * Modify app.py to auto-save the user’s login session across all pages:
+      * Use Flask’s session to store user_id and set app.config['PERMANENT_SESSION_LIFETIME'] = timedelta(days=30) for a 30-day session.
+      * Ensure the session persists when opening a new Chrome tab (use app.config['SESSION_COOKIE_SAMESITE'] = 'Lax').
+      * On page load, check if a user is logged in (session.get('user_id')); if not, redirect to the login page (index.html or a dedicated /login route).
+4. User Name Persistence:
+   * Add a name column to the users table in Neon PostgreSQL (type: VARCHAR(100)).
+   * During signup (in app.py), capture the user’s name from a new form field (<input type="text" name="name" required> in index.html or login page).
+   * Store the name in the user’s profile (in the users table).
+   * In profile.html, display the user’s name and allow updating it via a form (<input type="text" name="name" value="{{ user_name }}">, POST to /update-profile in app.py).
+5. Adaptive Learning System Enhancement:
+   * In practice.py, enhance the adaptive learning system:
+      * When fetching question batches (20 for trial, 50 for premium), prioritize questions based on user performance:
+         * Query user_progress for the user’s last 5 answers for the current exam_type.
+         * Calculate accuracy (e.g., correct answers / 5).
+         * If accuracy > 80%, fetch more "hard" difficulty questions (e.g., WHERE difficulty = 'hard').
+         * If accuracy < 40%, fetch more "easy" difficulty questions.
+         * Otherwise, fetch "medium" difficulty questions.
+      * Log the adjustment (e.g., logging.debug('Fetching hard questions due to high accuracy')).
+6. LaTeX Editor for Math Questions:
+   * In practice.html, ensure MathJax renders all math questions (already added via <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>).
+   * For GMAT and other math-related questions (e.g., GRE, MCAT), wrap math content in <span class="math">\(...\)</span> (e.g., x2+2x+1=0x^2 + 2x + 1 = 0x2+2x+1=0).
+   * Test with a GMAT math question like: "Solve the equation 2x+3=72x + 3 = 72x+3=7 for xxx: A) 1, B) 2, C) 3, D) 4" (ensure it renders properly).
+7. Confirm Existing Features:
+   * Ensure the 'Previous' button in practice.html (blue #4169e1, white text, Arial, 18px) decrements session['current_index'] and preserves feedback.
+   * Confirm profile.html is scrollable (max-height: 80vh) and editable (email, password, name).
+8. Output:
+   * Show updated app.py, practice.py, index.html, dashboard.html, practice.html, pricing.html, profile.html, and style.css.
+   * Provide previews for mobile (320px), tablet (768px), and desktop (1280px).
+   * Confirm you’ve read and implemented ALL instructions from this prompt and ui_update_instructions.txt.
+DO NOT SKIP ANY PART OF THIS PROMPT. IMPLEMENT EVERY DETAIL EXACTLY AS WRITTEN.

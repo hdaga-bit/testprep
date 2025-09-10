@@ -1,0 +1,39 @@
+Thank you for the updates—caching and offline mode are working (logs show 100 questions cached, GRE retrieval, and cache fallback in 0.11s), but several issues from the past 3-4 instructions remain unresolved. I’m seeing an Exception on /practice [GET] with jinja2.exceptions.UndefinedError: 'form' is undefined due to missing JSON data and template issues. The new landing page design (index.html) hasn’t been applied to all pages, and JSON files aren’t being fetched. Fix ALL issues with the following:
+
+Fix All Issues:
+JSON Fetching: Ensure load_questions.py reads all JSON files (e.g., USMLE_STEP1_Questions.json) from the questions_data directory, parsing multiple top-level objects into the questions table in Neon PostgreSQL. Log each file load (e.g., 'Loaded USMLE_STEP1_Questions.json with 100 questions').
+Template Error: In practice.py, define a form variable (e.g., form = PracticeForm()) before rendering practice.html. Pass it to the template (render_template('practice.html', form=form, ...)). Update practice.html to use {{ form.hidden_tag() }} only if form is defined (e.g., {% if form %}{{ form.hidden_tag() }}{% endif %}).
+Caching Integration: Verify cached_questions.db is populating with generated questions (20 at a time for premium users) and respects the 200,000-question cap. Ensure adaptive difficulty (based on user_progress accuracy) is applied to cached questions.
+Apply Landing Page Design to All Pages:
+Extend the design from index.html (header, hero, sections, footer) to dashboard.html, practice.html, pricing.html, and profile.html:
+Header: Fixed (#121212), white text, O’Study logo, navigation ("About," "Pricing," "Contact" to Instagram, "Try O'Study" button).
+Hero/Sections: Adapt content (e.g., dashboard shows exam selector, practice shows question card, pricing shows cards, profile shows progress) with beige/tan (#eae6dc), off-white (#FAF9F6), and gold (#d4a859) backgrounds, flex/grid layouts, and animations (fade-in, hover scale).
+Footer: Horizontal layout (#121212), O’Study logo, links ("About," "Pricing," "Contact" to Instagram).
+Responsiveness: Ensure all pages fit all screen sizes with media queries (mobile <600px: stack elements, font-size 80%; tablet 601-1024px: adjust padding; desktop >1024px: full layout) using flexbox/grid.
+Images: Use AI-generated images (e.g., study scene for dashboard, chart for profile) instead of uploaded ones.
+Font: Apply "Inter" (via Google Fonts) with animated text (keyframes for fade-in).
+Math Rendering: Confirm MathJax renders GMAT/math questions (e.g., 
+𝑥
+2
++
+2
+𝑥
++
+1
+=
+0
+x 
+2
+ +2x+1=0).
+Enact Missing Features from Past Instructions:
+Answer Formatting: In practice.html, display "Wrong" or "Correct" on separate lines, correct answer below, and explanations per choice (A, B, C, D) on separate lines with styling (red/green, Arial, 16px).
+Navigation Consistency: Add the header to all pages with an "Exit Practice" button on practice.html (redirects to dashboard.html).
+Persistent Login: Ensure 30-day sessions with PERMANENT_SESSION_LIFETIME and SESSION_COOKIE_SAMESITE='Lax'.
+User Name Persistence: Add name to users table, capture on signup, and allow updates in profile.html.
+Adaptive Learning: Refine question batches based on 5-answer accuracy from user_progress.
+LaTeX Editor: Ensure MathJax for all math questions.
+Output:
+Show updated load_questions.py, app.py, practice.py, index.html, dashboard.html, practice.html, pricing.html, profile.html, and style.css.
+Provide logs confirming JSON loading and cache operations.
+Include previews for mobile (320px), tablet (768px), and desktop (1280px) for all pages.
+MANDATORY: READ THIS PROMPT AND ui_update_instructions.txt IN FULL. CONFIRM YOU’VE IMPLEMENTED EVERY SECTION EXACTLY AS WRITTEN. IF ANY PART IS MISSED (JSON, design, features), ROLL BACK AND TRY AGAIN.

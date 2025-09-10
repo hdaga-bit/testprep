@@ -1,0 +1,1502 @@
+[
+{
+  "id": "ielts_q001",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the short text: 'A city council in Greenvale has proposed building more bicycle lanes to reduce traffic congestion and encourage healthy lifestyles. Some residents oppose the plan, arguing it might slow car traffic and require additional funding.' According to the text, what is one reason why some people disagree with the proposal?",
+  "choices": [
+    "A. They think it will improve the city's air quality.",
+    "B. They worry it will require more money to implement.",
+    "C. They believe it will create new parks instead of roads.",
+    "D. They hope it will increase public transportation funding."
+  ],
+  "correct_answer": "B",
+  "explanation": "The text states residents oppose the plan because it might slow car traffic and require additional funding. Options A, C, and D are not mentioned in that context."
+},
+{
+  "id": "ielts_q002",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the passage: 'Research at Green University shows that students who engage in regular group study sessions report better understanding of course material and higher exam scores.' What is the key finding of this research?",
+  "choices": [
+    "A. Students learn more effectively alone than in groups.",
+    "B. Group study negatively impacts exam performance.",
+    "C. Group study sessions correlate with improved academic results.",
+    "D. Group study is only beneficial for language courses."
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage directly states that regular group study sessions lead to better understanding and higher scores. Choices A, B, and D contradict the stated findings or narrow them too much."
+},
+{
+  "id": "ielts_q003",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the text: 'According to a consumer survey, more people are purchasing electric vehicles than ever before. The respondents cited environmental concerns and rising fuel costs as the main reasons for their decision.' What is the primary factor influencing this increase in electric vehicle purchases?",
+  "choices": [
+    "A. A decrease in public transit options",
+    "B. Cheaper manufacturing costs for cars",
+    "C. Environmental concerns and higher fuel prices",
+    "D. New regulations banning traditional cars"
+  ],
+  "correct_answer": "C",
+  "explanation": "The survey mentions environmental concerns and rising fuel costs as key drivers. Choices A, B, and D are not supported by the text."
+},
+{
+  "id": "ielts_q004",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the excerpt: 'Wildlife experts from Pine National Park report that the local wolf population has stabilized after years of decline, thanks to new conservation policies aimed at protecting habitats.' Based on the excerpt, what caused the stabilization of the wolf population?",
+  "choices": [
+    "A. Reduced habitat protection measures",
+    "B. The elimination of all predators in the area",
+    "C. The introduction of harsh weather conditions",
+    "D. Implementation of new conservation efforts"
+  ],
+  "correct_answer": "D",
+  "explanation": "The excerpt specifically credits new conservation policies for stabilizing the wolf population. Choices A, B, and C are not mentioned as contributing factors."
+},
+{
+  "id": "ielts_q005",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read this statement: 'A new sports complex in Maple Town has led to an uptick in youth participation in athletics, particularly in swimming and gymnastics.' According to the statement, what has increased most notably in Maple Town?",
+  "choices": [
+    "A. The amount of parking near sports fields",
+    "B. The number of youth participating in swimming and gymnastics",
+    "C. The town’s annual festival attendance",
+    "D. The cost of public transport"
+  ],
+  "correct_answer": "B",
+  "explanation": "The statement notes an uptick in youth sports, especially swimming and gymnastics. Options A, C, and D are not mentioned in the context of increased participation."
+},
+{
+  "id": "ielts_q006",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the text: 'Many tourists visit the coastal village for its picturesque beaches, but local leaders warn that over-tourism could harm the fragile coral reefs in the region.' What concern do local leaders have?",
+  "choices": [
+    "A. Over-tourism might damage the coral reefs.",
+    "B. Tourists will bring significant economic benefits.",
+    "C. The beaches are not appealing to international visitors.",
+    "D. There is insufficient lodging for travelers."
+  ],
+  "correct_answer": "A",
+  "explanation": "The text states local leaders fear over-tourism could harm the reefs. The other options are not part of the indicated concern."
+},
+{
+  "id": "ielts_q007",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the short description: 'The Wilson Tech Expo showcased the latest in robotics, artificial intelligence, and renewable energy technology. Attendees included startups, investors, and educators interested in STEM innovation.' Who were most likely to attend this expo?",
+  "choices": [
+    "A. People only interested in cooking shows",
+    "B. Individuals looking to invest or learn about tech advancements",
+    "C. Tourists seeking historical architecture",
+    "D. Medical professionals researching new surgical methods"
+  ],
+  "correct_answer": "B",
+  "explanation": "The description names startups, investors, and educators eager to see emerging technology. Other groups mentioned in the wrong choices are unrelated to the text."
+},
+{
+  "id": "ielts_q008",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the text: 'The new literacy campaign in Riverdale focuses on adult education. Participants can attend evening classes to improve reading and writing skills free of charge.' What is the main purpose of the campaign?",
+  "choices": [
+    "A. To provide academic scholarships for students",
+    "B. To offer free evening classes for adult literacy improvement",
+    "C. To raise funds for building new schools",
+    "D. To promote computer skills among retirees"
+  ],
+  "correct_answer": "B",
+  "explanation": "The text explicitly states that the campaign offers adult literacy classes. The other options do not match the stated focus."
+},
+{
+  "id": "ielts_q009",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Consider this statement: 'A newly published cookbook encourages the use of fresh, local produce. The author believes this can support local farmers while offering more nutritious meals to families.' What is one benefit of using local produce, according to the statement?",
+  "choices": [
+    "A. Reduced variety in meal options",
+    "B. Lower demand for healthy eating",
+    "C. Support for local farming communities",
+    "D. Increased reliance on imported goods"
+  ],
+  "correct_answer": "C",
+  "explanation": "The statement highlights how local produce can help local farmers. The other options conflict with the author’s viewpoint."
+},
+{
+  "id": "ielts_q010",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the excerpt: 'A study conducted in Mountain City shows that individuals who take regular short breaks at work report increased focus and reduced burnout compared to those who work continuously without pause.' What is the key conclusion of this study?",
+  "choices": [
+    "A. Short breaks at work decrease focus",
+    "B. Continuous work without breaks boosts productivity",
+    "C. Taking frequent short breaks helps maintain concentration and prevents burnout",
+    "D. Longer work hours increase employee satisfaction"
+  ],
+  "correct_answer": "C",
+  "explanation": "The study concludes that short breaks enhance focus and reduce burnout. The other options contradict this finding."
+},
+{
+  "id": "ielts_q011",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the passage: 'The city of Lakeside has introduced a water conservation program that encourages residents to install low-flow fixtures and practice mindful lawn watering habits.' What is the main objective of Lakeside’s new program?",
+  "choices": [
+    "A. Encouraging reckless water usage",
+    "B. Promoting greater water conservation practices",
+    "C. Providing free electricity to households",
+    "D. Banning the installation of water-saving devices"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage explicitly states the program aims to conserve water. Choices A, C, and D do not align with that purpose."
+},
+{
+  "id": "ielts_q012",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the snippet: 'A local bakery found that offering vegan and gluten-free options significantly increased its customer base. Customers cited health and ethical reasons for their purchases.' What conclusion can be drawn about the bakery’s new offerings?",
+  "choices": [
+    "A. They led to a decline in overall sales",
+    "B. They appeal to customers with specific dietary preferences",
+    "C. The bakery lost customers seeking traditional pastries",
+    "D. The vegan options were more expensive to produce"
+  ],
+  "correct_answer": "B",
+  "explanation": "The snippet indicates that vegan and gluten-free products attracted more customers due to health and ethical concerns. Other options are not supported by the text."
+},
+{
+  "id": "ielts_q013",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the text: 'The local wildlife refuge has established a public education program about the importance of wetlands in flood control and species habitat. Weekend workshops are held for families.' What does the wildlife refuge aim to teach the public?",
+  "choices": [
+    "A. Ways to drain wetlands for agriculture",
+    "B. The role of wetlands in controlling floods and supporting habitats",
+    "C. The importance of constructing roads through wetland areas",
+    "D. How to bypass environmental regulations"
+  ],
+  "correct_answer": "B",
+  "explanation": "The text explicitly mentions teaching about wetlands’ role in flood control and habitat. The other choices contradict the stated objectives."
+},
+{
+  "id": "ielts_q014",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the passage: 'A recent art exhibition showcased recycled-material sculptures. Attendees were encouraged to think about sustainability and environmental impact.' According to the passage, what was the exhibition’s main theme?",
+  "choices": [
+    "A. Promoting ancient art techniques",
+    "B. Displaying high-tech robotic sculptures",
+    "C. Highlighting sustainable practices using recycled art",
+    "D. Prohibiting the use of any recycled items"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text clearly states that the sculptures are made from recycled materials to encourage reflection on sustainability. The other options do not fit this theme."
+},
+{
+  "id": "ielts_q015",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Consider this report: 'Over half of the respondents in a citywide survey believe that traffic congestion is the most pressing local issue, surpassing concerns about pollution and public safety.' Based on the report, which issue do most respondents find most urgent?",
+  "choices": [
+    "A. Air pollution",
+    "B. Traffic congestion",
+    "C. Crime rates",
+    "D. Lack of parks"
+  ],
+  "correct_answer": "B",
+  "explanation": "The report states that more than half of the surveyed citizens consider traffic the biggest problem. Other options do not top the list."
+},
+{
+  "id": "ielts_q016",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the text: 'The Johnson Art School introduced a new scholarship program for gifted painters and sculptors. Successful applicants receive funding and mentorship to develop their talents further.' What is the primary benefit of this new program?",
+  "choices": [
+    "A. Guaranteed employment in museums",
+    "B. Immediate international recognition",
+    "C. Financial support and guidance for talented artists",
+    "D. Elimination of application fees for the general public"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text mentions funding and mentorship for gifted artists. The other options are not provided in the text."
+},
+{
+  "id": "ielts_q017",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the snippet: 'In a new fitness study, participants who walked 10,000 steps a day reported feeling more energetic compared to those who walked fewer steps.' What does the study suggest about walking 10,000 steps daily?",
+  "choices": [
+    "A. It might help people feel more energetic",
+    "B. It decreases energy levels dramatically",
+    "C. It is unnecessary for any health benefit",
+    "D. It causes frequent muscle injuries"
+  ],
+  "correct_answer": "A",
+  "explanation": "The snippet directly indicates that those who walked 10,000 steps felt more energetic. Other options contradict this observation."
+},
+{
+  "id": "ielts_q018",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'A geography professor at Northfield University claims that coastal erosion rates have doubled in the last decade, largely due to more frequent storms and rising sea levels.' According to the professor, what is the primary cause for the change in erosion rates?",
+  "choices": [
+    "A. Reduced wave activity and stable sea levels",
+    "B. Fewer storms in the region",
+    "C. Increased frequency of storms and higher sea levels",
+    "D. Less sediment deposition along the coast"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage explicitly blames more frequent storms and rising sea levels for accelerated coastal erosion. Other options are not indicated."
+},
+{
+  "id": "ielts_q019",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the text: 'A local garden center is promoting pollinator-friendly flowers that attract bees and butterflies. They hope this will improve pollination in nearby farms and home gardens.' What is the intended outcome of the garden center’s promotion?",
+  "choices": [
+    "A. To reduce insect life in the area",
+    "B. To attract fewer pollinators to home gardens",
+    "C. To enhance pollination in local areas",
+    "D. To ban the sale of garden supplies"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text states the center aims to attract beneficial insects like bees and butterflies to improve pollination. Other options do not match the context."
+},
+{
+  "id": "ielts_q020",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'An IT firm introduced a flexible work-from-home policy, and employees report improved work-life balance. However, some mention missing spontaneous office collaborations.' According to this snippet, what is one downside of the new policy?",
+  "choices": [
+    "A. Reduced ability to balance personal and professional life",
+    "B. Inability to complete tasks remotely",
+    "C. Fewer spontaneous interactions among colleagues",
+    "D. No improvement in employee morale"
+  ],
+  "correct_answer": "C",
+  "explanation": "The snippet mentions that while remote work improved work-life balance, some employees miss on-the-spot office interactions. The other options contradict the text."
+},
+{
+  "id": "ielts_q021",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the reading: 'A philanthropic organization has donated a million pounds to fund arts programs in underprivileged communities, aiming to increase accessibility to creative expression.' What is the main goal of this donation?",
+  "choices": [
+    "A. To build luxury art galleries",
+    "B. To promote exclusive art showcases for the wealthy",
+    "C. To expand access to artistic opportunities in low-income areas",
+    "D. To restrict art programs only to private schools"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text clearly states the donation is intended to increase art program access in underprivileged communities. Choices A, B, and D contradict this objective."
+},
+{
+  "id": "ielts_q022",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read this passage: 'New Caledonia is home to the world’s largest lagoon, providing a rich habitat for diverse marine species. Conservationists warn that unchecked tourism could disrupt the delicate ecosystem.' According to the passage, what is a potential threat to the lagoon?",
+  "choices": [
+    "A. Excessive commercial fishing",
+    "B. Uncontrolled tourist activities",
+    "C. Severe coral bleaching from unknown causes",
+    "D. Long-term drought conditions"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage highlights conservationists’ concerns about potential harm from too much tourism. Other options are not mentioned as threats here."
+},
+{
+  "id": "ielts_q023",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'An international panel of scientists claims that limiting sugar consumption can significantly reduce instances of childhood obesity. They recommend better nutritional labeling and public awareness campaigns.' What strategy is suggested to help combat childhood obesity?",
+  "choices": [
+    "A. Increasing sugar content in school meals",
+    "B. Providing no nutrition information",
+    "C. Reducing sugar intake and improving labeling",
+    "D. Ignoring public awareness programs"
+  ],
+  "correct_answer": "C",
+  "explanation": "The scientists propose cutting down on sugar and enhancing nutritional labeling as methods to address obesity. The other choices do not align with these recommendations."
+},
+{
+  "id": "ielts_q024",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the statement: 'A new cultural center in Westfield hosts art exhibitions and offers language classes to help immigrants integrate into the local community.' What is the center’s primary function regarding immigrants?",
+  "choices": [
+    "A. Providing basic healthcare facilities",
+    "B. Enforcing strict language policies",
+    "C. Helping them settle in through community programs and language classes",
+    "D. Restricting cultural activities to local citizens only"
+  ],
+  "correct_answer": "C",
+  "explanation": "The statement specifies that the center hosts exhibitions and gives language courses for integration. Choices A, B, and D are not supported by the text."
+},
+{
+  "id": "ielts_q025",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Text: 'Surveys show that consumers are more likely to trust brands that have transparent supply chains, including details about sourcing and manufacturing practices.' Based on this text, why do customers favor certain brands?",
+  "choices": [
+    "A. Because they hide their supply chain operations",
+    "B. Because they offer no information on where products come from",
+    "C. Because they openly share details about sourcing and production",
+    "D. Because they raise prices significantly"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text notes that transparency fosters trust among consumers. The other options contradict the stated point or do not follow logically."
+},
+{
+  "id": "ielts_q026",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'The local astronomy club organizes stargazing nights for the public, providing telescopes and basic guidance. They aim to inspire community members to learn more about space science.' Which best describes the club’s objective?",
+  "choices": [
+    "A. To conduct private research that excludes the community",
+    "B. To encourage widespread interest in astronomy",
+    "C. To charge high fees for telescope use",
+    "D. To ban the use of telescopes by non-members"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage states the club offers telescopes and guidance to spark interest in astronomy. The other choices either contradict or do not relate."
+},
+{
+  "id": "ielts_q027",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'Gale Foods introduced a plant-based milk line. Company officials claim this product reduces the carbon footprint compared to traditional dairy methods.' What is Gale Foods’ main argument for their plant-based milk?",
+  "choices": [
+    "A. It tastes exactly like dairy milk",
+    "B. It lowers environmental impact",
+    "C. It is more expensive than dairy products",
+    "D. It requires more farmland to produce"
+  ],
+  "correct_answer": "B",
+  "explanation": "The snippet emphasizes that plant-based milk reduces the carbon footprint, so it’s argued to be more eco-friendly. The other options are not stated."
+},
+{
+  "id": "ielts_q028",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Text: 'An urban planner proposed adding green roofs to city buildings to mitigate the heat island effect, which is caused by concentrated concrete and asphalt surfaces absorbing heat.' What is the purpose of adding green roofs?",
+  "choices": [
+    "A. To increase energy consumption in urban areas",
+    "B. To intensify the urban heat island effect",
+    "C. To help reduce excess heat in the city environment",
+    "D. To replace all concrete structures with farmland"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text specifically mentions using green roofs to mitigate the heat island effect. The other choices do not match the intended outcome."
+},
+{
+  "id": "ielts_q029",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'A newly released biography of Marie Curie details how her groundbreaking research on radioactivity earned her two Nobel Prizes and paved the way for modern nuclear science.' What is highlighted about Marie Curie in this excerpt?",
+  "choices": [
+    "A. She never received any scientific recognition",
+    "B. She conducted no research on radioactivity",
+    "C. Her work in radioactivity significantly influenced nuclear science",
+    "D. She focused only on teaching and did not conduct experiments"
+  ],
+  "correct_answer": "C",
+  "explanation": "The excerpt stresses Curie’s pivotal role in nuclear science development through her research. The other choices conflict with the text."
+},
+{
+  "id": "ielts_q030",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'After implementing a new employee recognition program, Jenson Corporation observed a boost in overall morale and a slight increase in productivity levels, according to internal surveys.' What happened after Jenson Corporation started the program?",
+  "choices": [
+    "A. Morale improved and productivity rose somewhat",
+    "B. Workers became less motivated",
+    "C. Sales dropped significantly",
+    "D. Employees decided to leave the company in large numbers"
+  ],
+  "correct_answer": "A",
+  "explanation": "The passage indicates enhanced morale and a small rise in productivity. The other statements contradict the information given."
+},
+{
+  "id": "ielts_q031",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the statement: 'A monthly farmers’ market now offers handmade crafts alongside fresh produce, attracting more visitors who are interested in artisanal goods as well as food.' What is the effect of adding crafts to the market?",
+  "choices": [
+    "A. The market has fewer visitors overall",
+    "B. People only buy imported items",
+    "C. Visitor numbers have gone up because of diverse offerings",
+    "D. The farmers’ market no longer sells produce"
+  ],
+  "correct_answer": "C",
+  "explanation": "The statement notes that selling crafts increased overall attendance. Choices A, B, and D are not supported by the text."
+},
+{
+  "id": "ielts_q032",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'A study at Ridge University reveals that students who take part in leadership workshops become more confident in classroom discussions and group projects.' According to the snippet, what effect do leadership workshops have on students?",
+  "choices": [
+    "A. Lower confidence in public speaking",
+    "B. Increased avoidance of team activities",
+    "C. Higher confidence in classroom and group settings",
+    "D. No measurable change in behavior"
+  ],
+  "correct_answer": "C",
+  "explanation": "The snippet plainly states leadership workshops boost student confidence in discussions and group projects. The other options are contrary to the text."
+},
+{
+  "id": "ielts_q033",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Text: 'A local council in Brightwood introduced a recycling reward system, offering household vouchers for consistently sorting waste properly. Council members hope this will decrease landfill usage.' What is the council’s main aim?",
+  "choices": [
+    "A. Increasing the amount of waste in landfills",
+    "B. Providing no incentives for proper waste sorting",
+    "C. Motivating residents to recycle more by giving rewards",
+    "D. Stopping all recycling efforts in Brightwood"
+  ],
+  "correct_answer": "C",
+  "explanation": "The system is designed to encourage recycling with vouchers. The other choices contradict the text’s intent."
+},
+{
+  "id": "ielts_q034",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'In a recent financial report, the Alloy Motor Company attributed its rise in quarterly profits to higher export sales and successful cost-cutting measures in production.' What are the two factors leading to Alloy Motor Company’s profit increase?",
+  "choices": [
+    "A. Increased domestic sales and larger advertising budgets",
+    "B. Higher export sales and cost-cutting strategies",
+    "C. Rising material costs and fewer exports",
+    "D. Eliminating all quality checks and controls"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage cites export growth and reduced production costs as the reasons. Other options do not match the content."
+},
+{
+  "id": "ielts_q035",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Based on the report: 'Local officials in Peach County credit the expansion of public libraries for a notable rise in adult literacy rates over the past five years.' What factor is credited with improving literacy?",
+  "choices": [
+    "A. The closure of local libraries",
+    "B. A ban on adult education programs",
+    "C. The growth of public libraries",
+    "D. Reduced funding for literacy initiatives"
+  ],
+  "correct_answer": "C",
+  "explanation": "The officials highlight library expansion as the key to better literacy. Choices A, B, and D contradict the information provided."
+},
+{
+  "id": "ielts_q036",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'A city pollution study shows that switching from diesel buses to electric buses resulted in a 25% drop in harmful emissions within two years.' According to the snippet, what action led to reduced emissions?",
+  "choices": [
+    "A. Replacing diesel buses with electric ones",
+    "B. Increasing the number of diesel vehicles",
+    "C. Completely eliminating public transport",
+    "D. Stopping all electric bus services"
+  ],
+  "correct_answer": "A",
+  "explanation": "The snippet attributes a 25% emission drop to electric bus adoption. The other options contradict that conclusion."
+},
+{
+  "id": "ielts_q037",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the text: 'A new smartphone application helps people track their daily water intake. Users receive reminders and can log how much water they consume to ensure proper hydration.' What does the application assist users with?",
+  "choices": [
+    "A. Learning advanced coding techniques",
+    "B. Monitoring and reminding them of their water consumption",
+    "C. Ordering meals from local restaurants",
+    "D. Blocking messages on social media platforms"
+  ],
+  "correct_answer": "B",
+  "explanation": "The text clearly describes how the app aids in recording daily water intake. Other responses are irrelevant to the text."
+},
+{
+  "id": "ielts_q038",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'Marine biologists studying sea turtles in the Coral Bay region noticed that fewer hatchlings reach adulthood. They blame rising ocean temperatures and plastic pollution for the decline.' According to the passage, what is affecting sea turtle survival?",
+  "choices": [
+    "A. Nonexistent levels of plastic in the water",
+    "B. Lower ocean temperatures",
+    "C. Rising water temperatures and pollution",
+    "D. An overabundance of adult turtles"
+  ],
+  "correct_answer": "C",
+  "explanation": "The biologists point to warmer oceans and plastic debris as causes of fewer turtles maturing. The other options are not mentioned."
+},
+{
+  "id": "ielts_q039",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'A published guide for new parents recommends consistent sleep routines to promote better infant rest. It cites research showing that babies with regular bedtime schedules tend to sleep more soundly.' What is the main advice provided in the guide?",
+  "choices": [
+    "A. Encourage irregular sleep times",
+    "B. Avoid any bedtime routines",
+    "C. Establish consistent sleep schedules for infants",
+    "D. Keep infants awake for as long as possible"
+  ],
+  "correct_answer": "C",
+  "explanation": "The snippet advises parents to maintain a regular bedtime schedule for better infant sleep. Other options are not advised in the text."
+},
+{
+  "id": "ielts_q040",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'The Pearl River city council plans to develop a riverside promenade with walking paths and public art installations to encourage outdoor leisure activities.' What is the city council’s intention for the riverside area?",
+  "choices": [
+    "A. To build a private marina for large ships",
+    "B. To discourage public access to the river",
+    "C. To create a public space with paths and art for recreation",
+    "D. To block all walking areas with commercial developments"
+  ],
+  "correct_answer": "C",
+  "explanation": "The excerpt mentions plans for walking paths and art installations, suggesting the intention to make it a public leisure area. Other choices conflict with the stated plans."
+},
+{
+  "id": "ielts_q041",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the statement: 'During a study skills seminar, participants learned techniques for effective note-taking, time management, and test preparation strategies.' Based on the statement, what was the seminar’s purpose?",
+  "choices": [
+    "A. Teaching only advanced research methodologies",
+    "B. Introducing new sports programs",
+    "C. Helping students develop better academic strategies",
+    "D. Eliminating note-taking from schools"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text clearly says the seminar focused on study skills like note-taking, time management, and test strategies. Other options are unrelated."
+},
+{
+  "id": "ielts_q042",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'A bus operator in Metro City switched to a contactless payment system. Passengers can now use smartphones or cards to pay fares instantly, speeding up boarding times.' What is a direct effect of the new system?",
+  "choices": [
+    "A. It reduces commuter wait times by making boarding faster",
+    "B. It stops people from riding the bus altogether",
+    "C. It accepts only cash payments",
+    "D. It has led to an increase in paper ticket usage"
+  ],
+  "correct_answer": "A",
+  "explanation": "The text points out that the contactless system speeds up boarding, reducing delays. The other options contradict the passage."
+},
+{
+  "id": "ielts_q043",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'The Fine Arts Museum has launched an interactive exhibit where visitors can explore 3D-printed replicas of ancient sculptures, allowing a hands-on educational experience.' What is unique about this new exhibit?",
+  "choices": [
+    "A. Visitors must not touch any displays",
+    "B. It uses 3D-printed replicas for interactive exploration",
+    "C. It only displays original ancient artifacts",
+    "D. It is a strictly virtual reality show with no physical objects"
+  ],
+  "correct_answer": "B",
+  "explanation": "The excerpt highlights that museum-goers can handle 3D-printed models. Other choices conflict with the mention of physical replicas."
+},
+{
+  "id": "ielts_q044",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the snippet: 'A new survey reveals that pet-friendly workplaces report higher employee retention rates. Employees cite improved morale and reduced stress as reasons for staying.' According to this snippet, what does a pet-friendly policy affect?",
+  "choices": [
+    "A. It leads to lower employee retention rates",
+    "B. It increases employee turnover",
+    "C. It improves morale and keeps employees longer",
+    "D. It results in fewer people wanting to work there"
+  ],
+  "correct_answer": "C",
+  "explanation": "The snippet indicates that allowing pets at work boosts retention and morale. Other options contradict the stated findings."
+},
+{
+  "id": "ielts_q045",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the reading: 'Greenacre’s local hospital has partnered with nearby farms to provide fresh produce for patient meals. The initiative aims to support local agriculture and offer healthier food options.' What is the main goal of this hospital initiative?",
+  "choices": [
+    "A. Serving only processed foods",
+    "B. Reducing the use of locally grown produce",
+    "C. Providing healthier meals while supporting local farms",
+    "D. Discontinuing nutritional meal plans for patients"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text clearly states that the hospital wants to serve fresher, healthier meals and help local farms. The other choices contradict that."
+},
+{
+  "id": "ielts_q046",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'A documentary highlights the impact of deforestation on bird species in the Amazon rainforest, noting the loss of habitat and decline in biodiversity.' What is the primary focus of the documentary?",
+  "choices": [
+    "A. How deforestation is affecting bird populations in the Amazon",
+    "B. The discovery of new bird species in urban areas",
+    "C. Increased global fish populations",
+    "D. Economic benefits of removing forests"
+  ],
+  "correct_answer": "A",
+  "explanation": "The passage mentions how deforestation harms bird species in the Amazon. Other options are irrelevant or contradictory."
+},
+{
+  "id": "ielts_q047",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'The Blooming House, a retirement community, encourages residents to pursue hobbies like gardening or painting, which staff say improves mental wellness and social interaction.' According to staff, how do hobbies help residents?",
+  "choices": [
+    "A. They create isolation and reduce communication",
+    "B. They worsen mental health due to stress",
+    "C. They enhance well-being and promote social activities",
+    "D. They discourage residents from being creative"
+  ],
+  "correct_answer": "C",
+  "explanation": "The snippet states that gardening or painting improves mental wellness and fosters social interaction. Other choices contradict the text."
+},
+{
+  "id": "ielts_q048",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'A global languages institute found that people who speak more than one language often demonstrate stronger multitasking skills and increased mental flexibility.' What is a noted benefit of being multilingual?",
+  "choices": [
+    "A. Difficulty handling multiple tasks",
+    "B. Less mental agility",
+    "C. Enhanced ability to juggle tasks and adapt mentally",
+    "D. Narrower cultural awareness"
+  ],
+  "correct_answer": "C",
+  "explanation": "The excerpt directly states that multilingual individuals show better multitasking and mental flexibility. The other choices are opposite or unrelated."
+},
+{
+  "id": "ielts_q049",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'The newly restored town hall in Maple Falls includes a historical exhibit documenting the region’s settlement, local industries, and architectural evolution over the past century.' What is the purpose of the historical exhibit in the town hall?",
+  "choices": [
+    "A. To promote new real estate opportunities",
+    "B. To sell modern artwork from local artists",
+    "C. To showcase the area’s historical growth and industries",
+    "D. To advocate for demolishing older buildings in the region"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states the exhibit covers the region’s settlement and development. The other choices do not align with that content."
+},
+{
+  "id": "ielts_q050",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'An online course in personal finance includes lessons on budgeting, investing, and saving for retirement. Students receive weekly tasks to practice these skills in real-life scenarios.' According to the snippet, what approach does the course use?",
+  "choices": [
+    "A. Primarily theoretical lectures without practical tasks",
+    "B. Weekly hands-on assignments to apply financial skills",
+    "C. Exclusive focus on charity fundraising",
+    "D. Teaching only about credit card usage"
+  ],
+  "correct_answer": "B",
+  "explanation": "The snippet states that students are given weekly tasks to practice real-life financial scenarios. Other options do not match the approach described."
+},
+{
+  "id": "ielts_q051",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read this statement: 'The Brightwater City Council is planning to expand its public swimming facilities to accommodate more visitors during the summer months. They have set aside a budget for additional lifeguards and pool upgrades to ensure safety and comfort.' What is the main reason for the council's planned expansion?",
+  "choices": [
+    "A. To offer free swimming classes only in winter",
+    "B. To handle increased seasonal demand",
+    "C. To replace all city parks with swimming pools",
+    "D. To eliminate safety measures at public pools"
+  ],
+  "correct_answer": "B",
+  "explanation": "The text specifies the council wants to expand facilities due to higher numbers of visitors in summer. Other choices contradict the main goal of handling seasonal demand."
+},
+{
+  "id": "ielts_q052",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'Lakeside College introduced a weekend tutoring program where advanced students help peers struggling with coursework. Early feedback shows improved academic results and stronger student relationships.' What benefit does this program appear to provide?",
+  "choices": [
+    "A. Lower grades for everyone involved",
+    "B. Decreased interaction among students",
+    "C. Enhanced academic performance and teamwork",
+    "D. Requirement for all advanced students to leave school"
+  ],
+  "correct_answer": "C",
+  "explanation": "The excerpt indicates the initiative improves grades and fosters collaboration. Other options do not match the positive feedback mentioned."
+},
+{
+  "id": "ielts_q053",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'GreenPark Hospital reports that the introduction of music therapy sessions for long-term patients has significantly reduced their stress levels, according to weekly wellness surveys.' Based on this passage, what impact does music therapy have on patients?",
+  "choices": [
+    "A. It increases patient stress levels",
+    "B. It has no observable effect on patients",
+    "C. It makes patients less cooperative with staff",
+    "D. It helps lower stress among long-term patients"
+  ],
+  "correct_answer": "D",
+  "explanation": "The passage states that music therapy significantly reduces stress in hospitalized long-term patients. The other choices contradict the findings."
+},
+{
+  "id": "ielts_q054",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'According to a consumer loyalty survey, offering personalized discounts and special rewards is the most effective strategy to retain online shoppers. This approach was ranked higher than quick shipping or extensive product variety.' What strategy is deemed most successful at retaining customers?",
+  "choices": [
+    "A. Quick delivery methods",
+    "B. Personalized discounts and rewards",
+    "C. Maintaining limited inventory choices",
+    "D. Eliminating all membership benefits"
+  ],
+  "correct_answer": "B",
+  "explanation": "The survey found that personalized discounts and rewards outrank other factors in retaining online shoppers. The other options are not indicated as the top choice."
+},
+{
+  "id": "ielts_q055",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Text: 'Following an earthquake, the government of Plainview introduced building regulations requiring earthquake-resistant designs. Architects must now include specific reinforcements and adhere to safety guidelines.' What is the key result of these new regulations?",
+  "choices": [
+    "A. Builders can ignore safety standards",
+    "B. Structures in Plainview must be constructed to withstand earthquakes",
+    "C. The regulations do not affect architecture or design",
+    "D. Residents are no longer allowed to build homes"
+  ],
+  "correct_answer": "B",
+  "explanation": "The text states the requirement for quake-resistant designs. The other options are either irrelevant or contradict the safety goals."
+},
+{
+  "id": "ielts_q056",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the report: 'In a recent cultural exchange program, students from five different countries shared local music and dance traditions, fostering deeper international understanding and respect.' What was the main outcome of the exchange program?",
+  "choices": [
+    "A. It caused tension between different nationalities",
+    "B. It promoted greater cultural awareness among participants",
+    "C. It discouraged students from sharing their customs",
+    "D. It banned music and dance performances"
+  ],
+  "correct_answer": "B",
+  "explanation": "The text highlights increased understanding and respect, indicating a positive exchange of cultural traditions. The other options contradict the stated benefit."
+},
+{
+  "id": "ielts_q057",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'A new smartphone app allows passengers to book shared rides, helping reduce traffic congestion by combining multiple travelers going in the same direction.' What problem does this app aim to address?",
+  "choices": [
+    "A. Increase in private car ownership",
+    "B. Lack of navigation tools for drivers",
+    "C. Traffic congestion through shared transportation",
+    "D. Ban on public transport usage"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage indicates the app helps reduce traffic by grouping riders. Other options are not mentioned or do not align with the app’s purpose."
+},
+{
+  "id": "ielts_q058",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'Researchers at the National Ocean Institute found that microplastics are present in nearly 80% of sampled coastal waters, raising concerns about marine life health.' According to the snippet, what is the main environmental concern?",
+  "choices": [
+    "A. Overfishing in inland rivers",
+    "B. The proliferation of microplastics in coastal areas",
+    "C. Complete absence of any plastic waste in oceans",
+    "D. Lack of research on marine life"
+  ],
+  "correct_answer": "B",
+  "explanation": "The snippet highlights widespread microplastic pollution as the key issue. The other choices conflict with the findings."
+},
+{
+  "id": "ielts_q059",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'Meadow Valley's annual harvest festival showcases locally grown produce and handmade crafts. Profits from the event fund community garden projects throughout the year.' What is one benefit of the festival?",
+  "choices": [
+    "A. It only features imported products",
+    "B. It discourages community gardening",
+    "C. It supports local agriculture through garden funding",
+    "D. It limits public access to local produce"
+  ],
+  "correct_answer": "C",
+  "explanation": "The excerpt states that festival profits fund community garden initiatives, implying a positive effect on local agriculture."
+},
+{
+  "id": "ielts_q060",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Text: 'A pilot recycling project in Silver Creek Elementary School taught students to classify waste correctly. As a result, the school reported a noticeable drop in trash ending up in landfills.' What is the main outcome of the project?",
+  "choices": [
+    "A. A sudden rise in landfill waste",
+    "B. An increase in incorrectly sorted waste",
+    "C. A significant reduction in school landfill contributions",
+    "D. A total ban on recycling at Silver Creek Elementary"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text notes that teaching proper sorting led to less waste in landfills, indicating the project’s positive impact."
+},
+{
+  "id": "ielts_q061",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the passage: 'Bramwell University's summer internship fair attracted over 50 companies, giving students opportunities to gain real-world experience and form industry connections.' What is a key benefit of attending this internship fair?",
+  "choices": [
+    "A. Reduced ability to network with professionals",
+    "B. Lack of real-world experiences for students",
+    "C. Opportunities for practical work experience and networking",
+    "D. Exclusive focus on classroom-based theoretical training"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage specifies that the event helps students gain experience and build industry ties. Other options contradict these points."
+},
+{
+  "id": "ielts_q062",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'A study of 2,000 adults found that those who prioritized eight hours of sleep reported better cognitive function and emotional health compared to those who slept less.' According to this study, what is linked to better mental performance and emotional well-being?",
+  "choices": [
+    "A. Sleeping only four hours a night",
+    "B. Avoiding any sleep routines",
+    "C. Getting a full eight hours of sleep",
+    "D. Consuming high amounts of caffeine daily"
+  ],
+  "correct_answer": "C",
+  "explanation": "The snippet connects eight hours of sleep with improved cognition and emotional health. Other choices are not supported by the study."
+},
+{
+  "id": "ielts_q063",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'Maplewood’s city zoo recently introduced a conservation program for endangered reptiles, partnering with global organizations to breed and release certain species back into their native habitats.' What is the main objective of this program?",
+  "choices": [
+    "A. Selling endangered reptiles to collectors",
+    "B. Decreasing captive breeding initiatives",
+    "C. Conserving threatened reptile species by reintroducing them to the wild",
+    "D. Moving the entire zoo to a new location"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage highlights breeding endangered reptiles and releasing them, demonstrating the program’s conservation goals. Other choices are inconsistent with that."
+},
+{
+  "id": "ielts_q064",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Text: 'During the recent book fair, publishers noted a growing trend in demand for bilingual children's books. Parents say they want their kids exposed to multiple languages from an early age.' Which trend does the text describe?",
+  "choices": [
+    "A. Declining interest in bilingual books",
+    "B. An increased desire for children’s bilingual reading materials",
+    "C. A ban on language learning for children",
+    "D. Publishers halting production of bilingual texts"
+  ],
+  "correct_answer": "B",
+  "explanation": "The text states that demand for bilingual children’s books is on the rise. Other options contradict the described situation."
+},
+{
+  "id": "ielts_q065",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'A local non-profit in Lynwood launched free coding lessons for teenagers at community centers. Participants learn basic programming skills and work on real-world projects to improve employability.' What is the primary purpose of these free coding lessons?",
+  "choices": [
+    "A. Discouraging teenagers from pursuing technology",
+    "B. Offering advanced degrees for adult professionals",
+    "C. Providing teenagers with practical programming experience",
+    "D. Training only retirees in technology careers"
+  ],
+  "correct_answer": "C",
+  "explanation": "The excerpt highlights that teenagers learn coding skills to enhance job readiness. Other options do not align with the stated goal."
+},
+{
+  "id": "ielts_q066",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'A documentary about rural health care in Stone County reveals that mobile clinics have significantly improved access to medical services for residents in remote areas.' What is the documentary’s main finding?",
+  "choices": [
+    "A. Rural areas completely lack any health services",
+    "B. Mobile clinics improved healthcare accessibility in remote locations",
+    "C. No residents use mobile clinics in Stone County",
+    "D. Remote communities prefer to travel long distances to hospitals"
+  ],
+  "correct_answer": "B",
+  "explanation": "The passage indicates that mobile clinics have enhanced healthcare access. Other options contradict this conclusion."
+},
+{
+  "id": "ielts_q067",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'SunTech Inc. reported a 40% increase in solar panel sales last quarter, attributing the rise to lower production costs and growing public interest in renewable energy.' According to the snippet, what factors contributed to SunTech Inc.’s sales jump?",
+  "choices": [
+    "A. Reduced public interest and higher manufacturing expenses",
+    "B. Lower production costs combined with increased interest in green energy",
+    "C. Limitations on exporting solar panels abroad",
+    "D. A ban on renewable energy usage"
+  ],
+  "correct_answer": "B",
+  "explanation": "The snippet points to decreased production costs and higher demand for renewables. The other choices conflict with the text."
+},
+{
+  "id": "ielts_q068",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Read the text: 'Riverdale University’s new biology lab features state-of-the-art equipment for genetic research. Students can work on advanced DNA analysis projects under professional supervision.' What is notable about this new lab?",
+  "choices": [
+    "A. It lacks any modern research tools",
+    "B. Only basic equipment is available for simple tasks",
+    "C. It provides advanced facilities for DNA-focused projects",
+    "D. No professional guidance is offered"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text states the lab is equipped with cutting-edge tools for genetic studies and students receive expert oversight. Other options contradict this."
+},
+{
+  "id": "ielts_q069",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the passage: 'City planners in Redbridge propose installing solar-powered streetlights along main roads to reduce energy costs and cut carbon emissions.' What is one expected benefit of this initiative?",
+  "choices": [
+    "A. Increased carbon emissions",
+    "B. Higher electricity bills for residents",
+    "C. Lower energy costs and reduced emissions",
+    "D. Removal of streetlights entirely"
+  ],
+  "correct_answer": "C",
+  "explanation": "The proposal aims to lower power usage and carbon emissions. The other options are not aligned with the stated goals."
+},
+{
+  "id": "ielts_q070",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'A community theater in Woodville decided to perform classic plays with modern twists, using contemporary costumes and settings to attract younger audiences.' According to the snippet, what method does the theater use to engage youth?",
+  "choices": [
+    "A. Sticking strictly to traditional interpretations",
+    "B. Restricting modern elements in stage design",
+    "C. Presenting classic plays in a contemporary style",
+    "D. Banning audience members under 18"
+  ],
+  "correct_answer": "C",
+  "explanation": "The snippet clearly notes modern costumes and settings are used in classic plays to appeal to younger viewers. The other choices do not reflect the stated approach."
+},
+{
+  "id": "ielts_q071",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Text: 'After a hiking trail in Pinewood Forest became overcrowded, park officials introduced a reservation system to limit daily visitors and preserve the natural environment.' What is the purpose of this reservation system?",
+  "choices": [
+    "A. To allow unlimited hikers on the trail",
+    "B. To prohibit any visits to the park",
+    "C. To reduce the number of daily hikers and protect the environment",
+    "D. To generate additional crowding near the trailhead"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text states the system limits the number of hikers to protect the forest. Other choices contradict the stated reason."
+},
+{
+  "id": "ielts_q072",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'Farmers in Oakfield adopted new irrigation technology that recycles water. Initial reports show reduced water usage while maintaining crop yields.' Which outcome is highlighted here?",
+  "choices": [
+    "A. Farmers are using less water yet still achieving good harvests",
+    "B. Crop yields have decreased due to water recycling",
+    "C. No change in water consumption or crop output",
+    "D. Significant increase in overall water waste"
+  ],
+  "correct_answer": "A",
+  "explanation": "The passage mentions a drop in water usage without harming crop yields. The other options contradict the findings."
+},
+{
+  "id": "ielts_q073",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'The Tatebrook Public Library launched a 'Reading Buddies' scheme, pairing younger students with teenage volunteers who read aloud and discuss books, aiming to boost literacy and mentorship.' What is the aim of the 'Reading Buddies' scheme?",
+  "choices": [
+    "A. Encouraging competition between teens and children",
+    "B. Reducing the number of books available",
+    "C. Improving literacy through peer support and mentorship",
+    "D. Eliminating youth volunteer programs"
+  ],
+  "correct_answer": "C",
+  "explanation": "By pairing younger children with teenage volunteers, the library hopes to enhance reading skills and provide mentorship. The other choices conflict with the purpose."
+},
+{
+  "id": "ielts_q074",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'The local travel bureau in Baytown began promoting eco-tours along the wetlands to educate visitors about native birds and environmental conservation efforts.' What is a primary goal of these eco-tours?",
+  "choices": [
+    "A. Teaching visitors about the local environment and bird species",
+    "B. Encouraging littering along wetland trails",
+    "C. Restricting public knowledge of local birds",
+    "D. Banning all tourism in Baytown"
+  ],
+  "correct_answer": "A",
+  "explanation": "The excerpt notes that the tours are meant to inform tourists about native wildlife and conservation. Other choices are inconsistent with the text."
+},
+{
+  "id": "ielts_q075",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'A new app named EcoSort has been launched to guide residents on correct recycling practices. Users can scan product barcodes to learn about proper disposal methods and reduce contamination in recycling bins.' What function does EcoSort serve?",
+  "choices": [
+    "A. It bans scanning product barcodes",
+    "B. It confuses users about disposal guidelines",
+    "C. It educates users on correct waste sorting",
+    "D. It discourages recycling altogether"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states that scanning barcodes reveals appropriate disposal methods, indicating the app is meant to improve recycling habits."
+},
+{
+  "id": "ielts_q076",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'Harvest Homes sells prefabricated, energy-efficient houses. Buyers can customize layouts, and the company claims that factory-built sections reduce construction waste.' According to the snippet, what is a stated advantage of these houses?",
+  "choices": [
+    "A. They create significantly more construction waste",
+    "B. They are always built on-site from scratch",
+    "C. They use more resources than traditional homes",
+    "D. They minimize waste during building by using prefabrication"
+  ],
+  "correct_answer": "D",
+  "explanation": "The snippet clarifies that assembling factory-built parts results in lower waste. The other options are inconsistent with that claim."
+},
+{
+  "id": "ielts_q077",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'A student-run charity in Northridge High collected unused stationery and donated it to underfunded primary schools, helping hundreds of children gain access to basic educational materials.' According to this passage, who benefits most from the donated supplies?",
+  "choices": [
+    "A. Established universities with abundant funding",
+    "B. Private corporations that purchase stationery",
+    "C. Primary schools lacking adequate resources",
+    "D. Affluent schools with surplus materials"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text states that underfunded primary schools receive the stationery, so those children benefit. The other choices do not fit the described scenario."
+},
+{
+  "id": "ielts_q078",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the statement: 'A workshop at Greenfield Community Center teaches families to start backyard composting, turning kitchen scraps into valuable fertilizer for home gardens.' What does the workshop aim to do?",
+  "choices": [
+    "A. Promote the burning of kitchen waste",
+    "B. Ban the use of natural fertilizers",
+    "C. Educate participants on creating compost from household scraps",
+    "D. Stop all gardening activities in the neighborhood"
+  ],
+  "correct_answer": "C",
+  "explanation": "The statement mentions teaching families to compost, thereby reusing kitchen waste for gardening. Other options contradict that goal."
+},
+{
+  "id": "ielts_q079",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'A new policy in the Dunwood School District requires students to bring reusable water bottles, aiming to reduce single-use plastic waste across all campuses.' What is the main intention of this policy?",
+  "choices": [
+    "A. To encourage the use of disposable plastic cups",
+    "B. To increase plastic bottle usage among students",
+    "C. To reduce single-use plastic waste by promoting reusable bottles",
+    "D. To ban drinking water in schools"
+  ],
+  "correct_answer": "C",
+  "explanation": "The snippet says the district wants to cut plastic waste by having students use reusable bottles. The other choices contradict this effort."
+},
+{
+  "id": "ielts_q080",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'Midland University launched a career mentoring program pairing undergraduates with industry professionals. Early reports show that students gain clarity on potential career paths and networking skills.' What advantage does this program offer students?",
+  "choices": [
+    "A. It prevents them from exploring career options",
+    "B. It discourages networking opportunities",
+    "C. It provides professional guidance and improves job-related connections",
+    "D. It disallows discussions about future employment"
+  ],
+  "correct_answer": "C",
+  "explanation": "The excerpt shows the program helps students with career understanding and networking. Other options are inconsistent with the statement."
+},
+{
+  "id": "ielts_q081",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the report: 'The Mountain Trails Association established a 'Leave No Trace' campaign to educate hikers about minimizing environmental damage and preserving natural areas.' What is the primary objective of the campaign?",
+  "choices": [
+    "A. Encouraging littering in mountain regions",
+    "B. Preventing hikers from using established trails",
+    "C. Teaching hikers to reduce their environmental impact",
+    "D. Limiting all public access to mountainous areas"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text states the campaign educates hikers on minimal-impact practices, so that’s the campaign’s goal. Other options contradict or misrepresent it."
+},
+{
+  "id": "ielts_q082",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'Melwood High introduced a 'digital detox' day each month, turning off school-wide Wi-Fi and encouraging offline class activities to foster face-to-face communication.' What is the purpose of this initiative?",
+  "choices": [
+    "A. To eliminate social interactions",
+    "B. To promote more direct, in-person engagement among students",
+    "C. To encourage students to be online continuously",
+    "D. To ban all forms of communication"
+  ],
+  "correct_answer": "B",
+  "explanation": "The snippet indicates the detox day aims to increase real-life communication by shutting off Wi-Fi. Other options contradict that purpose."
+},
+{
+  "id": "ielts_q083",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Text: 'An indoor farming startup in Browning County grows vegetables in climate-controlled containers, allowing year-round production and reducing water usage compared to traditional agriculture.' What advantage does this indoor method offer?",
+  "choices": [
+    "A. Increased water consumption",
+    "B. Seasonal limitations for production",
+    "C. Year-round production with lower water usage",
+    "D. Poor climate control for plants"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text highlights continuous production and reduced water needs. The other choices contradict the stated advantages."
+},
+{
+  "id": "ielts_q084",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'A group of historical preservationists is raising funds to restore a centuries-old church in Northham, intending to open it as a community heritage site for educational tours.' What is their ultimate plan for the church?",
+  "choices": [
+    "A. Converting it into a shopping center",
+    "B. Demolishing the building to build a modern facility",
+    "C. Preserving and repurposing it as a heritage site",
+    "D. Banning public access to the property"
+  ],
+  "correct_answer": "C",
+  "explanation": "They want to restore the old church and make it accessible for educational visits. The other options contradict that plan."
+},
+{
+  "id": "ielts_q085",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'The city of Rollins introduced stricter emission standards for public buses, which are now required to use cleaner fuels. Officials predict lower air pollution levels within two years.' What do these standards aim to achieve?",
+  "choices": [
+    "A. Increasing harmful emissions",
+    "B. Forcing buses to use dirtier fuels",
+    "C. Reducing pollution by mandating cleaner fuels",
+    "D. Eliminating all public transport"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage states the goal is to use cleaner fuels and thus curb air pollution. The other options conflict with that intention."
+},
+{
+  "id": "ielts_q086",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the snippet: 'A marine research team in Blue Bay tags sea turtles to track their migration patterns. The collected data helps scientists understand mating sites and feeding habits over vast ocean distances.' Which statement best describes the tagging's purpose?",
+  "choices": [
+    "A. To discourage turtle reproduction",
+    "B. To randomly attach devices without studying data",
+    "C. To gather information on turtle migration and behavior",
+    "D. To ensure turtles remain in one location"
+  ],
+  "correct_answer": "C",
+  "explanation": "The snippet explains that tracking migration patterns and learning about habitats is the main goal. Other choices contradict the text."
+},
+{
+  "id": "ielts_q087",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'Edgewood Hospital reduced patient waiting times by implementing an online appointment system. Patients who use the system report shorter queues and faster check-ins.' According to the snippet, what improvement resulted from the new system?",
+  "choices": [
+    "A. Longer waiting times for patients",
+    "B. Reduced efficiency in hospital check-ins",
+    "C. Decreased waiting times and quicker admission",
+    "D. Less organization of patient flow"
+  ],
+  "correct_answer": "C",
+  "explanation": "The snippet says the online system led to shorter queues and quicker check-ins, proving improved efficiency."
+},
+{
+  "id": "ielts_q088",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'The Eastbridge Art Festival hosted workshops for children to explore painting and sculpture. Organizers observed that many participants discovered new interests and displayed increased confidence in their creativity.' What was a key outcome for the children?",
+  "choices": [
+    "A. Reduced confidence in artistic expression",
+    "B. Disinterest in painting or sculpture",
+    "C. Enhanced creative confidence and discovery of new artistic passions",
+    "D. Ban on children attending art festivals"
+  ],
+  "correct_answer": "C",
+  "explanation": "The passage highlights that kids developed confidence and new interests through festival workshops. The other options contradict the text."
+},
+{
+  "id": "ielts_q089",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'Riverfront High School started a mentorship program matching final-year students with recent graduates who offer career advice and college application guidance. Participants claim it eases post-graduation planning.' According to the excerpt, how does the mentorship help students?",
+  "choices": [
+    "A. By creating confusion about college applications",
+    "B. By forbidding students from seeking external advice",
+    "C. By providing guidance on careers and college admissions",
+    "D. By removing all academic planning tools"
+  ],
+  "correct_answer": "C",
+  "explanation": "The excerpt states mentors help with future plans and college applications, thus easing the process. Other options are inconsistent with the text."
+},
+{
+  "id": "ielts_q090",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'A recycling initiative in Millburn encourages residents to turn in old electronics for proper disposal. The local council aims to reduce e-waste in landfills.' What is the goal of collecting old electronics?",
+  "choices": [
+    "A. Dumping them directly into landfills",
+    "B. Selling them back to consumers without checks",
+    "C. Properly disposing of or recycling them to cut e-waste",
+    "D. Ignoring any environmental concerns regarding e-waste"
+  ],
+  "correct_answer": "C",
+  "explanation": "The snippet indicates they want to reduce e-waste by responsibly handling old electronics. Other choices contradict this purpose."
+},
+{
+  "id": "ielts_q091",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'A local science museum’s new exhibit focuses on renewable energy solutions. The interactive displays demonstrate solar, wind, and hydro technologies to educate visitors about sustainable power sources.' What is the main purpose of this exhibit?",
+  "choices": [
+    "A. To discourage interest in renewable resources",
+    "B. To raise awareness of green energy methods",
+    "C. To exhibit only fossil fuel technologies",
+    "D. To deny the existence of solar power"
+  ],
+  "correct_answer": "B",
+  "explanation": "The museum aims to inform visitors about different sustainable energy technologies. Other choices conflict with the text."
+},
+{
+  "id": "ielts_q092",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Text: 'According to a workplace study, employees given flexible schedules reported reduced stress and higher productivity, citing a better balance between job demands and personal life.' Which factor contributed to reduced stress levels?",
+  "choices": [
+    "A. Strictly enforced fixed schedules",
+    "B. Lack of any flexibility in working hours",
+    "C. Flexible scheduling that accommodates personal needs",
+    "D. Higher job demands and shorter breaks"
+  ],
+  "correct_answer": "C",
+  "explanation": "The text points to flexible schedules allowing workers to handle personal and professional commitments better, thus reducing stress."
+},
+{
+  "id": "ielts_q093",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'During the coastal cleanup in Clearwater, volunteers collected over 500 kilograms of plastic waste. Organizers emphasize the need for more public awareness about pollution in marine environments.' What message do organizers want to highlight?",
+  "choices": [
+    "A. Marine debris is minimal and not a concern",
+    "B. Public awareness of ocean pollution must increase",
+    "C. Plastic waste has no negative effects on ecosystems",
+    "D. Coastal cleanup initiatives are not necessary"
+  ],
+  "correct_answer": "B",
+  "explanation": "They emphasize the importance of raising public consciousness regarding plastic and marine pollution. The other choices oppose the excerpt’s message."
+},
+{
+  "id": "ielts_q094",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the snippet: 'An international cooking school introduced 'zero-waste' methods, teaching students to minimize food scraps by reusing vegetable peels, seeds, and leftovers in creative recipes.' What skill is the school promoting?",
+  "choices": [
+    "A. Throwing away all food remnants",
+    "B. Wasting as much food as possible",
+    "C. Utilizing every possible part of ingredients to reduce waste",
+    "D. Banning creative recipes in cooking classes"
+  ],
+  "correct_answer": "C",
+  "explanation": "They focus on reusing byproducts to reduce waste. The other options contradict the snippet’s emphasis on zero-waste principles."
+},
+{
+  "id": "ielts_q095",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Passage: 'A philanthropic campaign in Ridge County raised funds to purchase laptops for underprivileged students. Teachers report that digital access helps these learners complete assignments and develop computer literacy.' What is the primary benefit of providing laptops?",
+  "choices": [
+    "A. Reducing exposure to digital tools",
+    "B. Limiting students’ ability to submit homework",
+    "C. Offering better educational opportunities and computer skills",
+    "D. Discouraging underprivileged students from using technology"
+  ],
+  "correct_answer": "C",
+  "explanation": "The campaign's laptops enable students to complete assignments and learn digital skills. The other options conflict with that outcome."
+},
+{
+  "id": "ielts_q096",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'Gateway Books, a local publisher, released a special collection of classic novels with simplified annotations to help language learners and younger readers enjoy the original texts more easily.' What is the collection’s purpose?",
+  "choices": [
+    "A. Making the texts more confusing",
+    "B. Providing annotated classics to assist comprehension",
+    "C. Eliminating classic literature from the library",
+    "D. Restricting access to advanced readers only"
+  ],
+  "correct_answer": "B",
+  "explanation": "The snippet states these editions include annotations for better understanding, especially for language learners and younger audiences."
+},
+{
+  "id": "ielts_q097",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Text: 'The River City Museum offers evening tours aimed at highlighting local legends and myths. Curators say this approach makes history more engaging for visitors.' What is the effect of these evening tours?",
+  "choices": [
+    "A. They discourage people from learning about local history",
+    "B. They focus on nothing but modern pop culture",
+    "C. They make learning about local heritage more appealing",
+    "D. They replace all daytime tours with virtual sessions"
+  ],
+  "correct_answer": "C",
+  "explanation": "The tours integrate legends and myths to spark greater interest in regional history. Other options do not match the text."
+},
+{
+  "id": "ielts_q098",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Snippet: 'In an effort to improve road safety, Pine City installed additional streetlights and traffic signals at busy intersections. Recent surveys indicate fewer pedestrian accidents at these locations.' What is the result of these installations?",
+  "choices": [
+    "A. An increase in pedestrian-related incidents",
+    "B. A drop in accidents at certain intersections",
+    "C. A ban on streetlights and traffic lights",
+    "D. Lower visibility for drivers at night"
+  ],
+  "correct_answer": "B",
+  "explanation": "The snippet states that accidents decreased after adding streetlights and signals. The other options contradict that effect."
+},
+{
+  "id": "ielts_q099",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "From the passage: 'A historic theatre in Goldfield reopened after renovations, featuring modern sound systems while preserving the original 1920s architecture. The goal is to attract younger audiences while maintaining the site’s heritage.' What balance is the theatre trying to achieve?",
+  "choices": [
+    "A. Removing all historical elements to appeal to modern tastes",
+    "B. Combining updated technology with preservation of historical design",
+    "C. Only showing silent films to older audiences",
+    "D. Banning contemporary equipment"
+  ],
+  "correct_answer": "B",
+  "explanation": "The theatre merges modern tech with its classic architectural features. Other choices either disregard heritage or modern improvements."
+},
+{
+  "id": "ielts_q100",
+  "exam_type": "IELTS",
+  "subject": "reading",
+  "difficulty": "medium",
+  "question": "Excerpt: 'A local farmers’ coalition collaborated with researchers to test drought-resistant crop varieties. Their preliminary results indicate higher yields despite reduced rainfall.' What is the main finding regarding these new crop varieties?",
+  "choices": [
+    "A. They require excessive rainfall to grow",
+    "B. They fail to produce yields in dry conditions",
+    "C. They exhibit better productivity despite lower water levels",
+    "D. They have no impact on overall farm output"
+  ],
+  "correct_answer": "C",
+  "explanation": "The excerpt indicates the drought-resistant crops yield more even with less water, fulfilling their intended purpose. Other options conflict with this observation."
+}
+]

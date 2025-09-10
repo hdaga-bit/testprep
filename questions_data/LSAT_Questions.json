@@ -1,0 +1,322 @@
+[
+  {
+    "id": "lsat_q005",
+    "exam_type": "LSAT",
+    "subject": "Logical Reasoning",
+    "difficulty": "medium",
+    "question": "A city implements a ban on plastic straws to reduce ocean pollution. However, a study later reveals that plastic straws make up only 0.03% of ocean plastic waste. Which of the following conclusions is best supported by this study?",
+    "choices": [
+      "A. The ban on plastic straws is unlikely to have a significant impact on ocean pollution.",
+      "B. The ban on plastic straws will eliminate ocean plastic waste.",
+      "C. Ocean pollution is primarily caused by other forms of plastic waste.",
+      "D. Plastic straws are the only form of plastic waste that can be effectively banned.",
+      "E. The study suggests that banning plastic straws will lead to unintended environmental consequences."
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. If plastic straws contribute only a tiny fraction of ocean waste, banning them is unlikely to have a meaningful impact on overall pollution. This conclusion directly follows from the given information."
+  },
+  {
+    "id": "lsat_q010",
+    "exam_type": "LSAT",
+    "subject": "Analytical Reasoning",
+    "difficulty": "medium",
+    "question": "A museum is organizing an art exhibition featuring six paintings: F, G, H, I, J, and K. These paintings must be placed in a single row from left to right, following these conditions:\n1. F must be somewhere to the left of J.\n2. G and H must be adjacent to each other.\n3. K cannot be placed at either end of the row.\n\nWhich of the following is an acceptable ordering of the paintings from left to right?",
+    "choices": [
+      "A. F, G, H, I, K, J",
+      "B. G, H, F, J, K, I",
+      "C. I, G, H, F, J, K",
+      "D. F, J, G, H, K, I",
+      "E. F, I, G, H, J, K"
+    ],
+    "correct_answer": "E",
+    "explanation": "The correct answer is E. This ordering follows all constraints: F is to the left of J (rule 1), G and H are adjacent (rule 2), and K is not at either end (rule 3)."
+  },
+  {
+    "id": "lsat_q015",
+    "exam_type": "LSAT",
+    "subject": "Reading Comprehension",
+    "difficulty": "medium",
+    "question": "Passage Excerpt:\n'Historically, urban planners have designed cities with cars as the primary mode of transportation. However, as concerns about climate change and urban congestion grow, some planners are now prioritizing walkability and public transit in city designs.'\n\nWhich of the following is most strongly supported by the passage?",
+    "choices": [
+      "A. Cities designed for cars are becoming less popular among urban planners.",
+      "B. Public transportation systems have always been the main focus of urban planning.",
+      "C. Climate change is the only factor influencing modern city planning.",
+      "D. Urban planners are unconcerned with reducing congestion.",
+      "E. Walkable city designs are ineffective in addressing environmental concerns."
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. The passage states that some planners are shifting away from car-centered designs toward walkability and public transit. B is incorrect because cars were historically prioritized. C is incorrect because congestion is mentioned as another factor. D is incorrect because reducing congestion is a stated goal. E is incorrect because the passage does not claim that walkability is ineffective."
+  },
+  {
+    "id": "lsat_q020",
+    "exam_type": "LSAT",
+    "subject": "Logical Reasoning",
+    "difficulty": "medium",
+    "question": "A company finds that employees who take short breaks throughout the day are more productive than those who do not. The company concludes that implementing mandatory break periods will increase overall productivity. Which of the following, if true, would most seriously weaken the company's conclusion?",
+    "choices": [
+      "A. Employees who take breaks may already be more efficient workers.",
+      "B. The company has implemented other productivity-boosting measures recently.",
+      "C. Some employees prefer not to take breaks during work hours.",
+      "D. Breaks help employees reduce stress and stay focused.",
+      "E. The study did not examine employee satisfaction with mandatory breaks."
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. The company assumes that taking breaks causes higher productivity. However, if naturally efficient workers are simply more likely to take breaks, then breaks themselves may not be responsible for the observed increase in productivity."
+  },
+  {
+    "id": "lsat_q025",
+    "exam_type": "LSAT",
+    "subject": "Analytical Reasoning",
+    "difficulty": "medium",
+    "question": "A chef is preparing a five-course meal, consisting of an appetizer, soup, salad, entrée, and dessert. The following rules apply:\n1. The soup must be served before the salad.\n2. The entrée must be served either third or fourth.\n3. The dessert must be served last.\n\nWhich of the following could be a valid order of courses?",
+    "choices": [
+      "A. Appetizer, Soup, Salad, Entrée, Dessert",
+      "B. Soup, Salad, Entrée, Appetizer, Dessert",
+      "C. Appetizer, Salad, Soup, Entrée, Dessert",
+      "D. Soup, Entrée, Salad, Appetizer, Dessert",
+      "E. Entrée, Appetizer, Soup, Salad, Dessert"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. It follows all constraints: The soup comes before the salad (rule 1), the entrée is third or fourth (rule 2), and the dessert is last (rule 3)."
+  },
+  {
+    "id": "lsat_q030",
+    "exam_type": "LSAT",
+    "subject": "Reading Comprehension",
+    "difficulty": "medium",
+    "question": "Passage Excerpt:\n'In recent years, scientists have debated whether artificial intelligence (AI) can exhibit true creativity. While AI can generate music, paintings, and literature, some argue that creativity requires human experience and emotions, which AI lacks.'\n\nWhich of the following best captures the main point of the passage?",
+    "choices": [
+      "A. AI is incapable of producing any form of art.",
+      "B. AI-generated works lack originality compared to human-created works.",
+      "C. Scientists disagree on whether AI can truly be considered creative.",
+      "D. AI has completely replaced human artists in multiple fields.",
+      "E. AI has already surpassed human creativity in certain areas."
+    ],
+    "correct_answer": "C",
+    "explanation": "The correct answer is C. The passage highlights a debate among scientists about whether AI can be creative. A, D, and E are incorrect because they make extreme claims not supported by the passage. B is incorrect because the passage does not state that AI-generated works completely lack originality."
+  },
+  {
+    "id": "lsat_q035",
+    "exam_type": "LSAT",
+    "subject": "Logical Reasoning",
+    "difficulty": "medium",
+    "question": "A professor argues that students who take handwritten notes retain information better than those who take notes on a laptop. This conclusion is based on a study where students who wrote notes by hand performed better on tests than those who used laptops. Which of the following, if true, would most seriously challenge the professor’s conclusion?",
+    "choices": [
+      "A. Students who use laptops often type more notes than those who write by hand.",
+      "B. The study did not control for differences in students' study habits outside of class.",
+      "C. Some students prefer typing notes because it is faster.",
+      "D. The professor has been advocating for handwriting over typing for years.",
+      "E. Many schools provide students with laptops for note-taking."
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. If the study did not control for students’ study habits, then the difference in test performance could be due to factors other than note-taking method, weakening the professor’s conclusion."
+  },
+  {
+    "id": "lsat_q040",
+    "exam_type": "LSAT",
+    "subject": "Analytical Reasoning",
+    "difficulty": "medium",
+    "question": "A travel agency is planning guided tours to four cities—Rome, Paris, Tokyo, and Cairo—over five days: Monday through Friday. Each city will be visited exactly once, and the following constraints apply:\n1. The tour must start in either Rome or Paris.\n2. Cairo must be visited before Tokyo.\n3. There must be exactly one day between visiting Paris and Tokyo.\n\nWhich of the following could be a valid schedule?",
+    "choices": [
+      "A. Monday: Rome, Tuesday: Paris, Wednesday: Cairo, Thursday: Tokyo",
+      "B. Monday: Paris, Tuesday: Cairo, Wednesday: Tokyo, Thursday: Rome",
+      "C. Monday: Rome, Tuesday: Tokyo, Wednesday: Paris, Thursday: Cairo",
+      "D. Monday: Paris, Tuesday: Cairo, Wednesday: Rome, Thursday: Tokyo",
+      "E. Monday: Cairo, Tuesday: Rome, Wednesday: Tokyo, Thursday: Paris"
+    ],
+    "correct_answer": "D",
+    "explanation": "The correct answer is D. This order satisfies all constraints: Rome or Paris is first (rule 1), Cairo comes before Tokyo (rule 2), and there is exactly one day between Paris and Tokyo (rule 3)."
+  },
+  {
+    "id": "lsat_q045",
+    "exam_type": "LSAT",
+    "subject": "Reading Comprehension",
+    "difficulty": "medium",
+    "question": "Passage Excerpt:\n'Anthropologists studying ancient civilizations have found evidence that early societies used barter systems before the introduction of currency. These societies exchanged goods and services directly, relying on mutual needs and agreements to facilitate trade.'\n\nWhich of the following best expresses the main idea of the passage?",
+    "choices": [
+      "A. Early societies used barter before the development of currency.",
+      "B. Ancient civilizations had no organized economic systems.",
+      "C. Currency has always been the primary medium of exchange.",
+      "D. Barter systems were ineffective in ancient economies.",
+      "E. The use of currency predates barter in human history."
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. The passage states that early societies relied on barter before the introduction of currency. B, C, D, and E contradict or overstate the passage’s claims."
+  },
+  {
+    "id": "lsat_q050",
+    "exam_type": "LSAT",
+    "subject": "Logical Reasoning",
+    "difficulty": "medium",
+    "question": "A scientist claims that a newly developed fertilizer increases crop yields. This claim is based on a study in which farmers using the fertilizer harvested 20% more crops than those who did not. Which of the following, if true, would most seriously undermine the scientist’s claim?",
+    "choices": [
+      "A. Farmers who used the new fertilizer also used higher-quality seeds.",
+      "B. The fertilizer contains nutrients essential for plant growth.",
+      "C. Some farmers did not use any fertilizer.",
+      "D. The study was conducted over a single growing season.",
+      "E. The fertilizer was tested on multiple types of crops."
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. The scientist assumes that the fertilizer alone caused the increase in crop yields. However, if farmers using the fertilizer also used better seeds, then the yield increase may be due to the seeds rather than the fertilizer."
+  },
+  {
+    "id": "lsat_q055",
+    "exam_type": "LSAT",
+    "subject": "Analytical Reasoning",
+    "difficulty": "medium",
+    "question": "A tech company is assigning six employees—A, B, C, D, E, and F—to three different project teams: Alpha, Beta, and Gamma. Each team must have at least one member, and the following rules apply:\n1. A and B cannot be on the same team.\n2. D must be on the same team as E.\n3. C cannot be on Team Beta.\n\nWhich of the following could be a valid team assignment?",
+    "choices": [
+      "A. Alpha: A, D, E; Beta: B, C; Gamma: F",
+      "B. Alpha: A, B; Beta: C, D, E; Gamma: F",
+      "C. Alpha: A, C, D; Beta: B, F; Gamma: E",
+      "D. Alpha: B, D, E; Beta: C; Gamma: A, F",
+      "E. Alpha: A, F; Beta: B, C, D, E; Gamma: None"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. This assignment satisfies all conditions: A and B are on different teams (rule 1), D and E are together (rule 2), and C is not on Beta (rule 3)."
+  },
+  {
+    "id": "lsat_q060",
+    "exam_type": "LSAT",
+    "subject": "Reading Comprehension",
+    "difficulty": "medium",
+    "question": "Passage Excerpt:\n'In the early 20th century, psychologists conducted experiments to determine whether intelligence was primarily inherited or shaped by the environment. Their findings suggested that both genetic and environmental factors play significant roles in cognitive development.'\n\nWhich of the following is most strongly supported by the passage?",
+    "choices": [
+      "A. Intelligence is determined solely by genetics.",
+      "B. Intelligence is influenced by both nature and nurture.",
+      "C. Environmental factors have no impact on cognitive development.",
+      "D. Early 20th-century psychologists believed intelligence was fixed at birth.",
+      "E. Cognitive development occurs only during childhood."
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. The passage states that both genetic and environmental factors contribute to intelligence. A, C, D, and E contradict or overstate the passage’s claims."
+  },
+  {
+    "id": "lsat_q065",
+    "exam_type": "LSAT",
+    "subject": "Logical Reasoning",
+    "difficulty": "medium",
+    "question": "A scientist claims that a new weight-loss supplement is effective because people who took it lost an average of 10 pounds over six months. Which of the following, if true, would most seriously weaken the scientist’s claim?",
+    "choices": [
+      "A. Some participants lost more than 10 pounds.",
+      "B. The study did not include a control group of people who did not take the supplement.",
+      "C. Participants were also instructed to follow a specific diet plan.",
+      "D. The supplement contains only natural ingredients.",
+      "E. Many people report feeling more energetic after taking the supplement."
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. Without a control group, it is unclear whether the weight loss was due to the supplement or other factors, significantly weakening the claim."
+  },
+  {
+    "id": "lsat_q070",
+    "exam_type": "LSAT",
+    "subject": "Analytical Reasoning",
+    "difficulty": "medium",
+    "question": "A theater is planning a five-act play featuring five actors—A, B, C, D, and E. Each actor must appear in at least one act, and the following conditions must be met:\n1. A must appear in Act 1.\n2. C must appear in an act before D.\n3. E cannot appear in Act 3.\n\nWhich of the following could be a valid lineup?",
+    "choices": [
+      "A. Act 1: A; Act 2: C; Act 3: D; Act 4: B; Act 5: E",
+      "B. Act 1: A; Act 2: E; Act 3: B; Act 4: C; Act 5: D",
+      "C. Act 1: A; Act 2: B; Act 3: C; Act 4: D; Act 5: E",
+      "D. Act 1: A; Act 2: C; Act 3: E; Act 4: D; Act 5: B",
+      "E. Act 1: C; Act 2: A; Act 3: B; Act 4: D; Act 5: E"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. This order satisfies all conditions: A is in Act 1 (rule 1), C is before D (rule 2), and E is not in Act 3 (rule 3)."
+  },
+  {
+    "id": "lsat_q075",
+    "exam_type": "LSAT",
+    "subject": "Reading Comprehension",
+    "difficulty": "medium",
+    "question": "Passage Excerpt:\n'Advances in artificial intelligence (AI) have enabled machines to perform tasks that were once thought to require human intelligence. However, some researchers argue that while AI can process vast amounts of data, it still lacks true understanding and consciousness.'\n\nWhich of the following best expresses the main idea of the passage?",
+    "choices": [
+      "A. AI has surpassed human intelligence in all areas.",
+      "B. AI can process data but does not possess true understanding.",
+      "C. AI has no practical applications in modern industries.",
+      "D. AI will soon develop human-like consciousness.",
+      "E. Researchers unanimously agree that AI is not intelligent."
+    ],
+    "correct_answer": "B",
+    "explanation": "The correct answer is B. The passage states that AI can process data but lacks understanding and consciousness. A, C, D, and E are incorrect because they make extreme claims not supported by the passage."
+  },
+  {
+    "id": "lsat_q080",
+    "exam_type": "LSAT",
+    "subject": "Logical Reasoning",
+    "difficulty": "medium",
+    "question": "A city bans plastic bags in an effort to reduce environmental pollution. A report later shows that sales of paper bags have increased significantly since the ban. The report concludes that the ban has successfully reduced plastic waste. Which of the following, if true, would most seriously call this conclusion into question?",
+    "choices": [
+      "A. Paper bags also contribute to environmental pollution.",
+      "B. Some consumers now bring reusable bags when shopping.",
+      "C. The report did not analyze the total amount of waste produced.",
+      "D. Plastic bags are still used for other purposes in the city.",
+      "E. Some stores now charge customers for paper bags."
+    ],
+    "correct_answer": "C",
+    "explanation": "The correct answer is C. If the report did not analyze the total amount of waste, it is unclear whether the ban truly reduced overall pollution, undermining the conclusion."
+  },
+  {
+    "id": "lsat_q085",
+    "exam_type": "LSAT",
+    "subject": "Analytical Reasoning",
+    "difficulty": "medium",
+    "question": "A transportation company is scheduling six deliveries—J, K, L, M, N, and O—over four days: Monday through Thursday. The following rules must be followed:\n1. J must be delivered before L.\n2. M and N must be delivered on the same day.\n3. O cannot be delivered on Monday.\n\nWhich of the following could be a valid delivery schedule?",
+    "choices": [
+      "A. Monday: J; Tuesday: L; Wednesday: M, N; Thursday: O, K",
+      "B. Monday: J; Tuesday: M, N; Wednesday: O; Thursday: L, K",
+      "C. Monday: J, O; Tuesday: L; Wednesday: M, N; Thursday: K",
+      "D. Monday: J; Tuesday: L, O; Wednesday: M, N; Thursday: K",
+      "E. Monday: L; Tuesday: J, O; Wednesday: M, N; Thursday: K"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. This schedule satisfies all constraints: J is before L (rule 1), M and N are on the same day (rule 2), and O is not on Monday (rule 3)."
+  },
+  {
+    "id": "lsat_q090",
+    "exam_type": "LSAT",
+    "subject": "Reading Comprehension",
+    "difficulty": "medium",
+    "question": "Passage Excerpt:\n'Anthropologists studying early human societies have found evidence that cooperation played a crucial role in survival. Groups that worked together to hunt, gather food, and protect one another had a higher likelihood of thriving than those that relied solely on individual efforts.'\n\nWhich of the following is most strongly supported by the passage?",
+    "choices": [
+      "A. Cooperation was an important factor in early human survival.",
+      "B. Early human societies had no competitive behaviors.",
+      "C. Individual efforts were completely ineffective in early human history.",
+      "D. Modern societies do not benefit from cooperation.",
+      "E. Anthropologists believe that all human societies function identically."
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. The passage states that cooperation improved survival chances in early human societies. B, C, D, and E misrepresent or exaggerate the passage’s claims."
+  },
+  {
+    "id": "lsat_q095",
+    "exam_type": "LSAT",
+    "subject": "Logical Reasoning",
+    "difficulty": "medium",
+    "question": "A new law requires restaurants to list calorie counts on their menus. A public health official claims that this law will lead to a decrease in obesity rates. Which of the following, if true, would most seriously weaken the official’s claim?",
+    "choices": [
+      "A. Some customers do not consider calorie counts when choosing meals.",
+      "B. Many restaurants already listed calorie counts before the law was passed.",
+      "C. The law only applies to restaurants with more than 20 locations.",
+      "D. Some customers reduce their calorie intake after seeing menu information.",
+      "E. Restaurants are now offering more low-calorie options."
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. If some customers ignore calorie counts when choosing meals, then the law may not have a significant impact on obesity rates, weakening the official's claim."
+  },
+  {
+    "id": "lsat_q100",
+    "exam_type": "LSAT",
+    "subject": "Analytical Reasoning",
+    "difficulty": "medium",
+    "question": "A film festival is scheduling screenings for five films—M, N, O, P, and Q—over three days: Friday, Saturday, and Sunday. Each film must be screened at least once, and the following conditions apply:\n1. If M is screened on Friday, then N must be screened on Sunday.\n2. O and P cannot be screened on the same day.\n3. Q must be screened on either Friday or Saturday.\n\nWhich of the following could be a valid screening schedule?",
+    "choices": [
+      "A. Friday: M, Q; Saturday: O; Sunday: N, P",
+      "B. Friday: O; Saturday: P, Q; Sunday: M, N",
+      "C. Friday: M, P; Saturday: O; Sunday: Q, N",
+      "D. Friday: Q; Saturday: M, P; Sunday: O, N",
+      "E. Friday: N; Saturday: M, O; Sunday: P, Q"
+    ],
+    "correct_answer": "A",
+    "explanation": "The correct answer is A. This schedule follows all constraints: If M is on Friday, then N is on Sunday (rule 1), O and P are on different days (rule 2), and Q is on Friday (rule 3)."
+  }
+]

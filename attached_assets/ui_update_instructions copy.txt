@@ -1,0 +1,286 @@
+﻿Thank you for the updates—I can see the 'University Endorsements' and 'Product Announcement' sections on index.html, but many requirements from ui_update_instructions.txt are missing or incorrect. Let’s fix this comprehensively to match the specifications exactly, with additional updates for images, fonts, and responsiveness. I confirm generating AI images as needed.
+1. Complete Missing Sections on index.html:
+   * Header and Hero Section: Add a fixed-position header (background #121212, text #FFFFFF) with the O’Study SVG logo (top-left, height 3rem, margin-left 3rem), a horizontal <nav> (display: flex, gap: 2rem) with links "About," "Pricing," "Contact" (font-size: 2rem, font-weight: 550), and a royal blue CTA button ("Try O'Study", #4169e1, white text, border-radius: 2rem, padding: 0.75rem 1.5rem).
+   * Hero Section: Beige/tan background (#eae6dc), <h1> "The Only Test Prep That Grows With You—Unlimited Questions, Adaptive Learning, Perfect Score Potential" (font-size: 3rem, font-weight: 700), flex container (justify-content: space-between, padding: 0 3rem), and a card (white background, border-radius: 1rem, padding: 2rem) with <h2> "Change your future.", <p> "Start your test prep journey today.", and a blue "Get Started" button (#4169e1, white text, width: 100%).
+   * General Description: Flex layout (justify-content: space-between, padding: 3rem), off-white background (#FAF9F6), left image (generate an image of college students studying on computers, 50% width, height 12rem, border-radius: 0.5rem), right text: “O’Study’s AI-powered adaptive learning platform revolutionizes test prep...” (font-size: 1.125rem, line-height: 1.6).
+   * Content Examples: Grid layout (3 columns, gap: 1.5rem), cards with images (generate: person presenting for "Inside the mind of a procrastinator," research paper for "Attention Is All You Need," female instructor for "Introduction to the Human Brain"), titles, descriptions, and tagline "Save hours, learn smarter." (font-size: 2rem, font-weight: 700).
+   * Features (Chat and Summary): Padding 3rem, background #f9f9f9, message icon (Font Awesome, 2rem), <h3> "Summary, chat, voice mode, and more.", <p> description, and a screenshot (generate: split screen with a Harvard lecture video on the left, chat interface on the right discussing utilitarian ethics).
+2. Update University Endorsements Section:
+   * Fix the logos: Display actual logos for Harvard, UPenn Wharton, UCLA David Geffen, UChicago Booth, Dartmouth, and MIT (find accurate logos, height: 3rem, opacity: 0.8) next to their names, not placeholder icons.
+3. Update Pricing Section:
+   * Replace with two cards (Free and Pro) as specified in "O’Study Pricing (Adjust to fit 2 cards)":
+      * Free Card: $0/month, tagline "Preview.", features: "Free trial up to 20 questions," "Unlimited multiple-choice question generation," "Updating Performance review."
+      * Pro Card: $15/month, tagline "Invest in your future. Invest it with O’Study.", features: "Unlimited multiple-choice question generation," "Updating Performance review," "Access to latest features."
+      * Both cards: Royal blue background (#4169e1), white text, width 350px, border-radius 1rem, padding 2.5rem, box-shadow.
+      * CTA Button: "Select" (white background, #121212 text, width 100%, border-radius 2rem).
+   * On click: Redirect to the "Get Started" button on the hero section.
+4. Update Footer:
+   * Upper Footer: Flex layout, left image (generate: office space with plants and seating, 50% width, height 12rem, border-radius 0.5rem), right text: “O’Study’s AI-powered adaptive learning platform revolutionizes test prep...”.
+   * Main Footer: Background #121212, white text, horizontal layout (display: flex, justify-content: space-between, padding: 3rem 2rem). Include:
+      * O’Study logo (white, height 1.5rem).
+      * Links: "About," "Pricing," "Contact" (Contact links to Instagram: https://www.instagram.com/, color: #aaa, font-size: 0.875rem).
+   * Remove Sections: Delete the following from the footer:
+      * Product (O'Study overview, Team plan, Enterprise plan, Download apps, Pricing, Login).
+      * "O'Study 3.7 Sonnet and O'Study Code" section (including Model details, Research insights).
+5. Apply Consistent Styling Across All Pages:
+   * Ensure style.css includes all styles from ui_update_instructions.txt (e.g., #121212 for headers, #4169e1 for buttons, #FAF9F6 for sections).
+   * Font: Use a modern, professional font like "Inter" (import via Google Fonts: <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">, apply font-family: 'Inter', sans-serif;).
+   * Animations: Add fade-in for text (opacity 0 to 1 over 1s) and button hover scale (transform: scale(1.1)).
+   * Responsiveness: Media queries for mobile (<600px: stack elements, reduce font sizes), tablet (601-1024px: adjust padding), desktop (>1024px: full layout).
+6. Fix Existing Features:
+   * Math Rendering: In practice.html, ensure MathJax is loaded and working for math questions (e.g., x2+2x+1=0x^2 + 2x + 1 = 0x2+2x+1=0).
+   * Navigation: Confirm 'Previous' button in practice.html (blue #4169e1, white text, Arial, 18px) decrements session['current_index'] in practice.py, preserving feedback.
+   * Profile: Ensure profile.html is scrollable (max-height: 80vh), editable (email/password form, POST to app.py), and shows detailed progress (table: exam type, questions answered, correct %, streak).
+7. Accessibility: Confirm ARIA landmarks (role="navigation", role="main"), skip links, and WCAG AA contrast are applied across all pages.
+8. Output: Show updated index.html, style.css, practice.html, profile.html, app.py, practice.py, and previews for mobile (320px), tablet (768px), and desktop (1280px). Confirm you’ve read and implemented ALL instructions from ui_update_instructions.txt.
+Comprehensive Website Technical Descriptions for Screen Reader Users and Blind Web Developers
+1 Final: O’Study Website Header and Hero Section (Adjust as Necessary)*
+Navigation Component
+* Header Structure: Fixed-position header with display: flex; justify-content: space-between; align-items: center; styling
+* Color Scheme: Background color #121212(Black), text color #FFFFFF (White)
+* Logo Placement: Top-left, SVG format, O’study logo with margin-left: 3rem; height: 3rem
+* Navigation Menu: Horizontal <nav> element with display: flex; gap: 2rem containing 6 anchor links
+* Menu Items: "About," "Pricing," "Contact," styled with font-size: 2rem; font-weight: 550; text-decoration: none
+* CTA Button: Royal Blue button background-color: #4169e1; color: white; border-radius: 2rem; padding: 0.75rem 1.5rem positioned on the far right with text "Try O'Study"
+* Semantic Structure: Uses <header>, <nav>, semantic anchors, and ARIA landmarks
+Hero Section
+* Background Color Scheme: #eae6dc (beige/tan)
+* Main Heading: <h1> with font-size: 3rem; line-height: 1.2; font-weight: 700; margin: 3rem 0 2rem 3rem
+* Heading Text: "The Only Test Prep That Grows With You—Unlimited Questions, Adaptive Learning, Perfect Score Potential.”
+* Container Layout: display: flex; justify-content: space-between; padding: 0 3rem; margin-top: 2rem; gap: 2rem
+* Card Design: 1 card flex: 1; background-color: white; border-radius: 1rem; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.05)
+Card Component
+* Card Header: None
+* Card Title: <h2> "Change your future." with font-size: 2rem; margin: 0.5rem 0 1rem 0
+* Card Description: <p> "Start your test prep journey today." with font-size: 1.125rem; line-height: 1.5; margin-bottom: 2rem
+* Card Button: Blue button with width: 100%; padding: 1rem; border-radius: 0.5rem; background-color:#4169e1; color: white; font-weight: 700; text-align: center labeled "Get Started"
+
+
+2 Final: O’Study General Description
+* Container: display: flex; justify-content: space-between; align-items: center; padding: 3rem
+* Background Color: #FAF9F6 (Off White) 
+* Left Image: College Students studying on computer(s) photo with width: 50%; height: 12rem; object-fit: cover; border-radius: 0.5rem 
+* Right Content:
+   * Text: “O’Study’s AI-powered adaptive learning platform revolutionizes test prep by offering unlimited, never-repeated multiple-choice questions tailored to each user's strengths and weaknesses. Unlike traditional test-prep platforms, our AI provides continuous feedback, dynamically adjusts difficulty based on performance, and ensures a fully personalized study experience. Whether you're preparing for the GRE, GMAT, LSAT, MCAT, or USMLE, our intelligent system optimizes your learning path for maximum efficiency and success.” with font-size: 1.125rem; line-height: 1.6; margin-bottom: 1.5rem
+3 Final: O'Study University Endorsements
+Endorsement Section
+* Background Color Scheme: #d4a859(Gold)
+* Heading: <h3> "Trusted by top students all over the world" with font-size: 1.75rem; font-weight: 600; text-align: center; margin-bottom: 2rem; color: #333
+* Logo Container: display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 2rem; margin-bottom: 4rem
+* University Logos: Six university logos (Harvard, UPenn Wharton School of Business, UCLA David Geffen School of Medicine, UChicago Booth, Dartmouth, MIT) each with height: 3rem; opacity: 0.8
+4 Final: O'Study Pricing(Adjust to fit 2 cards)
+Pricing Section
+* Background color Scheme: #FAF9F6 (Off White)
+* Container: display: flex; justify-content: center; padding: 3rem
+* 2 Pricing Cards(dimensions/card): width: 350px; background-color: #4169e1(Royal Blue); color: white; border-radius: 1rem; padding: 2.5rem; box-shadow: 0 5px 20px rgba(0,0,0,0.1)
+Pricing Headers:
+
+
+Pro:
+* Plan Name: "Pro" with font-size: 1.25rem; font-weight: 500; margin-bottom: 1rem
+* Price: "$15" with font-size: 3.5rem; font-weight: 700; margin-bottom: 0.25rem
+* Billing Cycle: "/ month" with font-size: 1.25rem; font-weight: 400; opacity: 0.8; display: inline-block; vertical-align: middle
+* Tagline: "Invest in your future. Invest it with O’Study." with font-size: 1.125rem; font-weight: 400; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.2)
+Free:
+* Plan Name: "Free" with font-size: 1.25rem; font-weight: 500; margin-bottom: 1rem
+* Price: "$0" with font-size: 3.5rem; font-weight: 700; margin-bottom: 0.25rem
+* Billing Cycle: "/ month" with font-size: 1.25rem; font-weight: 400; opacity: 0.8; display: inline-block; vertical-align: middle
+* Tagline: "Preview." with font-size: 1.125rem; font-weight: 400; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.2)
+Feature List (Free)
+* Feature Container: display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem
+* Feature Items: Each with:
+   * Checkmark icon: width: 1rem; height: 1rem; margin-right: 0.75rem; color: white
+   * Feature text: font-size: 1rem; line-height: 1.5
+* Features Listed:
+   * “Free trial up to 20 questions.”
+   * "Unlimited multiple-choice question generation"
+   * "Updating Performance review"
+Feature List (Pro)
+* Feature Container: display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem
+* Feature Items: Each with:
+   * Checkmark icon: width: 1rem; height: 1rem; margin-right: 0.75rem; color: white
+   * Feature text: font-size: 1rem; line-height: 1.5
+* Features Listed:
+   * "Unlimited multiple-choice question generation"
+   * "Updating Performance review"
+   * "Access to latest features"
+CTA Button
+* Button: "Select" with display: block; width: 100%; padding: 1rem; border-radius: 2rem; background-color: white; color: #121212; font-weight: 600; text-align: center; margin-top: 2rem
+5 Final: Footer
+________________
+2: Anthropic Product Announcement Section
+Section Container
+* Background Color: #eae6dc (beige/tan)
+* Padding: padding: 4rem 3rem
+* Border Radius: border-radius: 1rem
+* Max Width: max-width: 1200px; margin: 0 auto
+Announcement Content
+* Heading: <h2> "O'Study 3.7 Sonnet and O'Study Code" with font-size: 2.5rem; font-weight: 700; color: #121212; margin-bottom: 1rem
+* Subheading: <p> "Introducing O'Study 3.7 Sonnet, our most intelligent model yet and the first hybrid reasoning model. We're also launching O'Study Code, an agentic tool for coding." with font-size: 1.125rem; line-height: 1.6; max-width: 80%; margin-bottom: 2rem
+* CTA Button: Light-colored button with display: inline-block; padding: 0.75rem 1.5rem; border: 1px solid #333; border-radius: 2rem; background-color: transparent; font-weight: 500 labeled "Read the announcement"
+Feature Cards Container
+* Layout: display: flex; gap: 2rem; margin-top: 3rem
+* Card Design: Equal width cards with flex: 1; background-color: rgba(255,255,255,0.5); border-radius: 0.75rem; padding: 2rem; position: relative
+Feature Cards
+* Left Card:
+
+   * Title: "Model details" with font-size: 1rem; font-weight: 600; color: #333; margin-bottom: 0.5rem
+   * Subtitle: "O'Study 3.7 Sonnet" with font-size: 1.25rem; color: #121212
+   * Arrow Icon: Right-facing arrow positioned position: absolute; bottom: 2rem; right: 2rem
+   * Right Card:
+
+      * Title: "Research insights" with same styling as left card
+      * Subtitle: "O'Study's extended thinking" with same styling as left card subtitle
+      * Arrow Icon: Same positioning as left card
+Section End
+      * Additional Heading: "Our Work" with font-size: 2.5rem; font-weight: 700; margin-top: 5rem
+3: Anthropic Website Footer
+Upper Footer Section
+      * Container: display: flex; justify-content: space-between; align-items: center; padding: 3rem
+      * Left Image: Office space photo with width: 50%; height: 12rem; object-fit: cover; border-radius: 0.5rem showing plants and seating areas
+      * Right Content:
+      * Text: “O’study’s AI-powered adaptive learning platform revolutionizes test prep by offering unlimited, never-repeated multiple-choice questions tailored to each user's strengths and weaknesses. Unlike traditional test-prep platforms, our AI provides continuous feedback, dynamically adjusts difficulty based on performance, and ensures a fully personalized study experience. Whether you're preparing for the GRE, GMAT, USMLE, or MCAT, our intelligent system optimizes your learning path for maximum efficiency and success.” with font-size: 1.125rem; line-height: 1.6; margin-bottom: 1.5rem
+Main Footer
+      * Container: display: flex; padding: 3rem 2rem; background-color: #121212; color: white
+      * Layout: Responsive grid with display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 2rem
+      * Logo: Anthropic logo in white, positioned at left with margin-bottom: 2rem; height: 1.5rem
+Footer Columns
+      * Column Structure: Five columns, each with:
+
+         * Column Header: <h3> with font-size: 1.125rem; font-weight: 600; margin-bottom: 1.5rem; color: white
+         * Link List: <ul> with list-style-type: none; padding: 0; margin: 0
+         * Link Items: <li> with margin-bottom: 0.75rem containing <a> with color: #aaa; text-decoration: none; font-size: 0.875rem; transition: color 0.2s
+         * Column 1: Product
+
+            * Header: "Product"
+            * Links: O'Study overview, team plan, enterprise plan, download apps, pricing, login
+            * Column 2: Research
+
+               * Header: "Research"
+               * Links: Research overview, economic index, O'Study models, O'Study 3.7 Sonnet, O'Study 3.5 Haiku, O'Study 3 Opus
+               * Column 3: Commitments
+
+                  * Header: "Commitments"
+                  * Links: Transparency, responsible scaling policy, security and compliance, solutions (with coding submenu)
+                  * Column 4: Learning resources
+
+                     * Header: "Learning resources"
+                     * Links: News, customer stories, engineering at Anthropic, company information
+                     * Column 5: Help and security
+
+                        * Header: "Help and security"
+                        * Links: Status, availability, support center, terms/policies, privacy choices, privacy policy, responsible disclosure, terms of service (consumer/commercial)
+5: O'Study University Endorsements
+Endorsement Section
+                        * Background Color Scheme: #eae6dc (beige/tan)
+                        * Heading: <h3> "Trusted by top students all over the world" with font-size: 1.75rem; font-weight: 600; text-align: center; margin-bottom: 2rem; color: #333
+                        * Logo Container: display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 2rem; margin-bottom: 4rem
+                        * University Logos: Six university logos (Harvard, UPenn Wharton School of Business, UCLA David Geffen School of Medicine, UChicago Booth, Dartmouth, MIT) each with height: 3rem; opacity: 0.8
+6: O'Study Features - Chat and Summary
+Feature Section
+                        * Container: padding: 3rem 2rem; background-color: #f9f9f9; border-radius: 1rem
+                        * Icon: Message/chat icon with width: 2rem; height: 2rem; margin-bottom: 1rem
+                        * Heading: <h3> "Summary, chat, voice mode, and more." with font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem; color: #121212
+                        * Description: <p> "Understand the key points, ask questions with content references, and talk with an AI tutor." with font-size: 1.125rem; line-height: 1.6; color: #555; margin-bottom: 2rem
+Feature Screenshot
+                        * Screenshot Container: width: 100%; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 0.5rem; overflow: hidden
+                        * Interface Layout: Split screen showing:
+                        * Left panel: Video lecture with a person speaking, possibly from Harvard
+                        * Right panel: Chat interface discussing a moral dilemma about saving one person versus saving five people
+                        * Interface Details: Shows chat bubble formatting, summary tab, and response from the AI assistant about utilitarian ethics
+7: O'Study Content Examples
+Section Header
+                        * Heading: <h2> "Built for any use case" with font-size: 2.5rem; font-weight: 700; text-align: center; margin-bottom: 1rem; color: #121212
+                        * Subheading: <p> "Click on a content below, and start your learning journey" with arrow icon font-size: 1.25rem; color: #555; text-align: center; margin-bottom: 3rem
+Content Cards Container
+                        * Layout: display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 4rem
+Content Cards
+                        * Card Structure: Each with border-radius: 0.5rem; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.05)
+
+                        * Card Image: Top section with width: 100%; height: 12rem; object-fit: cover
+
+                        * Card Content: Bottom section with padding: 1.5rem
+
+                        * Card Title: <h3> with font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem; color: #121212
+
+                        * Card Description: <p> with font-size: 0.875rem; color: #555
+
+                        * Card 1: Inside the mind of a procrastinator
+
+                           * Image: Person speaking in a presentation setting
+                           * Title: "Inside the mind of a procrastinator"
+                           * Description: "Tim Urban tackles procrastination humorously."
+                           * Card 2: Attention Is All You Need
+
+                              * Image: Research paper first page showing title and authors from Google Research
+                              * Title: "Attention Is All You Need"
+                              * Description: "Transformer outperforms other processors."
+                              * Card 3: Introduction to the Human Brain
+
+                                 * Image: Female instructor teaching
+                                 * Title: "Introduction to the Human Brain"
+                                 * Description: "MIT 9.13 The Human Brain, Spring 2019"
+Section Footer
+                                 * Tagline: "Save hours, learn smarter." with font-size: 2rem; font-weight: 700; text-align: center; color: #121212
+8: O'Study Pricing
+Pricing Section
+                                 * Container: display: flex; justify-content: center; padding: 3rem
+                                 * Pricing Card: width: 350px; background-color: #121212; color: white; border-radius: 1rem; padding: 2.5rem; box-shadow: 0 5px 20px rgba(0,0,0,0.1)
+Pricing Header
+                                 * Plan Name: "Pro" with font-size: 1.25rem; font-weight: 500; margin-bottom: 1rem
+                                 * Price: "$15" with font-size: 3.5rem; font-weight: 700; margin-bottom: 0.25rem
+                                 * Billing Cycle: "/ month" with font-size: 1.25rem; font-weight: 400; opacity: 0.8; display: inline-block; vertical-align: middle
+                                 * Tagline: "Invest in your future. Invest it with O’Study." with font-size: 1.125rem; font-weight: 400; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.2)
+Feature List
+                                 * Feature Container: display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem
+                                 * Feature Items: Each with:
+                                 * Checkmark icon: width: 1rem; height: 1rem; margin-right: 0.75rem; color: white
+                                 * Feature text: font-size: 1rem; line-height: 1.5
+                                 * Features Listed:
+                                 * "Unlimited AI chats (includes 100 / mo with Learn+)"
+                                 * "Unlimited PDFs or YouTube Links"
+                                 * "Upload PDFs, each up to 2000 pages / 50 MB in size"
+                                 * "40 recorded lectures / month"
+                                 * "Access to advanced voice mode beta"
+CTA Button
+                                 * Button: "Choose Pro" with display: block; width: 100%; padding: 1rem; border-radius: 2rem; background-color: white; color: #121212; font-weight: 600; text-align: center; margin-top: 2rem
+ARIA and Accessibility Implementation Notes
+General Accessibility Considerations
+                                 * Use aria-label and aria-labelledby attributes for non-text elements
+                                 * Implement proper heading hierarchy (h1 through h6) to maintain document structure
+                                 * Ensure all interactive elements are keyboard accessible with appropriate focus states
+                                 * Add alt text to all images with meaningful descriptions
+                                 * Use ARIA landmarks: role="navigation", role="main", role="contentinfo", etc.
+                                 * Implement skip links for keyboard navigation
+                                 * Ensure color contrast meets WCAG AA standards (minimum 4.5:1 for normal text, 3:1 for large text)
+                                 * Use semantic HTML5 elements: <header>, <nav>, <main>, <section>, <article>, <footer>
+Navigation Implementation
+                                 * Wrap navigation in <nav aria-label="Main navigation">
+                                 * Add aria-current="page" to indicate current page
+                                 * For dropdown menus, use aria-expanded and aria-controls attributes
+Form Elements
+                                 * All input fields need associated <label> elements or aria-label attributes
+                                 * Add aria-required="true" to required fields
+                                 * Implement error messages with aria-describedby pointing to error message elements
+Card Components
+                                 * Wrap cards in <article> elements
+                                 * Use aria-labelledby to associate card titles with card containers
+                                 * Ensure all card links have descriptive text (avoid "Learn more" without context)
+Modal Dialogs
+                                 * Use role="dialog" and aria-modal="true"
+                                 * Add aria-labelledby pointing to the dialog title
+                                 * Implement proper focus management (trap focus within modal)
+                                 * Add ESC key functionality to close modals
+Screen Reader Only Elements
+                                 * Add .sr-only class for visually hidden elements that should be read by screen readers:
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

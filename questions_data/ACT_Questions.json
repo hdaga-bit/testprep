@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "act_q001",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Read the sentence: 'The students enjoyed the field trip they visited the science museum.' Which choice best corrects the sentence?",
+    "choices": [
+      "A. The students enjoyed the field trip, they visited the science museum.",
+      "B. The students enjoyed the field trip; they visited the science museum.",
+      "C. The students enjoyed the field trip they visited, the science museum.",
+      "D. The students enjoyed the field trip they visited at the science museum."
+    ],
+    "correct_answer": "B",
+    "explanation": "Interpretation (figuring out) of sentence structure shows two independent clauses. A semicolon connects them properly."
+  },
+  {
+    "id": "act_q002",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A group of students recorded plant height in centimeters over 5 days. Here are the heights: Day 1: 3 cm, Day 2: 4 cm, Day 3: 5 cm, Day 4: 6 cm, Day 5: 8 cm. What can you conclude about the plant’s growth?",
+    "choices": [
+      "A. The plant did not grow at all.",
+      "B. The plant shrank on Day 5.",
+      "C. The plant grew the most between Day 4 and Day 5.",
+      "D. The plant stopped growing after Day 2."
+    ],
+    "correct_answer": "C",
+    "explanation": "Interpretation of data shows an increase of 2 cm between Days 4 and 5, which is the largest jump."
+  },
+  {
+    "id": "act_q003",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which choice best replaces the underlined words for clarity? 'She gave the teacher the project, however, he did not accept it.'",
+    "choices": [
+      "A. project, also, he",
+      "B. project because he",
+      "C. project, but he",
+      "D. project and so he"
+    ],
+    "correct_answer": "C",
+    "explanation": "You need a coordinating conjunction that shows contrast. 'But' clearly shows a contrasting idea."
+  },
+  {
+    "id": "act_q004",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A thermometer reads 10°C in the morning and 20°C by noon. What is the change in temperature?",
+    "choices": [
+      "A. 10°C",
+      "B. 20°C",
+      "C. 30°C",
+      "D. 2°C"
+    ],
+    "correct_answer": "A",
+    "explanation": "Subtracting morning temperature (10°C) from noon temperature (20°C) shows a 10°C increase."
+  },
+  {
+    "id": "act_q005",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Choose the best word to complete the sentence: 'The library was ____ quiet place to study.'",
+    "choices": [
+      "A. an",
+      "B. a",
+      "C. the",
+      "D. any"
+    ],
+    "correct_answer": "A",
+    "explanation": "Interpretation of usage shows 'an' is correct before a word starting with a vowel sound: 'an quiet place.'"
+  },
+  {
+    "id": "act_q006",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A student measures three rocks and records masses: Rock A = 50 g, Rock B = 50 g, Rock C = 60 g. Which statement is true?",
+    "choices": [
+      "A. Rocks A and B have the same mass.",
+      "B. Rock C has the least mass.",
+      "C. All three rocks have equal mass.",
+      "D. Rock A is heavier than Rock C."
+    ],
+    "correct_answer": "A",
+    "explanation": "From the data, Rock A and Rock B each weigh 50 g, making them equal in mass."
+  },
+  {
+    "id": "act_q007",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which underlined word is used incorrectly? 'We’re going too the store to buy milk.'",
+    "choices": [
+      "A. We’re",
+      "B. going",
+      "C. too",
+      "D. store"
+    ],
+    "correct_answer": "C",
+    "explanation": "The word 'too' means 'also' or 'excessively.' The correct spelling is 'to' in this context."
+  },
+  {
+    "id": "act_q008",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A ball is dropped from 2 meters, and it bounces back up to 1 meter. How much height was lost after the bounce?",
+    "choices": [
+      "A. 1 meter",
+      "B. 2 meters",
+      "C. 3 meters",
+      "D. 0.5 meters"
+    ],
+    "correct_answer": "A",
+    "explanation": "Interpretation shows initial height was 2 m and bounce was 1 m, so 2 - 1 = 1 meter lost."
+  },
+  {
+    "id": "act_q009",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Choose the correct version: 'They’re making sure _______ not late to class.'",
+    "choices": [
+      "A. their",
+      "B. they’re",
+      "C. there",
+      "D. theyr’e"
+    ],
+    "correct_answer": "B",
+    "explanation": "The contraction 'they’re' means 'they are,' which fits the sentence."
+  },
+  {
+    "id": "act_q010",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A small plant is placed in a dark room for 3 days. Which likely observation will be made about its growth?",
+    "choices": [
+      "A. It will grow taller than in sunlight.",
+      "B. It will not grow at all.",
+      "C. Its leaves may turn pale or yellow.",
+      "D. It will produce more seeds."
+    ],
+    "correct_answer": "C",
+    "explanation": "Without sunlight, plants lose their green color (chlorophyll). This is a simple interpretation of plant needs."
+  },
+  {
+    "id": "act_q011",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence uses the correct verb form? 'He ____ a letter to his friend last week.'",
+    "choices": [
+      "A. write",
+      "B. wrote",
+      "C. writes",
+      "D. writing"
+    ],
+    "correct_answer": "B",
+    "explanation": "The past tense of 'write' is 'wrote.' That matches the time phrase 'last week.'"
+  },
+  {
+    "id": "act_q012",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "The table shows hours of daylight over 4 months: Month 1: 10 hrs, Month 2: 11 hrs, Month 3: 13 hrs, Month 4: 14 hrs. Which statement is supported by the data?",
+    "choices": [
+      "A. Daylight hours decrease each month.",
+      "B. Daylight hours increase over time.",
+      "C. Daylight hours stay the same.",
+      "D. Month 3 is the darkest month."
+    ],
+    "correct_answer": "B",
+    "explanation": "Interpreting the data: from 10 hrs to 14 hrs is an overall increase in daylight hours."
+  },
+  {
+    "id": "act_q013",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which choice correctly completes this sentence? 'I am looking forward to ____ the movie tonight.'",
+    "choices": [
+      "A. see",
+      "B. seen",
+      "C. saw",
+      "D. seeing"
+    ],
+    "correct_answer": "D",
+    "explanation": "'Looking forward to' is followed by a gerund, so 'seeing' is correct."
+  },
+  {
+    "id": "act_q014",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A student notices metal rusting over time when exposed to water. Which condition will most likely speed up rust formation?",
+    "choices": [
+      "A. Keeping the metal completely dry",
+      "B. Painting the metal surface",
+      "C. Exposing the metal to salty water",
+      "D. Placing the metal in a sealed plastic bag"
+    ],
+    "correct_answer": "C",
+    "explanation": "Salt accelerates corrosion, so salt water speeds up rust."
+  },
+  {
+    "id": "act_q015",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Choose the best conjunction: 'He turned on the light, ____ no one was home.'",
+    "choices": [
+      "A. and",
+      "B. but",
+      "C. for",
+      "D. so"
+    ],
+    "correct_answer": "B",
+    "explanation": "'But' shows a contrast between turning on the light and no one being home."
+  },
+  {
+    "id": "act_q016",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "Data shows the pulse rate of a person running is 120 beats per minute, while the pulse rate while walking is 80 beats per minute. Which conclusion is most likely correct?",
+    "choices": [
+      "A. Pulse rate increases with higher activity.",
+      "B. Pulse rate decreases with higher activity.",
+      "C. Pulse rate is the same for walking and running.",
+      "D. Running makes the pulse rate drop below 80."
+    ],
+    "correct_answer": "A",
+    "explanation": "Interpreting the data: 120 is higher than 80, indicating an increased heart rate with more intense activity."
+  },
+  {
+    "id": "act_q017",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Choose the correct pronoun: 'My sister and ____ went to the park.'",
+    "choices": [
+      "A. me",
+      "B. I",
+      "C. mine",
+      "D. myself"
+    ],
+    "correct_answer": "B",
+    "explanation": "When you are the subject along with another person, use 'I': 'My sister and I went...'"
+  },
+  {
+    "id": "act_q018",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A chart shows rainfall for 4 days (in mm): Day 1: 5 mm, Day 2: 5 mm, Day 3: 10 mm, Day 4: 0 mm. Which day had the highest rainfall?",
+    "choices": [
+      "A. Day 1",
+      "B. Day 2",
+      "C. Day 3",
+      "D. Day 4"
+    ],
+    "correct_answer": "C",
+    "explanation": "Day 3 has 10 mm, which is the greatest amount of rainfall in the chart."
+  },
+  {
+    "id": "act_q019",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Select the sentence with correct parallel structure.",
+    "choices": [
+      "A. He jogs, stretches, and went to the gym.",
+      "B. He jogged, stretching, and went to the gym.",
+      "C. He jogs, stretches, and goes to the gym.",
+      "D. He jog, stretch, and go to the gym."
+    ],
+    "correct_answer": "C",
+    "explanation": "All verbs are in the same tense form: 'jogs, stretches, and goes.'"
+  },
+  {
+    "id": "act_q020",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "According to a chart, if the boiling point of water is 100°C at sea level, what happens to the boiling point at higher elevations?",
+    "choices": [
+      "A. It increases.",
+      "B. It remains the same.",
+      "C. It decreases.",
+      "D. It doubles."
+    ],
+    "correct_answer": "C",
+    "explanation": "At higher elevations, atmospheric pressure is lower, so water boils at a lower temperature."
+  },
+  {
+    "id": "act_q021",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which choice best completes the sentence? 'Yesterday, he ______ a delicious cake.'",
+    "choices": [
+      "A. bake",
+      "B. baked",
+      "C. bakes",
+      "D. baking"
+    ],
+    "correct_answer": "B",
+    "explanation": "We need past tense to match 'yesterday'; 'baked' is correct."
+  },
+  {
+    "id": "act_q022",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A scientist observes a sample of ice. After 1 hour at room temperature, the ice turns to water. Which process is being described?",
+    "choices": [
+      "A. Freezing",
+      "B. Melting",
+      "C. Evaporation",
+      "D. Condensation"
+    ],
+    "correct_answer": "B",
+    "explanation": "Ice changing to liquid water is 'melting.'"
+  },
+  {
+    "id": "act_q023",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence uses correct punctuation? 'I have three pets: a cat, a dog, and a turtle.'",
+    "choices": [
+      "A. I have three pets a cat a dog and a turtle.",
+      "B. I have three pets; a cat; a dog; and a turtle.",
+      "C. I have three pets, a cat a dog and a turtle.",
+      "D. I have three pets: a cat, a dog, and a turtle."
+    ],
+    "correct_answer": "D",
+    "explanation": "A colon introduces the list, and commas separate the items."
+  },
+  {
+    "id": "act_q024",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "Two magnets are placed with opposite poles facing each other, and they move closer. What does this show?",
+    "choices": [
+      "A. Opposite poles repel.",
+      "B. Opposite poles attract.",
+      "C. Magnets have no poles.",
+      "D. Same poles attract."
+    ],
+    "correct_answer": "B",
+    "explanation": "Interpretation of magnetic fields shows opposite poles (North-South) pull toward each other."
+  },
+  {
+    "id": "act_q025",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Fill in the blank: 'The coach demanded that every player ______ on time.'",
+    "choices": [
+      "A. arrives",
+      "B. arrived",
+      "C. arrive",
+      "D. arriving"
+    ],
+    "correct_answer": "C",
+    "explanation": "In a subjunctive mood (demand/request), we use the base form of the verb, 'arrive.'"
+  },
+  {
+    "id": "act_q026",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "An experiment notes that heating chocolate causes it to melt faster. Which factor is most directly influencing this change?",
+    "choices": [
+      "A. Light intensity",
+      "B. Temperature increase",
+      "C. Wind speed",
+      "D. Container shape"
+    ],
+    "correct_answer": "B",
+    "explanation": "Raising the temperature speeds up melting, which is the key factor here."
+  },
+  {
+    "id": "act_q027",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which version uses correct capitalization? 'My friend and I visited the Grand Canyon in Arizona.'",
+    "choices": [
+      "A. My Friend and I visited the Grand canyon in arizona.",
+      "B. My friend and i visited the grand canyon in Arizona.",
+      "C. My friend and I visited the Grand Canyon in Arizona.",
+      "D. My Friend and I visited the Grand Canyon in Arizona."
+    ],
+    "correct_answer": "C",
+    "explanation": "Capitalize 'Grand Canyon' (proper name), 'Arizona' (state), and the pronoun 'I.'"
+  },
+  {
+    "id": "act_q028",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "When sugar dissolves in water, which type of mixture forms?",
+    "choices": [
+      "A. A suspension",
+      "B. A solution",
+      "C. A compound",
+      "D. A solid"
+    ],
+    "correct_answer": "B",
+    "explanation": "Sugar dissolving in water is a solution, because the sugar is uniformly distributed."
+  },
+  {
+    "id": "act_q029",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Identify the best transition word: 'The sun was shining. ______, we decided to go for a picnic.'",
+    "choices": [
+      "A. Nevertheless",
+      "B. Therefore",
+      "C. Meanwhile",
+      "D. However"
+    ],
+    "correct_answer": "B",
+    "explanation": "'Therefore' shows a logical result of the sun shining leading to the decision to have a picnic."
+  },
+  {
+    "id": "act_q030",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A chart shows that water freezes at 0°C. If the temperature is -5°C, what state is the water likely in?",
+    "choices": [
+      "A. Gas",
+      "B. Liquid",
+      "C. Solid ice",
+      "D. Plasma"
+    ],
+    "correct_answer": "C",
+    "explanation": "Below 0°C, water typically remains in solid form (ice)."
+  },
+  {
+    "id": "act_q031",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence is correct? 'She does not know ____ to bake bread properly.'",
+    "choices": [
+      "A. how",
+      "B. who",
+      "C. why",
+      "D. them"
+    ],
+    "correct_answer": "A",
+    "explanation": "The appropriate question word indicating the method is 'how.'"
+  },
+  {
+    "id": "act_q032",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "If a magnet is cut in half, what happens to the poles of each new piece?",
+    "choices": [
+      "A. Each piece has only a north pole.",
+      "B. Each piece has only a south pole.",
+      "C. Each piece has both north and south poles.",
+      "D. The poles disappear completely."
+    ],
+    "correct_answer": "C",
+    "explanation": "Cutting a magnet in half creates two smaller magnets, each with a north and south pole."
+  },
+  {
+    "id": "act_q033",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which pronoun correctly completes the sentence? 'The dog wagged ____ tail happily.'",
+    "choices": [
+      "A. it's",
+      "B. its",
+      "C. its'",
+      "D. it"
+    ],
+    "correct_answer": "B",
+    "explanation": "'Its' is the possessive form meaning belonging to it. 'It's' means 'it is.'"
+  },
+  {
+    "id": "act_q034",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "In an experiment, a metal rod is heated and expands. What is the most likely explanation?",
+    "choices": [
+      "A. Heating removes all spaces between particles.",
+      "B. Heat causes particles to move farther apart.",
+      "C. Cooling causes metal to expand.",
+      "D. Particles stop moving when heated."
+    ],
+    "correct_answer": "B",
+    "explanation": "When metals heat up, particles move more and the material expands."
+  },
+  {
+    "id": "act_q035",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Select the best order of adjectives: 'She adopted a ____ cat.'",
+    "choices": [
+      "A. black small stray",
+      "B. stray small black",
+      "C. small black stray",
+      "D. black stray small"
+    ],
+    "correct_answer": "C",
+    "explanation": "Typical English order is size, color, origin/condition. 'small black stray' sounds most natural."
+  },
+  {
+    "id": "act_q036",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A chart shows a pendulum swings 10 times in 20 seconds. How many swings per second is this?",
+    "choices": [
+      "A. 0.5 swings per second",
+      "B. 1 swing per second",
+      "C. 2 swings per second",
+      "D. 20 swings per second"
+    ],
+    "correct_answer": "A",
+    "explanation": "10 swings in 20 seconds is 10/20 = 0.5 swings per second."
+  },
+  {
+    "id": "act_q037",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence is grammatically correct? 'There ___ many reasons to travel.'",
+    "choices": [
+      "A. is",
+      "B. are",
+      "C. be",
+      "D. was"
+    ],
+    "correct_answer": "B",
+    "explanation": "'Reasons' is plural, so the verb must match: 'There are many reasons...'"
+  },
+  {
+    "id": "act_q038",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A data table shows the mass of a sealed jar before and after a chemical reaction inside it. The mass stays the same. Which law does this support?",
+    "choices": [
+      "A. Law of Decreasing Mass",
+      "B. Law of Conservation of Mass",
+      "C. Law of Constant Volume",
+      "D. Law of Mass Expansion"
+    ],
+    "correct_answer": "B",
+    "explanation": "Mass is conserved in a closed system, so the jar’s total mass remains constant."
+  },
+  {
+    "id": "act_q039",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which word correctly completes the sentence? 'She took ____ umbrella with her.'",
+    "choices": [
+      "A. they’re",
+      "B. there",
+      "C. their",
+      "D. they"
+    ],
+    "correct_answer": "C",
+    "explanation": "'Their' shows possession. 'They’re' means 'they are' and 'there' refers to a place."
+  },
+  {
+    "id": "act_q040",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A scientist records temperature at 8:00 AM as 15°C and at 8:00 PM as 10°C. Which statement is correct?",
+    "choices": [
+      "A. The temperature rose by 5°C.",
+      "B. The temperature stayed the same.",
+      "C. The temperature fell by 5°C.",
+      "D. No change occurred."
+    ],
+    "correct_answer": "C",
+    "explanation": "15°C to 10°C is a drop of 5°C."
+  },
+  {
+    "id": "act_q041",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Choose the best option: 'If I ____ more time, I would read that book.'",
+    "choices": [
+      "A. had",
+      "B. have",
+      "C. having",
+      "D. will have"
+    ],
+    "correct_answer": "A",
+    "explanation": "The conditional phrase requires the past tense 'had' to match 'would read.'"
+  },
+  {
+    "id": "act_q042",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "Which statement best explains why icebergs float in water?",
+    "choices": [
+      "A. Ice is less dense than liquid water.",
+      "B. Ice is more dense than liquid water.",
+      "C. Ice is the same density as water.",
+      "D. Water is heavier than ice only in oceans."
+    ],
+    "correct_answer": "A",
+    "explanation": "Ice has a lower density than liquid water, so it floats."
+  },
+  {
+    "id": "act_q043",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which is the best transition word for contrast? 'We wanted to leave early. ______, we stayed until closing time.'",
+    "choices": [
+      "A. Similarly",
+      "B. However",
+      "C. Thus",
+      "D. Therefore"
+    ],
+    "correct_answer": "B",
+    "explanation": "'However' signals a contrast between wanting to leave early and actually staying later."
+  },
+  {
+    "id": "act_q044",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A student’s graph shows the heart rate of a runner increasing during the first 5 minutes of exercise, then leveling off. What likely explains the leveling off?",
+    "choices": [
+      "A. The runner stopped exercising.",
+      "B. The heart rate can only keep going up forever.",
+      "C. The heart rate reached a steady state.",
+      "D. The runner’s heart rate instantly drops to zero."
+    ],
+    "correct_answer": "C",
+    "explanation": "After warming up, the body often reaches a steady heart rate during continuous exercise."
+  },
+  {
+    "id": "act_q045",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence uses correct subject-verb agreement? 'Each of the participants ____ a certificate.'",
+    "choices": [
+      "A. receive",
+      "B. receiving",
+      "C. receives",
+      "D. are receiving"
+    ],
+    "correct_answer": "C",
+    "explanation": "'Each' is singular, so we use 'receives.'"
+  },
+  {
+    "id": "act_q046",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A student measures the temperature of water at 25°C, then places it in a freezer. One hour later, the temperature is -1°C. Which conclusion is correct?",
+    "choices": [
+      "A. The water warmed up 26°C.",
+      "B. The water cooled by 26°C.",
+      "C. The water’s temperature did not change.",
+      "D. The water doubled its temperature."
+    ],
+    "correct_answer": "B",
+    "explanation": "25°C to -1°C is a decrease of 26°C."
+  },
+  {
+    "id": "act_q047",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which choice correctly combines these sentences? 'The rain was heavy. We finished the game.'",
+    "choices": [
+      "A. The rain was heavy but we finished the game.",
+      "B. The rain was heavy but, we finished the game.",
+      "C. The rain was heavy, but we finished the game.",
+      "D. The rain was heavy: we finished the game"
+    ],
+    "correct_answer": "C",
+    "explanation": "Use a comma before 'but' when connecting two independent clauses."
+  },
+  {
+    "id": "act_q048",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "Observation: Objects in water can appear bent where the water meets the air. This is due to what phenomenon?",
+    "choices": [
+      "A. Reflection",
+      "B. Refraction",
+      "C. Absorption",
+      "D. Dispersion"
+    ],
+    "correct_answer": "B",
+    "explanation": "Light bends when it passes from water to air, causing objects to appear bent. This is refraction."
+  },
+  {
+    "id": "act_q049",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence is punctuated correctly? 'John likes apples; Mary, however, prefers oranges.'",
+    "choices": [
+      "A. John likes apples, Mary, however prefers oranges.",
+      "B. John likes apples; Mary, however, prefers oranges.",
+      "C. John likes apples Mary, however, prefers oranges.",
+      "D. John likes apples; Mary however prefers oranges."
+    ],
+    "correct_answer": "B",
+    "explanation": "A semicolon is used before the transition word 'however,' and commas set off 'however.'"
+  },
+  {
+    "id": "act_q050",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A cell with 10% salt solution is placed in pure water. What is most likely to happen to the cell?",
+    "choices": [
+      "A. It will shrink.",
+      "B. It will stay the same size.",
+      "C. It will burst due to water intake.",
+      "D. It will have no change in water movement."
+    ],
+    "correct_answer": "C",
+    "explanation": "Water moves from low salt (pure water) to high salt (inside the cell), causing swelling or bursting."
+  },
+  {
+    "id": "act_q051",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence uses the correct possessive form? 'That new phone is ____.'",
+    "choices": [
+      "A. your's",
+      "B. yours",
+      "C. you'rs",
+      "D. your"
+    ],
+    "correct_answer": "B",
+    "explanation": "'Yours' is the correct possessive pronoun form, showing ownership without an apostrophe."
+  },
+  {
+    "id": "act_q052",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A student measures the length of a shadow at noon and later at 4 PM. Which factor most likely causes the difference in shadow length?",
+    "choices": [
+      "A. The student grew taller during the day",
+      "B. The angle of the Sun in the sky changed",
+      "C. The weather changed from sunny to rainy",
+      "D. Shadows disappear during the evening"
+    ],
+    "correct_answer": "B",
+    "explanation": "As the Sun's position changes in the sky, the angle of sunlight changes, altering the length of the shadow."
+  },
+  {
+    "id": "act_q053",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which option correctly completes the sentence? 'She left her umbrella at home, _____ it rained heavily.'",
+    "choices": [
+      "A. so",
+      "B. while",
+      "C. since",
+      "D. yet"
+    ],
+    "correct_answer": "D",
+    "explanation": "'Yet' indicates a contrast between leaving the umbrella at home and the heavy rain."
+  },
+  {
+    "id": "act_q054",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A table lists the pH of four solutions: A = 2, B = 7, C = 9, D = 13. Which solution is most acidic?",
+    "choices": [
+      "A. A",
+      "B. B",
+      "C. C",
+      "D. D"
+    ],
+    "correct_answer": "A",
+    "explanation": "A pH of 2 is very acidic, while higher pH values are neutral or basic."
+  },
+  {
+    "id": "act_q055",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which underlined phrase needs correction? 'We should of gone to the store yesterday.'",
+    "choices": [
+      "A. We",
+      "B. should of",
+      "C. gone",
+      "D. yesterday"
+    ],
+    "correct_answer": "B",
+    "explanation": "The phrase should be 'should have' (not 'should of')."
+  },
+  {
+    "id": "act_q056",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A student notices that warm air rises. Which statement best explains this phenomenon?",
+    "choices": [
+      "A. Warm air is denser than cool air",
+      "B. Warm air is less dense than cool air",
+      "C. Warm air has more gravity",
+      "D. Warm air turns into ice"
+    ],
+    "correct_answer": "B",
+    "explanation": "Warm air molecules spread out and become less dense, causing the air to rise."
+  },
+  {
+    "id": "act_q057",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Select the best replacement for the underlined word: 'The car was quickly drove to the hospital.'",
+    "choices": [
+      "A. rapid drove",
+      "B. quickly driven",
+      "C. quick drive",
+      "D. swiftly drives"
+    ],
+    "correct_answer": "B",
+    "explanation": "We need passive voice ('was driven') or a past participle: 'The car was quickly driven...'"
+  },
+  {
+    "id": "act_q058",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A data set shows the distance a toy car rolls on different surfaces: Tile = 2 m, Carpet = 1 m, Wood = 2.5 m. Which surface allows the toy car to roll the farthest?",
+    "choices": [
+      "A. Carpet",
+      "B. Tile",
+      "C. Wood",
+      "D. Tile and Carpet are the same"
+    ],
+    "correct_answer": "C",
+    "explanation": "At 2.5 m, the car travels farthest on the wood surface."
+  },
+  {
+    "id": "act_q059",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which option completes the sentence correctly? 'Running every day has improved ____ stamina.'",
+    "choices": [
+      "A. her",
+      "B. she",
+      "C. they",
+      "D. them"
+    ],
+    "correct_answer": "A",
+    "explanation": "'Stamina' belongs to 'her,' a possessive pronoun referencing a female subject."
+  },
+  {
+    "id": "act_q060",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "When a cold metal spoon is placed in hot soup, which way does heat flow?",
+    "choices": [
+      "A. From spoon to soup",
+      "B. From soup to spoon",
+      "C. Both ways equally",
+      "D. No heat transfer occurs"
+    ],
+    "correct_answer": "B",
+    "explanation": "Heat energy moves from the warmer substance (soup) to the colder object (spoon)."
+  },
+  {
+    "id": "act_q061",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence is correct? 'She and her brother ____ the dishes after dinner every night.'",
+    "choices": [
+      "A. washes",
+      "B. washing",
+      "C. wash",
+      "D. washed"
+    ],
+    "correct_answer": "C",
+    "explanation": "Two subjects (she and her brother) need the plural form of the verb: 'wash.'"
+  },
+  {
+    "id": "act_q062",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "The chart shows a person's pulse rate increases when they exercise. What is the most logical reason?",
+    "choices": [
+      "A. Their muscles need less oxygen",
+      "B. Their body cools down instantly",
+      "C. Their heart pumps faster to deliver more oxygen",
+      "D. Their heart slows to conserve energy"
+    ],
+    "correct_answer": "C",
+    "explanation": "During exercise, the body needs more oxygen, so the heart rate increases."
+  },
+  {
+    "id": "act_q063",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Choose the correct comparative form: 'This puzzle is ____ than the last one.'",
+    "choices": [
+      "A. difficult",
+      "B. most difficult",
+      "C. more difficult",
+      "D. difficultest"
+    ],
+    "correct_answer": "C",
+    "explanation": "We need the comparative form for two items: 'more difficult.'"
+  },
+  {
+    "id": "act_q064",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A graph shows that a substance changes from a liquid to a gas at 80°C. What is this temperature called?",
+    "choices": [
+      "A. Melting point",
+      "B. Freezing point",
+      "C. Boiling point",
+      "D. Sublimation point"
+    ],
+    "correct_answer": "C",
+    "explanation": "The temperature at which a liquid changes to gas is its boiling point."
+  },
+  {
+    "id": "act_q065",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence is written correctly? 'He didn't know ____ keys were missing.'",
+    "choices": [
+      "A. that his",
+      "B. that he's",
+      "C. that him",
+      "D. that he's got"
+    ],
+    "correct_answer": "A",
+    "explanation": "'That his keys were missing' is correct. 'He's' means 'he is,' which doesn't fit here."
+  },
+  {
+    "id": "act_q066",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "When placing an object in water, the water level rises by the object's volume. This is an example of:",
+    "choices": [
+      "A. Condensation",
+      "B. Displacement",
+      "C. Filtration",
+      "D. Sublimation"
+    ],
+    "correct_answer": "B",
+    "explanation": "Placing an object in water displaces water equal to the object's submerged volume."
+  },
+  {
+    "id": "act_q067",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which of the following is a run-on sentence?",
+    "choices": [
+      "A. I went to the store, but it was closed.",
+      "B. I went to the store and bought fruit.",
+      "C. I went to the store it was closed.",
+      "D. Went to the store, needed milk."
+    ],
+    "correct_answer": "C",
+    "explanation": "Two independent clauses ('I went to the store' and 'it was closed') are joined without proper punctuation or conjunction."
+  },
+  {
+    "id": "act_q068",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "If a soccer ball is left outside in the sun, it may expand slightly. Which factor causes this expansion?",
+    "choices": [
+      "A. The ball loses all air pressure",
+      "B. The air inside the ball absorbs moisture",
+      "C. The air inside heats up and expands",
+      "D. The ball changes color"
+    ],
+    "correct_answer": "C",
+    "explanation": "When heated, air molecules move apart and increase the volume, causing the ball to expand."
+  },
+  {
+    "id": "act_q069",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Choose the correct word: 'They planned to finish the project ____ Friday.'",
+    "choices": [
+      "A. by",
+      "B. buy",
+      "C. bye",
+      "D. be"
+    ],
+    "correct_answer": "A",
+    "explanation": "'By Friday' indicates a deadline. The other options are homophones but do not fit the meaning."
+  },
+  {
+    "id": "act_q070",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "Which phenomenon explains why a pencil appears bent when placed in a cup of water?",
+    "choices": [
+      "A. Reflection",
+      "B. Refraction",
+      "C. Magnetic attraction",
+      "D. Gravitation"
+    ],
+    "correct_answer": "B",
+    "explanation": "Light bends (refracts) as it moves from water to air, making the pencil appear bent."
+  },
+  {
+    "id": "act_q071",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence has correct parallel construction? 'He likes jogging, swimming, and biking.'",
+    "choices": [
+      "A. He likes jogging, swimming, and to bike.",
+      "B. He likes jogging, to swim, and biking.",
+      "C. He likes jogging, swimming, and biking.",
+      "D. He likes to jog, swimming, and to bike."
+    ],
+    "correct_answer": "C",
+    "explanation": "All items in the series use the -ing form, making the structure parallel."
+  },
+  {
+    "id": "act_q072",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A data table shows four objects with different masses but the same volume. Which object is the most dense?",
+    "choices": [
+      "A. The one with the smallest mass",
+      "B. The one with the largest mass",
+      "C. The one with the same mass as the volume",
+      "D. They all have the same density"
+    ],
+    "correct_answer": "B",
+    "explanation": "If volume is the same, the object with the greatest mass has the highest density."
+  },
+  {
+    "id": "act_q073",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which option best replaces the underlined phrase? 'The children were too tired to walk, consequently they took a break.'",
+    "choices": [
+      "A. walk and so",
+      "B. walk; consequently,",
+      "C. walk but consequently",
+      "D. walk consequently,"
+    ],
+    "correct_answer": "B",
+    "explanation": "Use a semicolon before 'consequently' and a comma after it when connecting independent clauses with a conjunctive adverb."
+  },
+  {
+    "id": "act_q074",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "Two plants are in identical pots with the same soil. One receives 8 hours of light, the other 4 hours. After two weeks, the 8-hour plant is taller. Which factor most likely caused this difference?",
+    "choices": [
+      "A. Temperature",
+      "B. Light exposure",
+      "C. Soil type",
+      "D. Pot size"
+    ],
+    "correct_answer": "B",
+    "explanation": "More hours of light typically promote more growth in plants, leading to taller height."
+  },
+  {
+    "id": "act_q075",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which word correctly completes the sentence? '____ you going to the concert tonight?'",
+    "choices": [
+      "A. Are",
+      "B. Is",
+      "C. Was",
+      "D. Were"
+    ],
+    "correct_answer": "A",
+    "explanation": "'Are you going...' is the correct present tense form for the second-person subject 'you.'"
+  },
+  {
+    "id": "act_q076",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A glass of cold water develops droplets on the outside. Which process causes these droplets?",
+    "choices": [
+      "A. Evaporation",
+      "B. Condensation",
+      "C. Sublimation",
+      "D. Freezing"
+    ],
+    "correct_answer": "B",
+    "explanation": "Moisture in the air cools on the cold glass surface and changes from gas to liquid (condensation)."
+  },
+  {
+    "id": "act_q077",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which version uses the correct plural form? 'The ____ were grazing in the field.'",
+    "choices": [
+      "A. sheeps",
+      "B. sheepes",
+      "C. sheep",
+      "D. sheeps'"
+    ],
+    "correct_answer": "C",
+    "explanation": "The plural of 'sheep' is still 'sheep.'"
+  },
+  {
+    "id": "act_q078",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "If gravity pulls objects toward the Earth, why doesn’t the Moon crash into Earth?",
+    "choices": [
+      "A. The Moon has no mass",
+      "B. The Moon is held up by air",
+      "C. The Moon’s forward motion keeps it in orbit",
+      "D. Gravity does not affect the Moon"
+    ],
+    "correct_answer": "C",
+    "explanation": "Although Earth’s gravity pulls the Moon, the Moon’s sideways (orbital) motion prevents it from colliding."
+  },
+  {
+    "id": "act_q079",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Choose the best pronoun: 'Everyone in the class must bring ____ own pencil.'",
+    "choices": [
+      "A. their",
+      "B. his or her",
+      "C. its",
+      "D. they"
+    ],
+    "correct_answer": "B",
+    "explanation": "For singular indefinite pronouns like 'everyone,' use 'his or her' for formal agreement."
+  },
+  {
+    "id": "act_q080",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A data table shows the mass of 10 identical nails is 50 g. What is the mass of 1 nail?",
+    "choices": [
+      "A. 5 g",
+      "B. 10 g",
+      "C. 50 g",
+      "D. 500 g"
+    ],
+    "correct_answer": "A",
+    "explanation": "Divide total mass (50 g) by the number of nails (10) to find the mass of one nail: 5 g."
+  },
+  {
+    "id": "act_q081",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence is correct? 'He gave the book to my friend and ____.'",
+    "choices": [
+      "A. I",
+      "B. me",
+      "C. myself",
+      "D. we"
+    ],
+    "correct_answer": "B",
+    "explanation": "The pronoun is the object of the preposition 'to,' so use 'me.'"
+  },
+  {
+    "id": "act_q082",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "During photosynthesis, plants use sunlight to convert water and carbon dioxide into:",
+    "choices": [
+      "A. Oxygen and sugar",
+      "B. Nitrogen and sugar",
+      "C. Oxygen and nitrogen",
+      "D. Heat and oxygen"
+    ],
+    "correct_answer": "A",
+    "explanation": "Photosynthesis produces glucose (sugar) and oxygen using sunlight, water, and carbon dioxide."
+  },
+  {
+    "id": "act_q083",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Select the sentence that is correctly punctuated. 'My mother, father, and sister went on vacation together.'",
+    "choices": [
+      "A. My mother father and sister went on vacation together.",
+      "B. My mother, father, and sister went on vacation together.",
+      "C. My mother, father and sister, went on vacation, together.",
+      "D. My mother father, and sister went, on vacation together."
+    ],
+    "correct_answer": "B",
+    "explanation": "Commas are used to separate items in a series: mother, father, and sister."
+  },
+  {
+    "id": "act_q084",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A chart shows that when baking soda is mixed with vinegar, bubbles form and carbon dioxide gas is released. Which sign of a chemical reaction is observed?",
+    "choices": [
+      "A. Color change",
+      "B. Temperature decrease",
+      "C. Gas production",
+      "D. No reaction occurs"
+    ],
+    "correct_answer": "C",
+    "explanation": "Formation of bubbles indicating gas production is a classic sign of a chemical reaction."
+  },
+  {
+    "id": "act_q085",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which underlined word is incorrect? 'I have less friends than my brother does.'",
+    "choices": [
+      "A. I",
+      "B. have",
+      "C. less",
+      "D. friends"
+    ],
+    "correct_answer": "C",
+    "explanation": "Use 'fewer' for countable items like 'friends.' 'Less' is used for uncountable quantities."
+  },
+  {
+    "id": "act_q086",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "If a material does not allow electricity to pass through easily, it is considered a(n):",
+    "choices": [
+      "A. Conductor",
+      "B. Insulator",
+      "C. Battery",
+      "D. Circuit"
+    ],
+    "correct_answer": "B",
+    "explanation": "Materials that restrict electric flow are called insulators."
+  },
+  {
+    "id": "act_q087",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which sentence is correct? 'The teacher expects students to do ____ best on the exam.'",
+    "choices": [
+      "A. his or her",
+      "B. they're",
+      "C. its",
+      "D. them"
+    ],
+    "correct_answer": "A",
+    "explanation": "When referring to 'students' individually, the formal singular pronoun usage is 'his or her best.'"
+  },
+  {
+    "id": "act_q088",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "Which statement best describes how sound travels?",
+    "choices": [
+      "A. Sound travels only in outer space",
+      "B. Sound needs a medium (like air or water) to move",
+      "C. Sound can travel faster than light",
+      "D. Sound does not vibrate particles"
+    ],
+    "correct_answer": "B",
+    "explanation": "Sound is a wave that needs a medium (air, water, solids) to carry vibrations."
+  },
+  {
+    "id": "act_q089",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Choose the correct article: 'I saw ____ elephant at the zoo.'",
+    "choices": [
+      "A. the",
+      "B. a",
+      "C. an",
+      "D. that"
+    ],
+    "correct_answer": "C",
+    "explanation": "'Elephant' begins with a vowel sound, so 'an elephant' is correct."
+  },
+  {
+    "id": "act_q090",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A chart shows the average daytime temperatures on Mercury can reach 430°C, while nighttime temperatures can be as low as -180°C. Why is there such a big difference?",
+    "choices": [
+      "A. Mercury has a thick atmosphere to hold heat",
+      "B. Mercury has almost no atmosphere to keep heat in",
+      "C. Mercury is far from the Sun",
+      "D. Mercury never receives sunlight"
+    ],
+    "correct_answer": "B",
+    "explanation": "Without a significant atmosphere, Mercury cannot trap heat, causing extreme temperature swings."
+  },
+  {
+    "id": "act_q091",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which underlined word is incorrect in the sentence? 'Its raining outside, so we can’t play baseball.'",
+    "choices": [
+      "A. Its",
+      "B. raining",
+      "C. outside",
+      "D. can’t"
+    ],
+    "correct_answer": "A",
+    "explanation": "'It's' is the contraction of 'it is.' 'Its' is possessive. The sentence needs 'It’s raining...'"
+  },
+  {
+    "id": "act_q092",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A student measures the mass of two liquids, each 50 mL. Liquid A has a mass of 45 g, Liquid B has a mass of 55 g. Which statement is true?",
+    "choices": [
+      "A. Both have the same density",
+      "B. Liquid A is denser",
+      "C. Liquid B is denser",
+      "D. Density cannot be found from this information"
+    ],
+    "correct_answer": "C",
+    "explanation": "If both liquids have the same volume but B has a greater mass, B is denser."
+  },
+  {
+    "id": "act_q093",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Choose the correct option to fill in the blank: 'I was surprised to learn ____ going on the trip tomorrow.'",
+    "choices": [
+      "A. your",
+      "B. you’re",
+      "C. yore",
+      "D. yours"
+    ],
+    "correct_answer": "B",
+    "explanation": "'You’re' is the contraction of 'you are,' matching 'You are going on the trip.'"
+  },
+  {
+    "id": "act_q094",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "Which change is a physical change rather than a chemical change?",
+    "choices": [
+      "A. Burning a piece of paper",
+      "B. Rust forming on iron",
+      "C. Ice melting into water",
+      "D. Vinegar reacting with baking soda"
+    ],
+    "correct_answer": "C",
+    "explanation": "Melting changes ice to liquid water but does not change its chemical composition."
+  },
+  {
+    "id": "act_q095",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which choice correctly completes the sentence? 'We practiced ____ routine until sunset.'",
+    "choices": [
+      "A. there",
+      "B. they’re",
+      "C. our",
+      "D. are"
+    ],
+    "correct_answer": "C",
+    "explanation": "Possessive pronoun 'our' shows that the routine belongs to us."
+  },
+  {
+    "id": "act_q096",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A student rubs her hands together quickly on a cold day. Her hands get warmer mostly due to:",
+    "choices": [
+      "A. Evaporation",
+      "B. Friction",
+      "C. Radiation",
+      "D. Magnetism"
+    ],
+    "correct_answer": "B",
+    "explanation": "Rubbing surfaces causes friction, which converts kinetic energy into heat."
+  },
+  {
+    "id": "act_q097",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Select the sentence with correct punctuation for direct address: 'John, could you pass the salt?'",
+    "choices": [
+      "A. John could you pass the salt?",
+      "B. John, could you pass the salt?",
+      "C. John. Could you pass the salt?",
+      "D. John could you pass, the salt?"
+    ],
+    "correct_answer": "B",
+    "explanation": "Use a comma after the name when speaking directly to someone: 'John, could you pass the salt?'"
+  },
+  {
+    "id": "act_q098",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "A student measures the pH of lemon juice as 2. Which property does this suggest?",
+    "choices": [
+      "A. It is a strong base",
+      "B. It is neutral",
+      "C. It is very acidic",
+      "D. It has no acid or base properties"
+    ],
+    "correct_answer": "C",
+    "explanation": "A pH of 2 indicates a strong acid, meaning lemon juice is very acidic."
+  },
+  {
+    "id": "act_q099",
+    "exam_type": "ACT",
+    "subject": "English",
+    "difficulty": "medium",
+    "question": "Which of the following sentences is correctly written? 'My uncle, who lives in Spain, is visiting next week.'",
+    "choices": [
+      "A. My uncle who lives in Spain, is visiting next week.",
+      "B. My uncle who lives in Spain is visiting next week.",
+      "C. My uncle, who lives in Spain, is visiting next week.",
+      "D. My uncle who lives, in Spain, is visiting next week."
+    ],
+    "correct_answer": "C",
+    "explanation": "The clause 'who lives in Spain' is nonessential, so commas are used around it."
+  },
+  {
+    "id": "act_q100",
+    "exam_type": "ACT",
+    "subject": "Science",
+    "difficulty": "medium",
+    "question": "What happens to the speed of molecules when a liquid is cooled?",
+    "choices": [
+      "A. They move faster",
+      "B. They stop moving entirely",
+      "C. They slow down",
+      "D. Their speed remains unchanged"
+    ],
+    "correct_answer": "C",
+    "explanation": "Cooling reduces the kinetic energy of molecules, causing them to slow down."
+  }
+]

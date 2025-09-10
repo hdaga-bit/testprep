@@ -1,0 +1,119 @@
+2025-07-21 10:22:41,564 - root - INFO - Starting question retrieval for GRE
+2025-07-21 10:22:41,769 - root - INFO - Generating new questions for GRE using Strategic AI Engine
+2025-07-21 10:22:41,784 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'system', 'content': 'You are an expert test question generator. Create high-quality, accurate questions with detailed explanations.'}, {'role': 'user', 'content': '\nGenerate 20 high-quality GRE practice question(s) with the following specifications:\n\nEXAM TYPE: GRE\nDIFFICULTY: medium/5 (where 1=beginner, 5=expert)\nTOPIC: general\nQUESTION FORMAT: Multiple choice with 4 options\n\nREQUIREMENTS:\n1. Questions must be authentic and realistic for GRE\n2. Difficulty level medium appropriate for the exam\n3. Focus specifically on general\n4. Include detailed explanations for correct answers\n5. Ensure options are plausible and distinct\n\nOUTPUT FORMAT (JSON):\n{\n    "questions": [\n        {\n            "question_text": "Clear, concise question text",\n            "options": ["Option A", "Option B", "Option C", "Option D"],\n            "correct_answer": 0,\n            "explanation": "Detailed explanation of why the correct answer is right and others are wrong",\n            "difficulty": medium,\n            "topic_area": "general"\n        }\n    ]\n}\n\nGenerate exactly 20 question(s) following this format.\n'}], 'model': 'gpt-4o', 'response_format': {'type': 'json_object'}, 'temperature': 0.7}}
+2025-07-21 10:22:41,789 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/chat/completions
+2025-07-21 10:22:41,790 - httpcore.connection - DEBUG - connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-07-21 10:22:41,799 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7fac7f660410>
+2025-07-21 10:22:41,799 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7fac7f68e2a0> server_hostname='api.openai.com' timeout=5.0
+2025-07-21 10:22:41,811 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7fac7f411150>
+2025-07-21 10:22:41,811 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-07-21 10:22:41,812 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-07-21 10:22:41,812 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-07-21 10:22:41,812 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-07-21 10:22:41,812 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-07-21 10:22:41,963 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 401, b'Unauthorized', [(b'Date', b'Mon, 21 Jul 2025 10:22:41 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'414'), (b'Connection', b'keep-alive'), (b'vary', b'Origin'), (b'x-request-id', b'req_bfadeb26cee41c0adc956df83ae635f9'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'cf-cache-status', b'DYNAMIC'), (b'Set-Cookie', b'__cf_bm=EMSK_QxX_j6ppakHeVZ1qPcdobvc.Pj9xdyC92d4cqA-1753093361-1.0.1.1-1t4kH60sapbUlZKeIl3sQMd2lDrWsH8pk77f4U1t6o_w5AiVpqDw3AnPM6qa8gpPAACeqctcScvUREcljBoQb16OpBk1rNEJ6aZifIpEq5U; path=/; expires=Mon, 21-Jul-25 10:52:41 GMT; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), (b'X-Content-Type-Options', b'nosniff'), (b'Set-Cookie', b'_cfuvid=EeEfRJ4EbLfFC3NFTQV.U9jEO0IiUyLUoEqjSACc0kE-1753093361959-0.0.1.1-604800000; path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9629fa875d167532-SEA'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-07-21 10:22:41,964 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-07-21 10:22:41,964 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-07-21 10:22:41,964 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-07-21 10:22:41,964 - httpcore.http11 - DEBUG - response_closed.started
+2025-07-21 10:22:41,964 - httpcore.http11 - DEBUG - response_closed.complete
+2025-07-21 10:22:41,964 - openai._base_client - DEBUG - HTTP Response: POST https://api.openai.com/v1/chat/completions "401 Unauthorized" Headers([('date', 'Mon, 21 Jul 2025 10:22:41 GMT'), ('content-type', 'application/json; charset=utf-8'), ('content-length', '414'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('x-request-id', 'req_bfadeb26cee41c0adc956df83ae635f9'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('cf-cache-status', 'DYNAMIC'), ('set-cookie', '__cf_bm=EMSK_QxX_j6ppakHeVZ1qPcdobvc.Pj9xdyC92d4cqA-1753093361-1.0.1.1-1t4kH60sapbUlZKeIl3sQMd2lDrWsH8pk77f4U1t6o_w5AiVpqDw3AnPM6qa8gpPAACeqctcScvUREcljBoQb16OpBk1rNEJ6aZifIpEq5U; path=/; expires=Mon, 21-Jul-25 10:52:41 GMT; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), ('x-content-type-options', 'nosniff'), ('set-cookie', '_cfuvid=EeEfRJ4EbLfFC3NFTQV.U9jEO0IiUyLUoEqjSACc0kE-1753093361959-0.0.1.1-604800000; path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), ('server', 'cloudflare'), ('cf-ray', '9629fa875d167532-SEA'), ('alt-svc', 'h3=":443"; ma=86400')])
+2025-07-21 10:22:41,964 - openai._base_client - DEBUG - request_id: req_bfadeb26cee41c0adc956df83ae635f9
+2025-07-21 10:22:41,964 - openai._base_client - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/openai/_base_client.py", line 1002, in _request
+    response.raise_for_status()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://api.openai.com/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2025-07-21 10:22:41,965 - openai._base_client - DEBUG - Not retrying
+2025-07-21 10:22:41,965 - openai._base_client - DEBUG - Re-raising status error
+2025-07-21 10:22:41,966 - strategic_ai_engine - ERROR - Error generating questions: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************gW8A. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-07-21 10:22:41,966 - root - ERROR - No questions available for GRE
+2025-07-21 10:22:41,966 - root - ERROR - Failed to load practice questions
+2025-07-21 10:22:42,323 - root - INFO - Session active for user_id 1
+2025-07-21 10:22:43,274 - root - INFO - Session active for user_id 1
+2025-07-21 10:22:43,543 - root - INFO - Session active for user_id 1
+2025-07-21 10:22:53,508 - root - INFO - Session active for user_id 1
+2025-07-21 10:22:53,509 - root - DEBUG - Selected exam type: GRE
+2025-07-21 10:22:53,645 - root - INFO - Starting question retrieval for GRE
+2025-07-21 10:22:53,848 - root - INFO - Generating new questions for GRE using Strategic AI Engine
+2025-07-21 10:22:53,866 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'system', 'content': 'You are an expert test question generator. Create high-quality, accurate questions with detailed explanations.'}, {'role': 'user', 'content': '\nGenerate 20 high-quality GRE practice question(s) with the following specifications:\n\nEXAM TYPE: GRE\nDIFFICULTY: medium/5 (where 1=beginner, 5=expert)\nTOPIC: general\nQUESTION FORMAT: Multiple choice with 4 options\n\nREQUIREMENTS:\n1. Questions must be authentic and realistic for GRE\n2. Difficulty level medium appropriate for the exam\n3. Focus specifically on general\n4. Include detailed explanations for correct answers\n5. Ensure options are plausible and distinct\n\nOUTPUT FORMAT (JSON):\n{\n    "questions": [\n        {\n            "question_text": "Clear, concise question text",\n            "options": ["Option A", "Option B", "Option C", "Option D"],\n            "correct_answer": 0,\n            "explanation": "Detailed explanation of why the correct answer is right and others are wrong",\n            "difficulty": medium,\n            "topic_area": "general"\n        }\n    ]\n}\n\nGenerate exactly 20 question(s) following this format.\n'}], 'model': 'gpt-4o', 'response_format': {'type': 'json_object'}, 'temperature': 0.7}}
+2025-07-21 10:22:53,867 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/chat/completions
+2025-07-21 10:22:53,867 - httpcore.connection - DEBUG - connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-07-21 10:22:53,876 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7fac7f4b0ed0>
+2025-07-21 10:22:53,876 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7fac7f68e210> server_hostname='api.openai.com' timeout=5.0
+2025-07-21 10:22:53,887 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7fac7f491a90>
+2025-07-21 10:22:53,887 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-07-21 10:22:53,888 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-07-21 10:22:53,888 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-07-21 10:22:53,888 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-07-21 10:22:53,888 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-07-21 10:22:53,942 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 401, b'Unauthorized', [(b'Date', b'Mon, 21 Jul 2025 10:22:53 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'414'), (b'Connection', b'keep-alive'), (b'vary', b'Origin'), (b'x-request-id', b'req_77104ceac7ea049141215ac798de4421'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'cf-cache-status', b'DYNAMIC'), (b'Set-Cookie', b'__cf_bm=FjfjWEXIEhuBXT63j0iyCVGd6dzDw61tWKbRY7t0p90-1753093373-1.0.1.1-Gq6n1ehPsOzA4S5j.V6D47vhJaHgyytPIdm1unV.Kkryh36IDW.WAIyG7BW_wtrtNwugX_MTLYHgOh1mxPjX5bK0fg8mAESsLAjt09AAdbc; path=/; expires=Mon, 21-Jul-25 10:52:53 GMT; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), (b'X-Content-Type-Options', b'nosniff'), (b'Set-Cookie', b'_cfuvid=ixYwrbQu93qgXhOdb3eZN6vAmLJq5T1O6eTySiCA7AE-1753093373939-0.0.1.1-604800000; path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9629fad2dfa6754b-SEA'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-07-21 10:22:53,943 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-07-21 10:22:53,943 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-07-21 10:22:53,943 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-07-21 10:22:53,943 - httpcore.http11 - DEBUG - response_closed.started
+2025-07-21 10:22:53,944 - httpcore.http11 - DEBUG - response_closed.complete
+2025-07-21 10:22:53,944 - openai._base_client - DEBUG - HTTP Response: POST https://api.openai.com/v1/chat/completions "401 Unauthorized" Headers([('date', 'Mon, 21 Jul 2025 10:22:53 GMT'), ('content-type', 'application/json; charset=utf-8'), ('content-length', '414'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('x-request-id', 'req_77104ceac7ea049141215ac798de4421'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('cf-cache-status', 'DYNAMIC'), ('set-cookie', '__cf_bm=FjfjWEXIEhuBXT63j0iyCVGd6dzDw61tWKbRY7t0p90-1753093373-1.0.1.1-Gq6n1ehPsOzA4S5j.V6D47vhJaHgyytPIdm1unV.Kkryh36IDW.WAIyG7BW_wtrtNwugX_MTLYHgOh1mxPjX5bK0fg8mAESsLAjt09AAdbc; path=/; expires=Mon, 21-Jul-25 10:52:53 GMT; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), ('x-content-type-options', 'nosniff'), ('set-cookie', '_cfuvid=ixYwrbQu93qgXhOdb3eZN6vAmLJq5T1O6eTySiCA7AE-1753093373939-0.0.1.1-604800000; path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), ('server', 'cloudflare'), ('cf-ray', '9629fad2dfa6754b-SEA'), ('alt-svc', 'h3=":443"; ma=86400')])
+2025-07-21 10:22:53,944 - openai._base_client - DEBUG - request_id: req_77104ceac7ea049141215ac798de4421
+2025-07-21 10:22:53,944 - openai._base_client - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/openai/_base_client.py", line 1002, in _request
+    response.raise_for_status()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://api.openai.com/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2025-07-21 10:22:53,944 - openai._base_client - DEBUG - Not retrying
+2025-07-21 10:22:53,944 - openai._base_client - DEBUG - Re-raising status error
+2025-07-21 10:22:53,945 - strategic_ai_engine - ERROR - Error generating questions: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************gW8A. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-07-21 10:22:53,945 - root - ERROR - No questions available for GRE
+2025-07-21 10:22:53,945 - root - ERROR - Failed to load practice questions
+2025-07-21 10:22:54,298 - root - INFO - Session active for user_id 1
+2025-07-21 10:22:55,229 - root - INFO - Session active for user_id 1
+2025-07-21 10:22:55,499 - root - INFO - Session active for user_id 1
+2025-07-21 10:22:58,320 - root - INFO - Session active for user_id 1
+2025-07-21 10:22:58,675 - root - INFO - Session active for user_id 1
+2025-07-21 10:22:59,615 - root - INFO - Session active for user_id 1
+2025-07-21 10:22:59,885 - root - INFO - Session active for user_id 1
+2025-07-21 10:23:09,728 - root - INFO - Session active for user_id 1
+2025-07-21 10:23:09,728 - root - DEBUG - Selected exam type: USMLE_STEP_2
+2025-07-21 10:23:09,864 - root - INFO - Starting question retrieval for USMLE_STEP_2
+2025-07-21 10:23:10,070 - root - INFO - Generating new questions for USMLE_STEP_2 using Strategic AI Engine
+2025-07-21 10:23:10,086 - openai._base_client - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'system', 'content': 'You are an expert test question generator. Create high-quality, accurate questions with detailed explanations.'}, {'role': 'user', 'content': '\nGenerate 20 high-quality USMLE_STEP_2 practice question(s) with the following specifications:\n\nEXAM TYPE: USMLE_STEP_2\nDIFFICULTY: medium/5 (where 1=beginner, 5=expert)\nTOPIC: general\nQUESTION FORMAT: Multiple choice with 4 options\n\nREQUIREMENTS:\n1. Questions must be authentic and realistic for USMLE_STEP_2\n2. Difficulty level medium appropriate for the exam\n3. Focus specifically on general\n4. Include detailed explanations for correct answers\n5. Ensure options are plausible and distinct\n\nOUTPUT FORMAT (JSON):\n{\n    "questions": [\n        {\n            "question_text": "Clear, concise question text",\n            "options": ["Option A", "Option B", "Option C", "Option D"],\n            "correct_answer": 0,\n            "explanation": "Detailed explanation of why the correct answer is right and others are wrong",\n            "difficulty": medium,\n            "topic_area": "general"\n        }\n    ]\n}\n\nGenerate exactly 20 question(s) following this format.\n'}], 'model': 'gpt-4o', 'response_format': {'type': 'json_object'}, 'temperature': 0.7}}
+2025-07-21 10:23:10,086 - openai._base_client - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/chat/completions
+2025-07-21 10:23:10,087 - httpcore.connection - DEBUG - connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-07-21 10:23:10,098 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7fac7f4c48d0>
+2025-07-21 10:23:10,098 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7fac7f4730b0> server_hostname='api.openai.com' timeout=5.0
+2025-07-21 10:23:10,110 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7fac7f4b2ad0>
+2025-07-21 10:23:10,110 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-07-21 10:23:10,110 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-07-21 10:23:10,110 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-07-21 10:23:10,110 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-07-21 10:23:10,110 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-07-21 10:23:10,206 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 401, b'Unauthorized', [(b'Date', b'Mon, 21 Jul 2025 10:23:10 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'414'), (b'Connection', b'keep-alive'), (b'vary', b'Origin'), (b'x-request-id', b'req_2570f68f3e16f5e8841b0dcc2362829b'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'cf-cache-status', b'DYNAMIC'), (b'Set-Cookie', b'__cf_bm=tDnPfIOiAu8qeyx.aQ_vf00O0N5v4rbYeKUcv076drM-1753093390-1.0.1.1-eBxEpov5.6HKPY5KQ0xvihxMBCIJi9lqZtqLmnk4EYZKt7vJpO0mz4eBl8KD0TGVLVHeGbq0bPjYB98YXLi3Q48RrwYkVzcNbrqcbU2HcVc; path=/; expires=Mon, 21-Jul-25 10:53:10 GMT; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), (b'X-Content-Type-Options', b'nosniff'), (b'Set-Cookie', b'_cfuvid=UMsK_AAPVYrqf5ZAbmPLa5AcOKV.tzhnQSUMZnPITZk-1753093390202-0.0.1.1-604800000; path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), (b'Server', b'cloudflare'), (b'CF-RAY', b'9629fb383a9ea381-SEA'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2025-07-21 10:23:10,206 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-07-21 10:23:10,207 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-07-21 10:23:10,207 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-07-21 10:23:10,207 - httpcore.http11 - DEBUG - response_closed.started
+2025-07-21 10:23:10,207 - httpcore.http11 - DEBUG - response_closed.complete
+2025-07-21 10:23:10,207 - openai._base_client - DEBUG - HTTP Response: POST https://api.openai.com/v1/chat/completions "401 Unauthorized" Headers([('date', 'Mon, 21 Jul 2025 10:23:10 GMT'), ('content-type', 'application/json; charset=utf-8'), ('content-length', '414'), ('connection', 'keep-alive'), ('vary', 'Origin'), ('x-request-id', 'req_2570f68f3e16f5e8841b0dcc2362829b'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('cf-cache-status', 'DYNAMIC'), ('set-cookie', '__cf_bm=tDnPfIOiAu8qeyx.aQ_vf00O0N5v4rbYeKUcv076drM-1753093390-1.0.1.1-eBxEpov5.6HKPY5KQ0xvihxMBCIJi9lqZtqLmnk4EYZKt7vJpO0mz4eBl8KD0TGVLVHeGbq0bPjYB98YXLi3Q48RrwYkVzcNbrqcbU2HcVc; path=/; expires=Mon, 21-Jul-25 10:53:10 GMT; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), ('x-content-type-options', 'nosniff'), ('set-cookie', '_cfuvid=UMsK_AAPVYrqf5ZAbmPLa5AcOKV.tzhnQSUMZnPITZk-1753093390202-0.0.1.1-604800000; path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None'), ('server', 'cloudflare'), ('cf-ray', '9629fb383a9ea381-SEA'), ('alt-svc', 'h3=":443"; ma=86400')])
+2025-07-21 10:23:10,207 - openai._base_client - DEBUG - request_id: req_2570f68f3e16f5e8841b0dcc2362829b
+2025-07-21 10:23:10,207 - openai._base_client - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/openai/_base_client.py", line 1002, in _request
+    response.raise_for_status()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://api.openai.com/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2025-07-21 10:23:10,208 - openai._base_client - DEBUG - Not retrying
+2025-07-21 10:23:10,208 - openai._base_client - DEBUG - Re-raising status error
+2025-07-21 10:23:10,208 - strategic_ai_engine - ERROR - Error generating questions: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************gW8A. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-07-21 10:23:10,208 - root - ERROR - No questions available for USMLE_STEP_2
+2025-07-21 10:23:10,208 - root - ERROR - Failed to load practice questions
+2025-07-21 10:23:10,574 - root - INFO - Session active for user_id 1
+2025-07-21 10:23:11,510 - root - INFO - Session active for user_id 1
+2025-07-21 10:23:11,788 - root - INFO - Session active for user_id 1
