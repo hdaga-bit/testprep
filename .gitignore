@@ -1,0 +1,21 @@
+# Node / Web
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+*.log
+.vscode/
+.DS_Store
+
+# Env & credentials
+.env
+.env.*
+!.env.example
+
+# Replit artifacts (optional)
+.replit
+.nix
+replit.nix
+
